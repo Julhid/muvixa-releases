@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.59 – 2026-11-30
+
+- **Trakt** : dans Sources & réglages › Trakt, relie ton compte avec un code (QR code vers trakt.tv). Ce que tu regardes jusqu'au bout, ou marques « vu », est envoyé sur Trakt ; ton historique Trakt affiche la pastille « vu » sur les films et épisodes déjà regardés ailleurs.
+- **Replay plus fluide** : les replays en .ts sont lus avec les mêmes réglages que le direct (fin des gels d'image et de son sur certains flux). Si un replay saccade encore avec ExoPlayer, MUVIXA passe tout seul sur VLC, au même endroit.
+
 ## 3.58 – 2026-11-30
 
 - **Télécommande** : en ouvrant une tuile de Plus (Sources & réglages, Ma liste…) ou en revenant en arrière, la sélection arrive directement dans l'écran, plus besoin de la flèche droite.

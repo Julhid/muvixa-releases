@@ -1,10 +1,10 @@
 {
-  "versionCode": 3580,
-  "versionName": "3.58",
-  "notes": "Télécommande : en ouvrant une tuile de Plus (ou en revenant en arrière), la sélection arrive directement dans l'écran. La licence (clé Premium ou code forum) suit maintenant la synchronisation entre tes appareils. Fenêtre « Nouvelle version » à l'ouverture.",
+  "versionCode": 3590,
+  "versionName": "3.59",
+  "notes": "Trakt est disponible (Sources & réglages › Trakt) : relie ton compte avec un code. Replay plus fluide : réglages de lecture du .ts revus, et passage automatique sur VLC si le replay saccade.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.58-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.58-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.59-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.59-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

@@ -44,10 +44,10 @@
 
 <div align="center">
 
-[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.58-arm64-v8a.apk)
-[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.58-armeabi-v7a.apk)
+[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.59-arm64-v8a.apk)
+[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.59-armeabi-v7a.apk)
 
-<sub>Version 3.58 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
+<sub>Version 3.59 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
 
 </div>
 
@@ -119,6 +119,7 @@
 - Interface in **8 languages**: French, English, Spanish, German, Italian, Portuguese, Dutch and Polish.
 - **Subscription validity** clearly shown (end date and days left), with a reminder before it expires.
 - **Trailers** (with your TMDB key, which you can check in the settings): a “Trailer” button on detail pages and in the home carousel, plus a muted trailer behind the featured poster.
+- **Trakt**: link your account with a code (Sources & settings › Trakt); what you watch is recorded on Trakt and your Trakt history shows as watched.
 - **VPN indicator** in More, and an **app shortcut** (your VPN, for example) to open it without leaving MUVIXA.
 - **My plan** (More › My plan): licence key bought or gifted on [muvixa.app](https://muvixa.app), lifetime licence for msieurlolo forum members.
 - **Encrypted backup** to a file, protected by your password (sources, profiles, favourites, resume points, settings).
@@ -140,7 +141,7 @@
 
 ### On an Android TV
 1. Install a downloader app from the TV's Play Store (for example *Downloader*), or copy the APK to a USB stick.
-2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.58-armeabi-v7a.apk`
+2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.59-armeabi-v7a.apk`
 3. Allow installing unknown apps for that app when the TV asks.
 
 ### Updates
