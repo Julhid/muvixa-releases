@@ -1,9 +1,9 @@
 {
-  "versionCode": 3470,
-  "versionName": "3.47",
-  "notes": "- Replay : le guide TV remonte maintenant 24 h en arrière pour les chaînes avec replay (avant, 3 h seulement). Les autres chaînes gardent 3 h pour ménager la mémoire.\n- Le guide se recharge une fois après la mise à jour pour récupérer ces programmes.",
+  "versionCode": 3480,
+  "versionName": "3.48",
+  "notes": "- Mémoire : les listes M3U sont écrites sur le stockage au fur et à mesure de la lecture, et leurs épisodes de séries ne restent plus en mémoire (ils sont lus série par série). Plusieurs grosses listes tiennent désormais sur les TV peu dotées.\n- Guides TV de plusieurs sources lus l'un après l'autre sur les appareils peu dotés, et caches vidés quand Android manque de mémoire.\n- Guide TV : nouvelle rubrique « ⏪ Replay » avec seulement les chaînes qui proposent le replay.\n- Direct : bouton pour reprendre l'émission en cours depuis son début, sur les chaînes avec replay.\n- Chromecast : avertissement pour les formats souvent mal lus (MKV, AVI…).\n- Merci à LastofTheName, pepere 02 et rico, ajoutés aux remerciements.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.47-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.47-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.48-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.48-armeabi-v7a.apk"
   }
 }

@@ -44,10 +44,10 @@
 
 <div align="center">
 
-[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.47-arm64-v8a.apk)
-[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.47-armeabi-v7a.apk)
+[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.48-arm64-v8a.apk)
+[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.48-armeabi-v7a.apk)
 
-<sub>Version 3.47 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
+<sub>Version 3.48 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
 
 </div>
 
@@ -84,7 +84,7 @@
 - Themes (news, sport, movies, kids, documentaries, music), operator bundles and grouping by streaming platform.
 - Your provider's original categories stay available, tucked away separately.
 - Channel list and info banner without leaving the picture, zapping with the arrow keys, previous channel.
-- **Pause live TV** and resume later, jump back or forward 30 seconds, **catch-up** when your provider offers it: replay the last 24 hours of programmes from the TV guide.
+- **Pause live TV** and resume later, jump back or forward 30 seconds, **catch-up** when your provider offers it: replay the last 24 hours of programmes from the TV guide (⏪ Catch-up filter), or restart the current show from the beginning.
 - **Programme guide** (XMLTV, detected automatically for Xtream), alerts for your matches.
 - **Recordings**, including to a USB stick or external drive.
 
@@ -134,7 +134,7 @@
 
 ### On an Android TV
 1. Install a downloader app from the TV's Play Store (for example *Downloader*), or copy the APK to a USB stick.
-2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.47-armeabi-v7a.apk`
+2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.48-armeabi-v7a.apk`
 3. Allow installing unknown apps for that app when the TV asks.
 
 ### Updates
@@ -206,7 +206,7 @@ If MUVIXA says the address "points to 127.0.0.1", a private DNS or an ad blocker
 
 A big thank-you to the testers whose feedback shaped MUVIXA, release after release:
 
-**cacou13** · **cmoi_joe** · **Enzo** · **jaja0131** · **visiteur57**
+**cacou13** · **cmoi_joe** · **Enzo** · **jaja0131** · **LastofTheName** · **pepere 02** · **rico** · **visiteur57**
 
 <sub>Testing MUVIXA too? [Report a problem or suggest an idea](https://github.com/Julhid/muvixa-releases/issues/new/choose).</sub>
 

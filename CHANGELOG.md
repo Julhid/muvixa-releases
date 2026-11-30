@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.48 – 2026-11-30
+
+- Plusieurs grosses listes M3U tiennent sur les TV peu dotées (beaucoup moins de mémoire utilisée).
+- Rubrique ⏪ Replay dans le guide, et reprise de l'émission en cours depuis le début.
+- Avertissement au moment de caster un MKV vers un Chromecast.
+
 ## 3.47 – 2026-11-30
 
 - Replay sur 24 h depuis le guide TV, pour les chaînes qui le proposent.
