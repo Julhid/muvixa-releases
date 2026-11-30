@@ -2,6 +2,16 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.56 – 2026-11-30
+
+- **Menu Plus** redessiné pour la TV : grille régulière de trois colonnes, tuiles de même hauteur, textes plus lisibles.
+- **Télécommande** : OK ou flèche droite sur l'onglet Plus place directement la sélection sur ton profil (et sur « Regarder » pour Accueil, Films et Séries).
+- **Bandes-annonces** : bouton « Bande-annonce » sur les fiches et le carrousel, lecture dans l'appli (sans appli YouTube), et bande-annonce muette en fond de l'affiche à la une (réglable dans Sources & réglages › TMDB). Clé TMDB nécessaire.
+- **Vérifier la clé TMDB** : nouveau bouton dans Sources & réglages.
+- **VPN** : indicateur « VPN actif / inactif » en haut de Plus.
+- **Raccourci vers une appli** : dans Plus, choisis une appli (ton VPN par exemple) pour l'ouvrir sans quitter MUVIXA ; appui long pour la changer.
+- **Suppression d'une source** : plus de blocage « Fermer ou attendre » avec beaucoup de sources.
+
 ## 3.55 – 2026-11-30
 
 - Fenêtre « Fonction Premium » avec un bouton **Voir les forfaits** quand une fonction n'est pas incluse dans le forfait gratuit (nouvelle source, profils, synchronisation, canal Dev).
