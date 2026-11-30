@@ -41,10 +41,10 @@
 
 <div align="center">
 
-[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.46-arm64-v8a.apk)
-[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.46-armeabi-v7a.apk)
+[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.47-arm64-v8a.apk)
+[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.47-armeabi-v7a.apk)
 
-<sub>Version 3.46 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
+<sub>Version 3.47 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
 
 </div>
 
@@ -81,7 +81,7 @@
 - Thèmes (info, sport, cinéma, jeunesse, découverte, musique), bouquets des opérateurs et regroupement par plateforme.
 - Les catégories d'origine de ton fournisseur restent accessibles, rangées à part.
 - Liste des chaînes et bandeau d'informations sans quitter l'image, zapping avec les flèches, chaîne précédente.
-- **Pause du direct** et reprise en différé, recul et avance de 30 secondes, **replay** quand le fournisseur le propose.
+- **Pause du direct** et reprise en différé, recul et avance de 30 secondes, **replay** quand le fournisseur le propose : les programmes des dernières 24 h se relancent depuis le guide TV.
 - **Guide des programmes** (XMLTV, détecté automatiquement pour Xtream), alertes pour tes matchs.
 - **Enregistrements**, y compris sur clé USB ou disque externe.
 
@@ -131,7 +131,7 @@
 
 ### Sur une TV Android
 1. Installe une appli de téléchargement depuis le Play Store de la TV (par exemple *Downloader*), ou copie l'APK sur une clé USB.
-2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.46-armeabi-v7a.apk`
+2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.47-armeabi-v7a.apk`
 3. Autorise l'installation d'applis inconnues pour cette appli quand la TV le demande.
 
 ### Mises à jour

@@ -1,9 +1,9 @@
 {
-  "versionCode": 3460,
-  "versionName": "3.46",
-  "notes": "- Télécommande : le clavier ne s'ouvre plus tout seul en arrivant sur un champ de texte, il s'ouvre avec OK.\n- Import M3U : les gros fichiers (100 Mo et plus) passent, la liste est lue au fil de l'eau au lieu d'être chargée entière en mémoire.\n- Messages d'erreur plus clairs pour les liens M3U (connexion sécurisée, adresse bloquée).",
+  "versionCode": 3470,
+  "versionName": "3.47",
+  "notes": "- Replay : le guide TV remonte maintenant 24 h en arrière pour les chaînes avec replay (avant, 3 h seulement). Les autres chaînes gardent 3 h pour ménager la mémoire.\n- Le guide se recharge une fois après la mise à jour pour récupérer ces programmes.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.46-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.46-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.47-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.47-armeabi-v7a.apk"
   }
 }

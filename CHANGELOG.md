@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.47 – 2026-11-30
+
+- Replay sur 24 h depuis le guide TV, pour les chaînes qui le proposent.
+
 ## 3.46 – 2026-11-30
 
 - Clavier à la télécommande : ouverture avec OK uniquement, plus d'ouverture automatique.
