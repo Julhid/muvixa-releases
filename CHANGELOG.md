@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.54 – 2026-11-30
+
+- Menu Plus réorganisé.
+- Forfait gratuit : un abonnement sur un seul appareil (dès l'ouverture des ventes).
+- Portails Stalker plus tolérants, erreurs plus parlantes.
+
 ## 3.53 – 2026-11-30
 
 - Avantages Premium appliqués (sources, profils, synchronisation, canal Dev) dès l'ouverture des ventes.
