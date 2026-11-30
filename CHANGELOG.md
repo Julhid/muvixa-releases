@@ -44,7 +44,7 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 
 - Fenêtre « Fonction Premium » avec un bouton **Voir les forfaits** quand une fonction n'est pas incluse dans le forfait gratuit (nouvelle source, profils, synchronisation, canal Dev).
 - **Mon forfait** : le forfait gratuit affiche ses limites (1 source · 1 profil · 1 appareil).
-- Les ventes de Premium sont ouvertes sur [muvixa.app/tarifs](https://muvixa.app/tarifs). Membres du forum msieurlolo : Premium à vie avec le code publié sur le forum.
+- Les ventes de Premium sont ouvertes sur [muvixa.app/tarifs](https://muvixa.app/go/github-tarifs). Membres du forum msieurlolo : Premium à vie avec le code publié sur le forum.
 
 ## 3.54 – 2026-11-30
 

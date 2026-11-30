@@ -10,10 +10,10 @@
 [![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white)](#installation)
 [![Android TV](https://img.shields.io/badge/Android%20TV-compatible-22D3EE?logo=android&logoColor=white)](#sur-une-tv-android)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white)](#sous-le-capot)
-[![Site officiel](https://img.shields.io/badge/site-muvixa.app-8B5CF6?logo=googlechrome&logoColor=white)](https://muvixa.app)
+[![Site officiel](https://img.shields.io/badge/site-muvixa.app-8B5CF6?logo=googlechrome&logoColor=white)](https://muvixa.app/go/github-site)
 [![Soutenir sur Ko-fi](https://img.shields.io/badge/Ko--fi-Offre--moi%20un%20caf%C3%A9-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/muvixa)
 
-[**Télécharger**](#téléchargement) · [🌐 Site officiel](https://muvixa.app) · [Nouveautés](CHANGELOG.md) · [Signaler un problème](https://github.com/Julhid/muvixa-releases/issues/new/choose)
+[**Télécharger**](#téléchargement) · [🌐 Site officiel](https://muvixa.app/go/github-site) · [Nouveautés](CHANGELOG.md) · [Signaler un problème](https://github.com/Julhid/muvixa-releases/issues/new/choose)
 
 <img src="docs/screenshots/tv-films.jpg" width="820" alt="MUVIXA sur Android TV : films">
 
@@ -118,7 +118,7 @@
 - **Bandes-annonces** (avec ta clé TMDB, vérifiable dans les réglages) : bouton « Bande-annonce » sur les fiches et le carrousel d'accueil, et bande-annonce muette en fond de l'affiche à la une.
 - **Trakt** : relie ton compte avec un code (Sources & réglages › Trakt) ; ce que tu regardes est noté sur Trakt et ton historique Trakt s'affiche en « vu ».
 - **Indicateur VPN** dans Plus, et **raccourci vers une autre appli** (ton VPN par exemple) pour l'ouvrir sans quitter MUVIXA.
-- **Mon forfait** (Plus › Mon forfait) : clé de licence achetée ou offerte sur [muvixa.app](https://muvixa.app), licence à vie pour les membres du forum msieurlolo.
+- **Mon forfait** (Plus › Mon forfait) : clé de licence achetée ou offerte sur [muvixa.app](https://muvixa.app/go/github-site), licence à vie pour les membres du forum msieurlolo.
 - **Sauvegarde chiffrée** dans un fichier, protégée par ton mot de passe (sources, profils, favoris, reprises, réglages).
 - Démarrage automatique avec la TV, bouton Quitter, thèmes de couleurs, statistiques de visionnage.
 
@@ -232,7 +232,7 @@ Un grand merci aux testeurs, dont les retours ont façonné MUVIXA version aprè
 
 ## Soutenir le projet
 
-MUVIXA est sans publicité. Le forfait **Gratuit** (1 source, 1 profil, 1 appareil) le reste pour toujours. **Premium** débloque les sources illimitées, jusqu'à 5 appareils, la synchronisation, plusieurs profils et les versions bêta : il se prend sur [muvixa.app/tarifs](https://muvixa.app/tarifs), puis la clé se saisit dans Plus › Mon forfait. Les membres du forum msieurlolo ont Premium à vie avec le code publié sur le forum.
+MUVIXA est sans publicité. Le forfait **Gratuit** (1 source, 1 profil, 1 appareil) le reste pour toujours. **Premium** débloque les sources illimitées, jusqu'à 5 appareils, la synchronisation, plusieurs profils et les versions bêta : il se prend sur [muvixa.app/tarifs](https://muvixa.app/go/github-tarifs), puis la clé se saisit dans Plus › Mon forfait. Les membres du forum msieurlolo ont Premium à vie avec le code publié sur le forum.
 
 Tu peux aussi offrir un café pour soutenir le développement, c'est entièrement facultatif.
 

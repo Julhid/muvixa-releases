@@ -10,10 +10,10 @@
 [![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white)](#installation)
 [![Android TV](https://img.shields.io/badge/Android%20TV-compatible-22D3EE?logo=android&logoColor=white)](#on-an-android-tv)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white)](#under-the-hood)
-[![Official website](https://img.shields.io/badge/website-muvixa.app-8B5CF6?logo=googlechrome&logoColor=white)](https://muvixa.app/?lang=en)
+[![Official website](https://img.shields.io/badge/website-muvixa.app-8B5CF6?logo=googlechrome&logoColor=white)](https://muvixa.app/go/github-site-en)
 [![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/muvixa)
 
-[**Download**](#download) · [🌐 Official website](https://muvixa.app/?lang=en) · [Changelog (French)](CHANGELOG.md) · [Report an issue](https://github.com/Julhid/muvixa-releases/issues/new/choose)
+[**Download**](#download) · [🌐 Official website](https://muvixa.app/go/github-site-en) · [Changelog (French)](CHANGELOG.md) · [Report an issue](https://github.com/Julhid/muvixa-releases/issues/new/choose)
 
 <img src="docs/screenshots/tv-films.jpg" width="820" alt="MUVIXA on Android TV: movies">
 
@@ -121,7 +121,7 @@
 - **Trailers** (with your TMDB key, which you can check in the settings): a “Trailer” button on detail pages and in the home carousel, plus a muted trailer behind the featured poster.
 - **Trakt**: link your account with a code (Sources & settings › Trakt); what you watch is recorded on Trakt and your Trakt history shows as watched.
 - **VPN indicator** in More, and an **app shortcut** (your VPN, for example) to open it without leaving MUVIXA.
-- **My plan** (More › My plan): licence key bought or gifted on [muvixa.app](https://muvixa.app), lifetime licence for msieurlolo forum members.
+- **My plan** (More › My plan): licence key bought or gifted on [muvixa.app](https://muvixa.app/go/github-site-en), lifetime licence for msieurlolo forum members.
 - **Encrypted backup** to a file, protected by your password (sources, profiles, favourites, resume points, settings).
 - Starts with the TV, Quit button, colour themes, viewing statistics.
 
@@ -235,7 +235,7 @@ A big thank-you to the testers whose feedback shaped MUVIXA, release after relea
 
 ## Support the project
 
-MUVIXA has no ads. The **Free** plan (1 source, 1 profile, 1 device) stays free forever. **Premium** unlocks unlimited sources, up to 5 devices, sync, multiple profiles and beta versions: get it at [muvixa.app/tarifs](https://muvixa.app/tarifs?lang=en), then enter the key in More › My plan. Members of the msieurlolo forum get lifetime Premium with the code posted on the forum.
+MUVIXA has no ads. The **Free** plan (1 source, 1 profile, 1 device) stays free forever. **Premium** unlocks unlimited sources, up to 5 devices, sync, multiple profiles and beta versions: get it at [muvixa.app/tarifs](https://muvixa.app/go/github-tarifs-en), then enter the key in More › My plan. Members of the msieurlolo forum get lifetime Premium with the code posted on the forum.
 
 You can also buy me a coffee to support development; it's entirely optional.
 
