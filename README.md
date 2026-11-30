@@ -41,10 +41,10 @@
 
 <div align="center">
 
-[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.54-arm64-v8a.apk)
-[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.54-armeabi-v7a.apk)
+[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.55-arm64-v8a.apk)
+[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.55-armeabi-v7a.apk)
 
-<sub>Version 3.54 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
+<sub>Version 3.55 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
 
 </div>
 
@@ -135,7 +135,7 @@
 
 ### Sur une TV Android
 1. Installe une appli de téléchargement depuis le Play Store de la TV (par exemple *Downloader*), ou copie l'APK sur une clé USB.
-2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.54-armeabi-v7a.apk`
+2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.55-armeabi-v7a.apk`
 3. Autorise l'installation d'applis inconnues pour cette appli quand la TV le demande.
 
 ### Mises à jour
@@ -229,7 +229,9 @@ Un grand merci aux testeurs, dont les retours ont façonné MUVIXA version aprè
 
 ## Soutenir le projet
 
-MUVIXA est gratuite et sans publicité. Si elle te plaît, tu peux offrir un café pour soutenir son développement : c'est facultatif, et l'appli reste entièrement gratuite.
+MUVIXA est sans publicité. Le forfait **Gratuit** (1 source, 1 profil, 1 appareil) le reste pour toujours. **Premium** débloque les sources illimitées, jusqu'à 5 appareils, la synchronisation, plusieurs profils et les versions bêta : il se prend sur [muvixa.app/tarifs](https://muvixa.app/tarifs), puis la clé se saisit dans Plus › Mon forfait. Les membres du forum msieurlolo ont Premium à vie avec le code publié sur le forum.
+
+Tu peux aussi offrir un café pour soutenir le développement, c'est entièrement facultatif.
 
 <a href="https://ko-fi.com/muvixa"><img src="https://img.shields.io/badge/Ko--fi-Offre--moi%20un%20caf%C3%A9-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Offre-moi un café sur Ko-fi"></a>
 
