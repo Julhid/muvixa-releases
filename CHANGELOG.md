@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.65 – 2026-12-01
+
+- Fin d'épisode : l'épisode en cours n'est plus coupé avant la fin. La carte « Épisode suivant » s'affiche pendant le générique, l'épisode suivant démarre à la vraie fin (ou tout de suite si tu appuies sur Lire).
+- Lecteur : boutons Épisode précédent et Épisode suivant à côté des boutons 10 s.
+- Rapport de diagnostic : état des sources et de la licence noté à chaque lancement.
+
 ## 3.64 – 2026-12-01
 
 - Les sources récupérées par la synchronisation sont importées une par une et jamais pendant que tu regardes (sur une petite box, l'import figeait l'image).
