@@ -2,6 +2,14 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.49 – 2026-11-30
+
+- Portails Stalker / MAG (adresse du portail + adresse MAC).
+- Canal de mise à jour Stable ou Dev (essais).
+- Sauvegarde chiffrée par mot de passe.
+- Diagnostic par source.
+- Moins de mémoire utilisée pendant la lecture sur les TV peu dotées.
+
 ## 3.48 – 2026-11-30
 
 - Plusieurs grosses listes M3U tiennent sur les TV peu dotées (beaucoup moins de mémoire utilisée).

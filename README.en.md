@@ -21,7 +21,7 @@
 
 > [!IMPORTANT]
 > MUVIXA is **only a player**. It does not provide, host or sell **any channel or content**.
-> You use it with your own subscriptions (M3U link or Xtream Codes access), in compliance with broadcasting rights.
+> You use it with your own subscriptions (M3U link, Xtream Codes access or Stalker portal), in compliance with broadcasting rights.
 
 > [!NOTE]
 > The interface is available in **8 languages**: French, English, Spanish, German, Italian, Portuguese, Dutch and Polish (it follows your device language, and can be changed in the settings). Content from every language of your sources can be shown; French-only mode is available in the settings.
@@ -44,10 +44,10 @@
 
 <div align="center">
 
-[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.48-arm64-v8a.apk)
-[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.48-armeabi-v7a.apk)
+[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.49-arm64-v8a.apk)
+[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.49-armeabi-v7a.apk)
 
-<sub>Version 3.48 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
+<sub>Version 3.49 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
 
 </div>
 
@@ -106,6 +106,8 @@
 - Buffer that adapts to each channel, and support for subscriptions limited to one connection.
 - **Fast-forward with the remote** on the progress bar, faster and faster as you hold the key (like operator boxes' catch-up).
 - **Compatible sound for VLC**: an option for boxes that show a movie's picture without sound.
+- **Light on memory**: large M3U lists are read as they stream in and stored on disk, and the playback buffer is capped on low-memory TVs.
+- **Per-source diagnostics**: one button tests the connection, subscription, TV guide and a few channels, and tells you clearly where the problem is.
 
 ### 🏠 For the whole household
 - **Profiles** with avatar (emoji or a **photo** from your phone), PIN and parental control; kids profiles with **screen time**.
@@ -116,6 +118,7 @@
 - MUVIXA rows on the Android TV home screen (favourites, French TV, new releases, continue watching).
 - Interface in **8 languages**: French, English, Spanish, German, Italian, Portuguese, Dutch and Polish.
 - **Subscription validity** clearly shown (end date and days left), with a reminder before it expires.
+- **Encrypted backup** to a file, protected by your password (sources, profiles, favourites, resume points, settings).
 - Starts with the TV, Quit button, colour themes, viewing statistics.
 
 ## Installation
@@ -134,11 +137,15 @@
 
 ### On an Android TV
 1. Install a downloader app from the TV's Play Store (for example *Downloader*), or copy the APK to a USB stick.
-2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.48-armeabi-v7a.apk`
+2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.49-armeabi-v7a.apk`
 3. Allow installing unknown apps for that app when the TV asks.
 
 ### Updates
 MUVIXA checks for new versions on its own and offers them to you. On TV, they are even downloaded in the background: just press "Install". They install over the old one without losing your settings.
+
+Two channels to choose from (More › Sources & settings › Update):
+- **Stable** (default): tested versions, recommended for everyday use.
+- **Dev (preview)**: new features first, for testers. They may have bugs: please report them!
 
 ## Getting started
 
@@ -148,7 +155,7 @@ Three screens on first launch:
 2. **Subscription**: paste the link or the message from your provider as is. MUVIXA finds the server address, username and password. On a TV, you can type everything from your phone with the QR code.
 3. **Devices** (optional): one code links your phone and your TV.
 
-Supported formats: `get.php` and `player_api.php` links (Xtream Codes), M3U / M3U8 playlists (even compressed), M3U files on the device or a USB stick.
+Supported formats: `get.php` and `player_api.php` links (Xtream Codes), **Stalker / MAG portals** (portal address + MAC address, "MAC portal" tab), M3U / M3U8 playlists (even compressed, even several hundred MB), M3U files on the device or a USB stick.
 
 ## Privacy
 
@@ -194,6 +201,18 @@ Turn on More › Sources & settings › Playback › "Compatible sound for VLC",
 <summary><b>The app closed unexpectedly</b></summary>
 
 On the next launch, a screen shows what went wrong. On a TV, scan the QR code with your phone, then [open an issue](https://github.com/Julhid/muvixa-releases/issues/new/choose) and paste the report.
+</details>
+
+<details>
+<summary><b>My provider gave me a MAC address (Stalker portal)</b></summary>
+
+In Sources, choose "MAC portal", then enter the portal address (often like `http://server:8080/c/`) and the MAC address from your provider. You can also paste their whole message into the portal field: MUVIXA finds both. These portals don't provide a TV guide: add an XMLTV address in the source settings if you have one.
+</details>
+
+<details>
+<summary><b>Something doesn't work with a source</b></summary>
+
+In Sources, press "Diagnostics" under the source: MUVIXA tests the connection, subscription, TV guide and three channels, and tells you whether the problem comes from the provider, the network or the app.
 </details>
 
 <details>

@@ -21,7 +21,7 @@
 
 > [!IMPORTANT]
 > MUVIXA est **uniquement un lecteur**. Il ne fournit, n'héberge et ne vend **aucune chaîne ni aucun contenu**.
-> Tu l'utilises avec tes propres abonnements (lien M3U ou accès Xtream Codes), dans le respect des droits de diffusion.
+> Tu l'utilises avec tes propres abonnements (lien M3U, accès Xtream Codes ou portail Stalker), dans le respect des droits de diffusion.
 
 ## Sommaire
 
@@ -41,10 +41,10 @@
 
 <div align="center">
 
-[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.48-arm64-v8a.apk)
-[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.48-armeabi-v7a.apk)
+[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.49-arm64-v8a.apk)
+[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.49-armeabi-v7a.apk)
 
-<sub>Version 3.48 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
+<sub>Version 3.49 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
 
 </div>
 
@@ -103,6 +103,8 @@
 - Mémoire tampon qui s'adapte à chaque chaîne, prise en compte des abonnements limités à une connexion.
 - **Avance rapide à la télécommande** sur la barre de lecture, de plus en plus vite en restant appuyé (comme le replay des box opérateurs).
 - **Son compatible pour VLC** : une option pour les box qui affichent l'image d'un film sans le son.
+- **Légère en mémoire** : les grosses listes M3U sont lues au fil de l'eau et rangées sur le stockage, la mémoire tampon est plafonnée sur les TV peu dotées.
+- **Diagnostic par source** : un bouton teste la connexion, l'abonnement, le guide TV et quelques chaînes, et dit clairement où est le problème.
 
 ### 🏠 Pour toute la maison
 - **Profils** avec avatar (emoji ou **photo** de ton téléphone), code et contrôle parental ; profils enfants avec **temps d'écran**.
@@ -113,6 +115,7 @@
 - Rangées MUVIXA sur l'écran d'accueil d'Android TV (favoris, TNT, à l'affiche, reprise de lecture).
 - Interface en **8 langues** : français, anglais, espagnol, allemand, italien, portugais, néerlandais et polonais (suit la langue de l'appareil, réglable).
 - **Validité de l'abonnement** bien visible (date de fin et jours restants), alerte avant l'expiration.
+- **Sauvegarde chiffrée** dans un fichier, protégée par ton mot de passe (sources, profils, favoris, reprises, réglages).
 - Démarrage automatique avec la TV, bouton Quitter, thèmes de couleurs, statistiques de visionnage.
 
 ## Installation
@@ -131,11 +134,15 @@
 
 ### Sur une TV Android
 1. Installe une appli de téléchargement depuis le Play Store de la TV (par exemple *Downloader*), ou copie l'APK sur une clé USB.
-2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.48-armeabi-v7a.apk`
+2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.49-armeabi-v7a.apk`
 3. Autorise l'installation d'applis inconnues pour cette appli quand la TV le demande.
 
 ### Mises à jour
 MUVIXA vérifie toute seule s'il existe une nouvelle version et te la propose. Sur TV, elle est même téléchargée en arrière-plan : il ne reste qu'à appuyer sur « Installer ». Elle s'installe par-dessus l'ancienne, sans perdre tes réglages.
+
+Deux canaux au choix (Plus › Sources & réglages › Mise à jour) :
+- **Stable** (par défaut) : les versions testées, conseillées au quotidien.
+- **Dev (essais)** : les nouveautés en avant-première, pour les testeurs. Elles peuvent avoir des défauts : merci de les signaler !
 
 ## Premiers pas
 
@@ -145,7 +152,7 @@ Au premier lancement, trois écrans suffisent :
 2. **Abonnement** : colle le lien ou le message reçu de ton fournisseur, tel quel. MUVIXA y trouve l'adresse, l'identifiant et le mot de passe. Sur TV, tu peux tout saisir depuis ton téléphone grâce au QR code.
 3. **Appareils** (facultatif) : un même code relie le téléphone et la TV.
 
-Formats acceptés : liens `get.php` et `player_api.php` (Xtream Codes), playlists M3U / M3U8 (même compressées), fichiers M3U sur l'appareil ou une clé USB.
+Formats acceptés : liens `get.php` et `player_api.php` (Xtream Codes), **portails Stalker / MAG** (adresse du portail + adresse MAC, onglet « Portail MAC »), playlists M3U / M3U8 (même compressées, même de plusieurs centaines de Mo), fichiers M3U sur l'appareil ou une clé USB.
 
 ## Confidentialité
 
@@ -191,6 +198,18 @@ Active Plus › Sources & réglages › Lecture › « Son compatible pour VLC �
 <summary><b>L'appli s'est fermée</b></summary>
 
 Au lancement suivant, un écran affiche le détail du problème. Sur TV, scanne le QR code avec ton téléphone, puis [ouvre un ticket](https://github.com/Julhid/muvixa-releases/issues/new/choose) en y collant le rapport.
+</details>
+
+<details>
+<summary><b>Mon fournisseur m'a donné une adresse MAC (portail Stalker)</b></summary>
+
+Dans Sources, choisis « Portail MAC », puis saisis l'adresse du portail (souvent du type `http://serveur:8080/c/`) et l'adresse MAC donnée par le fournisseur. Tu peux aussi coller son message en entier dans le champ du portail : MUVIXA y trouve les deux. Le guide TV n'est pas fourni par ces portails : ajoute une adresse XMLTV dans les réglages de la source si tu en as une.
+</details>
+
+<details>
+<summary><b>Quelque chose ne marche pas avec une source</b></summary>
+
+Dans Sources, appuie sur « Diagnostic » sous la source : MUVIXA teste la connexion, l'abonnement, le guide TV et trois chaînes, et dit si le problème vient du fournisseur, du réseau ou de l'appli.
 </details>
 
 <details>
