@@ -10,9 +10,10 @@
 [![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white)](#installation)
 [![Android TV](https://img.shields.io/badge/Android%20TV-compatible-22D3EE?logo=android&logoColor=white)](#sur-une-tv-android)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white)](#sous-le-capot)
+[![Site officiel](https://img.shields.io/badge/site-muvixa.app-8B5CF6?logo=googlechrome&logoColor=white)](https://muvixa.app)
 [![Soutenir sur Ko-fi](https://img.shields.io/badge/Ko--fi-Offre--moi%20un%20caf%C3%A9-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/muvixa)
 
-[**Télécharger**](#téléchargement) · [Nouveautés](CHANGELOG.md) · [Signaler un problème](https://github.com/Julhid/muvixa-releases/issues/new/choose)
+[**Télécharger**](#téléchargement) · [🌐 Site officiel](https://muvixa.app) · [Nouveautés](CHANGELOG.md) · [Signaler un problème](https://github.com/Julhid/muvixa-releases/issues/new/choose)
 
 <img src="docs/screenshots/tv-films.jpg" width="820" alt="MUVIXA sur Android TV : films">
 
