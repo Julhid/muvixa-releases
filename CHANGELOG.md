@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.66 – 2026-12-01
+
+- Direct : appui long sur une chaîne › « Déplacer dans la liste » pour la monter, la descendre, ou la mettre tout en haut / tout en bas. Fonctionne dans chaque catégorie et dans les favoris, à la télécommande comme au doigt.
+- L'ordre choisi est suivi par le zapping et synchronisé avec tes autres appareils ; « Ordre d'origine » le remet comme avant.
+
 ## 3.65 – 2026-12-01
 
 - Fin d'épisode : l'épisode en cours n'est plus coupé avant la fin. La carte « Épisode suivant » s'affiche pendant le générique, l'épisode suivant démarre à la vraie fin (ou tout de suite si tu appuies sur Lire).
