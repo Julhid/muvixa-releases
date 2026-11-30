@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.52 – 2026-11-30
+
+- Code commun pour la licence à vie des membres du forum msieurlolo.
+
 ## 3.51 – 2026-11-30
 
 - Écran « Mon forfait » relié à muvixa.app (clés de licence, appareils, licence à vie msieurlolo).
