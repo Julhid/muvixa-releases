@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.46 – 2026-11-30
+
+- Clavier à la télécommande : ouverture avec OK uniquement, plus d'ouverture automatique.
+- Import des gros fichiers et liens M3U (100 Mo et plus).
+- Messages d'erreur plus clairs à l'ajout d'un lien M3U.
+
 ## 3.45 – 2026-11-27
 
 - Correctif : quand le fournisseur numérote plusieurs épisodes pareil (Kaamelott, compilations…), l'épisode suivant relançait toujours le même. MUVIXA suit maintenant l'ordre réel de la liste, et saute un « suivant » qui pointe sur le même fichier.
