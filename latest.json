@@ -1,10 +1,10 @@
 {
-  "versionCode": 3570,
-  "versionName": "3.57",
-  "notes": "Les mises à jour ressortent mieux dans Plus (en haut, sélectionnées d'office, et une tuile « Mises à jour » pour vérifier). La fenêtre d'erreur se ferme maintenant à la télécommande. Préparation de Trakt.",
+  "versionCode": 3580,
+  "versionName": "3.58",
+  "notes": "Télécommande : en ouvrant une tuile de Plus (ou en revenant en arrière), la sélection arrive directement dans l'écran. La licence (clé Premium ou code forum) suit maintenant la synchronisation entre tes appareils. Fenêtre « Nouvelle version » à l'ouverture.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.57-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.57-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.58-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.58-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

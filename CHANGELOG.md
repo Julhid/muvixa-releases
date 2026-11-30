@@ -2,6 +2,13 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.58 – 2026-11-30
+
+- **Télécommande** : en ouvrant une tuile de Plus (Sources & réglages, Ma liste…) ou en revenant en arrière, la sélection arrive directement dans l'écran, plus besoin de la flèche droite.
+- **Licence synchronisée** : avec le même code de synchronisation, ta clé Premium ou le code forum msieurlolo s'active tout seul sur tes autres appareils (chiffrée, jamais lisible par le serveur). Fonctionne même depuis un appareil encore en gratuit.
+- **Nouvelle version** : une fenêtre l'annonce à l'ouverture de l'appli (une seule fois par version).
+- Code forum : peut être remplacé depuis l'administration du site en cas de fuite.
+
 ## 3.57 – 2026-11-30
 
 - **Mises à jour plus visibles** : quand une version est disponible, elle s'affiche tout en haut de Plus et la télécommande arrive directement sur « Installer ». Nouvelle tuile **Mises à jour** pour vérifier à tout moment (« tu as la dernière version »).
