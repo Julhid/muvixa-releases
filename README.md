@@ -41,10 +41,10 @@
 
 <div align="center">
 
-[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.49-arm64-v8a.apk)
-[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.49-armeabi-v7a.apk)
+[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.50-arm64-v8a.apk)
+[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.50-armeabi-v7a.apk)
 
-<sub>Version 3.49 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
+<sub>Version 3.50 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
 
 </div>
 
@@ -134,7 +134,7 @@
 
 ### Sur une TV Android
 1. Installe une appli de téléchargement depuis le Play Store de la TV (par exemple *Downloader*), ou copie l'APK sur une clé USB.
-2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.49-armeabi-v7a.apk`
+2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.50-armeabi-v7a.apk`
 3. Autorise l'installation d'applis inconnues pour cette appli quand la TV le demande.
 
 ### Mises à jour
@@ -197,7 +197,7 @@ Active Plus › Sources & réglages › Lecture › « Son compatible pour VLC �
 <details>
 <summary><b>L'appli s'est fermée</b></summary>
 
-Au lancement suivant, un écran affiche le détail du problème. Sur TV, scanne le QR code avec ton téléphone, puis [ouvre un ticket](https://github.com/Julhid/muvixa-releases/issues/new/choose) en y collant le rapport.
+Au lancement suivant, un écran affiche le détail du problème. Sur TV, scanne le QR code avec ton téléphone (connecté au même Wi-Fi que la TV) : le rapport complet s'ouvre sur le téléphone, avec un bouton pour le copier ou le partager. Colle-le ensuite dans un [ticket](https://github.com/Julhid/muvixa-releases/issues/new/choose) ou sur le forum. Le rapport ne passe pas par internet : la TV le sert directement sur ton réseau, pendant 15 minutes.
 </details>
 
 <details>

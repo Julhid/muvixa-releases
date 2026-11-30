@@ -44,10 +44,10 @@
 
 <div align="center">
 
-[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.49-arm64-v8a.apk)
-[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.49-armeabi-v7a.apk)
+[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.50-arm64-v8a.apk)
+[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.50-armeabi-v7a.apk)
 
-<sub>Version 3.49 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
+<sub>Version 3.50 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
 
 </div>
 
@@ -137,7 +137,7 @@
 
 ### On an Android TV
 1. Install a downloader app from the TV's Play Store (for example *Downloader*), or copy the APK to a USB stick.
-2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.49-armeabi-v7a.apk`
+2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.50-armeabi-v7a.apk`
 3. Allow installing unknown apps for that app when the TV asks.
 
 ### Updates
@@ -200,7 +200,7 @@ Turn on More › Sources & settings › Playback › "Compatible sound for VLC",
 <details>
 <summary><b>The app closed unexpectedly</b></summary>
 
-On the next launch, a screen shows what went wrong. On a TV, scan the QR code with your phone, then [open an issue](https://github.com/Julhid/muvixa-releases/issues/new/choose) and paste the report.
+On the next launch, a screen shows what went wrong. On a TV, scan the QR code with your phone (on the same Wi-Fi as the TV): the full report opens on the phone, with a button to copy or share it. Then paste it into an [issue](https://github.com/Julhid/muvixa-releases/issues/new/choose) or on the forum. The report never goes through the internet: the TV serves it directly on your home network, for 15 minutes.
 </details>
 
 <details>

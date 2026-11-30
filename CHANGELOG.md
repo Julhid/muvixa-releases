@@ -2,6 +2,15 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.50 – 2026-11-30
+
+- Correctif d'un plantage de mémoire sur certaines TV (Mi TV).
+- Clavier : ne s'ouvre qu'avec OK sur la télécommande.
+- Menu TV : la sélection entre directement dans l'écran choisi.
+- Rapport de diagnostic récupérable sur le téléphone par QR code.
+- Nouvelle tuile Android TV.
+- Licence à vie pour les membres du forum msieurlolo.
+
 ## 3.49 – 2026-11-30
 
 - Portails Stalker / MAG (adresse du portail + adresse MAC).
