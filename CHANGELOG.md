@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.61 – 2026-11-30
+
+- **Lecture impossible** : le message s'utilise à la télécommande, avec **Réessayer** sélectionné d'office (Retour le ferme).
+- **Synchronisation** : quand plusieurs sources arrivent d'un autre appareil, le guide TV n'est chargé qu'une fois à la fin, au lieu d'une fois par source (bien plus léger sur les box comme la Freebox Pop).
+
 ## 3.60 – 2026-11-30
 
 - **Profils** : un profil supprimé ne revient plus au redémarrage ni par la synchronisation entre appareils (la suppression est maintenant transmise aux autres appareils).
