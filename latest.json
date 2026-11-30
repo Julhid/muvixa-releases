@@ -1,10 +1,10 @@
 {
-  "versionCode": 3520,
-  "versionName": "3.52",
-  "notes": "- Licence à vie msieurlolo : un code commun pour tous les membres du forum (Plus › Mon forfait). En cas de fuite, il peut être bloqué pour les nouvelles activations sans être retiré aux membres déjà activés.",
+  "versionCode": 3530,
+  "versionName": "3.53",
+  "notes": "- Forfait gratuit (une fois les ventes ouvertes sur muvixa.app) : 1 source et 1 profil, synchronisation et canal Dev réservés à Premium. Rien ne change tant que les ventes ne sont pas ouvertes ; les sources et profils déjà créés sont gardés.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.52-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.52-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.53-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.53-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.53 – 2026-11-30
+
+- Avantages Premium appliqués (sources, profils, synchronisation, canal Dev) dès l'ouverture des ventes.
+
 ## 3.52 – 2026-11-30
 
 - Code commun pour la licence à vie des membres du forum msieurlolo.
