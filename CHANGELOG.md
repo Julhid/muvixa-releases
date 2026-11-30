@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.64 – 2026-12-01
+
+- Les sources récupérées par la synchronisation sont importées une par une et jamais pendant que tu regardes (sur une petite box, l'import figeait l'image).
+- L'actualisation d'une source passe en priorité basse : la lecture reste fluide si tu lances une chaîne pendant ce temps.
+
 ## 3.63 – 2026-11-30
 
 - Sur TV et box, la nouvelle version est proposée dès l'ouverture de l'appli (elle n'arrivait qu'après le chargement du guide).
