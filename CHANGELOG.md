@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.63 – 2026-11-30
+
+- Sur TV et box, la nouvelle version est proposée dès l'ouverture de l'appli (elle n'arrivait qu'après le chargement du guide).
+- Mention TMDB mise à jour dans À propos.
+
 ## 3.62 – 2026-11-30
 
 - Fiches films et séries, affiches HD et bandes-annonces disponibles pour tous, sans clé TMDB personnelle (fournies par MUVIXA ; une clé perso reste utilisée en priorité).
