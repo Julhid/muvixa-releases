@@ -2,6 +2,13 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.57 – 2026-11-30
+
+- **Mises à jour plus visibles** : quand une version est disponible, elle s'affiche tout en haut de Plus et la télécommande arrive directement sur « Installer ». Nouvelle tuile **Mises à jour** pour vérifier à tout moment (« tu as la dernière version »).
+- **Fenêtre d'erreur** (après un plantage) : elle s'utilise maintenant à la télécommande (Envoyer le rapport, Fermer).
+- Sur TV, la tuile « Quitter » de Plus est retirée : le bouton Quitter reste dans le menu latéral.
+- Trakt : intégration prête, activée dans une prochaine version.
+
 ## 3.56 – 2026-11-30
 
 - **Menu Plus** redessiné pour la TV : grille régulière de trois colonnes, tuiles de même hauteur, textes plus lisibles.

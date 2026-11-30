@@ -1,10 +1,10 @@
 {
-  "versionCode": 3560,
-  "versionName": "3.56",
-  "notes": "Menu Plus redessiné pour la TV (grille régulière), OK sur l'onglet Plus va directement sur ton profil, bandes-annonces (fiches, carrousel et en fond de l'accueil), vérification de la clé TMDB, indicateur VPN et raccourci vers une autre appli (ton VPN par exemple). Suppression d'une source sans blocage.",
+  "versionCode": 3570,
+  "versionName": "3.57",
+  "notes": "Les mises à jour ressortent mieux dans Plus (en haut, sélectionnées d'office, et une tuile « Mises à jour » pour vérifier). La fenêtre d'erreur se ferme maintenant à la télécommande. Préparation de Trakt.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.56-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.56-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.57-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.57-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []
