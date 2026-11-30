@@ -1,10 +1,10 @@
 {
-  "versionCode": 3610,
-  "versionName": "3.61",
-  "notes": "Le message « Lecture impossible » s'utilise maintenant à la télécommande (Réessayer sélectionné d'office). Sources récupérées par la synchronisation : un seul chargement du guide TV à la fin, au lieu d'un par source (bien plus léger sur les box).",
+  "versionCode": 3620,
+  "versionName": "3.62",
+  "notes": "Fiches, affiches HD et bandes-annonces pour tout le monde, sans clé TMDB à créer.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.61-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.61-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.62-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.62-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

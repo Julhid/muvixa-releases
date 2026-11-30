@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.62 – 2026-11-30
+
+- Fiches films et séries, affiches HD et bandes-annonces disponibles pour tous, sans clé TMDB personnelle (fournies par MUVIXA ; une clé perso reste utilisée en priorité).
+
 ## 3.61 – 2026-11-30
 
 - **Lecture impossible** : le message s'utilise à la télécommande, avec **Réessayer** sélectionné d'office (Retour le ferme).
