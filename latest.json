@@ -1,10 +1,10 @@
 {
-  "versionCode": 3590,
-  "versionName": "3.59",
-  "notes": "Trakt est disponible (Sources & réglages › Trakt) : relie ton compte avec un code. Replay plus fluide : réglages de lecture du .ts revus, et passage automatique sur VLC si le replay saccade.",
+  "versionCode": 3600,
+  "versionName": "3.60",
+  "notes": "Un profil supprimé ne revient plus après un redémarrage ni par la synchronisation.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.59-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.59-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.60-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.60-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

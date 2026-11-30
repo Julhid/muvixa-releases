@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.60 – 2026-11-30
+
+- **Profils** : un profil supprimé ne revient plus au redémarrage ni par la synchronisation entre appareils (la suppression est maintenant transmise aux autres appareils).
+
 ## 3.59 – 2026-11-30
 
 - **Trakt** : dans Sources & réglages › Trakt, relie ton compte avec un code (QR code vers trakt.tv). Ce que tu regardes jusqu'au bout, ou marques « vu », est envoyé sur Trakt ; ton historique Trakt affiche la pastille « vu » sur les films et épisodes déjà regardés ailleurs.
