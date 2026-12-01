@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.67 – 2026-12-01
+
+- Direct : appui long sur une chaîne › « Renommer » ou « Masquer cette chaîne » (toutes ses versions SD, HD, 4K ensemble). Les chaînes masquées ou renommées se retrouvent dans Plus › Catégories, avec « Afficher » et « Nom d'origine ».
+- Enregistrements : nouveau choix « Partage réseau (NAS) » (SMB 2 et 3) avec adresse, utilisateur et mot de passe, testé avant d'être enregistré. Le mot de passe reste chiffré sur l'appareil. Si le NAS ne répond pas, l'enregistrement se fait quand même sur l'appareil.
+- Les enregistrements sur le NAS se relisent dans MUVIXA (avec VLC) et peuvent être copiés ou supprimés comme les autres.
+
 ## 3.66 – 2026-12-01
 
 - Direct : appui long sur une chaîne › « Déplacer dans la liste » pour la monter, la descendre, ou la mettre tout en haut / tout en bas. Fonctionne dans chaque catégorie et dans les favoris, à la télécommande comme au doigt.
