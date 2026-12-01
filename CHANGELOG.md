@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.68 – 2026-12-01
+
+- Accueil, Films, Séries : les affiches du haut se font défiler à la main, en glissant au doigt, avec les flèches ‹ › à la télécommande ou en touchant les petits points. Le défilement automatique repart ensuite depuis l'affiche choisie.
+
 ## 3.67 – 2026-12-01
 
 - Direct : appui long sur une chaîne › « Renommer » ou « Masquer cette chaîne » (toutes ses versions SD, HD, 4K ensemble). Les chaînes masquées ou renommées se retrouvent dans Plus › Catégories, avec « Afficher » et « Nom d'origine ».
