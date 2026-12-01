@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.79 – 2026-12-01
+
+- **Réglages à distance** : sur muvixa.app, Mon compte › Réglages de mes appareils. Moteur vidéo, qualité des chaînes, mémoire tampon, langues, sous-titres et habitudes se règlent depuis un ordinateur ou un téléphone, pour un appareil ou tous d'un coup. Chaque appareil les applique à sa prochaine ouverture ; ils restent modifiables dans l'appli.
+- **Nom de l'appareil** : dans Sources & réglages › Synchronisation, donne un nom à chaque appareil (« Box salon »…) pour le reconnaître dans ton espace client.
+
 ## 3.78 – 2026-12-01
 
 - **Replay** : une barre de progression couvre toute l'émission, même quand le fournisseur ne donne pas sa durée. On s'y déplace au doigt ou avec ◀ ▶ (de plus en plus vite si on maintient). Les boutons avancer/reculer vont aussi plus loin quand on appuie plusieurs fois d'affilée (10 s, 30 s, 1 min, 2 min).
