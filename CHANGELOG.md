@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.74 – 2026-12-01
+
+- **Portails Stalker (codes MAC)** : la lecture utilise maintenant l'identité d'une box MAG, comme pour la connexion au portail. Beaucoup de serveurs de flux refusaient les chaînes sans elle (« Lecture impossible », et « aucune des 3 chaînes testées ne démarre » dans le diagnostic).
+
 ## 3.73 – 2026-12-01
 
 - **Trakt en production** : MUVIXA n'est plus limitée à 16 comptes Trakt. Les comptes reliés avec l'ancienne version doivent être reliés une fois de plus (Sources & réglages › Trakt).

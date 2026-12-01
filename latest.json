@@ -1,10 +1,10 @@
 {
-  "versionCode": 3730,
-  "versionName": "3.73",
-  "notes": "Trakt passe en production : la limite de testeurs disparaît. Si ton compte Trakt était relié, relie-le une fois (Sources & réglages › Trakt).",
+  "versionCode": 3740,
+  "versionName": "3.74",
+  "notes": "Portails Stalker (codes MAC) : les chaînes se lisent avec l'identité d'une box MAG, comme le demandent beaucoup de serveurs.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.73-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.73-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.74-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.74-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []
