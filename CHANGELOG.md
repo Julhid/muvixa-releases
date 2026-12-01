@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.75 – 2026-12-01
+
+- **Mon compte MUVIXA** : dans À propos, un lien ouvre ton espace sur muvixa.app (licence, appareils reliés, factures). Sur TV, un QR code à scanner avec le téléphone.
+
 ## 3.74 – 2026-12-01
 
 - **Portails Stalker (codes MAC)** : la lecture utilise maintenant l'identité d'une box MAG, comme pour la connexion au portail. Beaucoup de serveurs de flux refusaient les chaînes sans elle (« Lecture impossible », et « aucune des 3 chaînes testées ne démarre » dans le diagnostic).
