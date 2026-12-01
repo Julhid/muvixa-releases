@@ -1,10 +1,10 @@
 {
-  "versionCode": 3790,
-  "versionName": "3.79",
-  "notes": "Réglages à distance : depuis ton espace client sur muvixa.app, change la lecture, les langues et les sous-titres de tes appareils.",
+  "versionCode": 3800,
+  "versionName": "3.80",
+  "notes": "Catégories gérables depuis ton espace client sur muvixa.app (masquer, épingler, par pays).",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.79-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.79-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.80-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.80-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

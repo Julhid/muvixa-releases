@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.80 – 2026-12-01
+
+- **Catégories depuis l'espace client** : sur muvixa.app, Mon compte › Réglages de mes appareils › Catégories. Masque ou épingle les catégories du direct, des films et des séries pour chaque profil, ou d'un coup par pays et langue (ex. tout le Royaume-Uni). Le changement suit le profil sur tous tes appareils.
+- La liste des catégories est envoyée chiffrée avec ton code de synchronisation, seulement quand elle change : notre serveur ne peut pas la lire.
+
 ## 3.79 – 2026-12-01
 
 - **Réglages à distance** : sur muvixa.app, Mon compte › Réglages de mes appareils. Moteur vidéo, qualité des chaînes, mémoire tampon, langues, sous-titres et habitudes se règlent depuis un ordinateur ou un téléphone, pour un appareil ou tous d'un coup. Chaque appareil les applique à sa prochaine ouverture ; ils restent modifiables dans l'appli.
