@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.70 – 2026-12-01
+
+- Moteur VLC mis à jour (3.6.5) : compatible avec les téléphones et TV récents qui utilisent des pages mémoire de 16 Ko (exigence Google).
+- Les échanges avec les services MUVIXA (licences, synchronisation, mises à jour, fiches) se font uniquement en HTTPS ; tes sources IPTV en HTTP restent bien sûr acceptées.
+
 ## 3.69 – 2026-12-01
 
 - Synchronisation : une source ajoutée depuis l'espace client sur muvixa.app (ou depuis un autre appareil) n'est plus jamais perdue, même si cet appareil a modifié ses sources entre-temps.
