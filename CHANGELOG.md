@@ -2,6 +2,14 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.85 – 2026-12-02
+
+- **Mode grand écran simplifié** (Sources & réglages › Apparence) : l'accueil ne montre plus que les chaînes favorites (ou la TNT) en très grandes tuiles, avec l'heure et deux gros boutons. Ni films ni séries. Idéal pour les personnes âgées.
+- **Langue du contenu** (Plus › Catégories) : « Seulement ma langue » marche maintenant pour l'anglais, l'espagnol, l'allemand, l'italien, le portugais, le néerlandais et le polonais, plus seulement le français. La langue suit celle de l'appli, ou se choisit à part.
+- **Films et séries par source** : dans la fiche d'une source, « Charger les films » et « Charger les séries » peuvent être désactivés. Bien plus léger pour les petites box.
+- **Source en panne** : quand une source ne répond plus depuis 3 jours (alors que les autres répondent), un bandeau le signale sur l'accueil.
+- Correction : deux abonnements qui expiraient en même temps pouvaient faire planter l'accueil.
+
 ## 3.84 – 2026-12-02
 
 - **Taille du texte** : Sources & réglages › Apparence, de Petite à Très grande, pour toute l'appli (guide TV compris). Réglable aussi depuis l'espace client. Merci yaoun pour l'idée.
