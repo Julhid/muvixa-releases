@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.83 – 2026-12-01
+
+- **Chaînes du direct depuis l'espace client** : la TNT (dans l'ordre des numéros), les thèmes et les bouquets de l'appli apparaissent en tête des catégories, avant celles du fournisseur.
+- **Masquer les doublons** se règle aussi depuis l'espace client, appareil par appareil.
+
 ## 3.82 – 2026-12-01
 
 - **Langue de l'appli** : le changement s'applique tout de suite, sans redémarrer l'appli, et on revient sur Sources & réglages. Sur certains téléphones (Android 17), le redémarrage fermait l'appli sans la rouvrir.

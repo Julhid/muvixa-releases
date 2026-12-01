@@ -1,10 +1,10 @@
 {
-  "versionCode": 3820,
-  "versionName": "3.82",
-  "notes": "Correction : changer la langue de l'appli ne la ferme plus.",
+  "versionCode": 3830,
+  "versionName": "3.83",
+  "notes": "Espace client : la TNT et les catégories de l'appli dans les chaînes du direct.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.82-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.82-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.83-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.83-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []
