@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.73 – 2026-12-01
+
+- **Trakt en production** : MUVIXA n'est plus limitée à 16 comptes Trakt. Les comptes reliés avec l'ancienne version doivent être reliés une fois de plus (Sources & réglages › Trakt).
+- **Synchronisation** : le texte explique maintenant que tes sources sont aussi synchronisées, chiffrées avec ton code.
+- **À propos** : mention Trakt ajoutée.
+
 ## 3.72 – 2026-12-01
 
 - **Favoris à la télécommande** : appui long sur une chaîne › « Ajouter aux favoris » (ou « Retirer des favoris »), sans viser le petit cœur.
