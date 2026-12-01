@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.84 – 2026-12-02
+
+- **Taille du texte** : Sources & réglages › Apparence, de Petite à Très grande, pour toute l'appli (guide TV compris). Réglable aussi depuis l'espace client. Merci yaoun pour l'idée.
+- **Envoyer le rapport à MUVIXA** : en un clic, sans copier-coller, même sur TV. L'appli affiche un code (R-XXXXX) à donner sur le forum ou à l'assistance. Le rapport masque toujours tes identifiants.
+
 ## 3.83 – 2026-12-01
 
 - **Chaînes du direct depuis l'espace client** : la TNT (dans l'ordre des numéros), les thèmes et les bouquets de l'appli apparaissent en tête des catégories, avant celles du fournisseur.
