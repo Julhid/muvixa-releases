@@ -257,6 +257,12 @@ Ce dépôt sert à **publier** MUVIXA. Le code source n'y figure pas.
 | [`latest.json`](latest.json) | Manifeste lu par l'appli pour proposer les mises à jour |
 | [`CHANGELOG.md`](CHANGELOG.md) | Historique des versions |
 
+## Services tiers
+
+- **Trakt** (suivi de visionnage, facultatif) : MUVIXA utilise Trakt mais n'est ni approuvé ni certifié par Trakt.
+  *MUVIXA uses Trakt but is not endorsed or certified by Trakt.*
+- **TMDB** (affiches, fiches, bandes-annonces) : ce produit utilise l'API TMDB mais n'est ni approuvé ni certifié par TMDB.
+
 ---
 
 <div align="center">

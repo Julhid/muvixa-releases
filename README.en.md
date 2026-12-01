@@ -260,6 +260,11 @@ This repository is used to **publish** MUVIXA. The source code is not included.
 | [`latest.json`](latest.json) | Manifest the app reads to offer updates |
 | [`CHANGELOG.md`](CHANGELOG.md) | Version history (French) |
 
+## Third-party services
+
+- **Trakt** (optional watch tracking): MUVIXA uses Trakt but is not endorsed or certified by Trakt.
+- **TMDB** (posters, details, trailers): this product uses the TMDB API but is not endorsed or certified by TMDB.
+
 ---
 
 <div align="center">
