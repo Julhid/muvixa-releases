@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.69 – 2026-12-01
+
+- Synchronisation : une source ajoutée depuis l'espace client sur muvixa.app (ou depuis un autre appareil) n'est plus jamais perdue, même si cet appareil a modifié ses sources entre-temps.
+
 ## 3.68 – 2026-12-01
 
 - Accueil, Films, Séries : les affiches du haut se font défiler à la main, en glissant au doigt, avec les flèches ‹ › à la télécommande ou en touchant les petits points. Le défilement automatique repart ensuite depuis l'affiche choisie.
