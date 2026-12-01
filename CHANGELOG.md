@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.76 – 2026-12-01
+
+- **Android 16** : MUVIXA cible maintenant Android 16, comme l'exige Google Play pour toute nouvelle version.
+- **Lecteur** : le bouton Retour (télécommande, geste ou bouton à l'écran) passe par le système de retour officiel d'Android. Il ferme toujours d'abord le panneau ouvert, puis la petite fenêtre, puis le lecteur.
+
 ## 3.75 – 2026-12-01
 
 - **Mon compte MUVIXA** : dans À propos, un lien ouvre ton espace sur muvixa.app (licence, appareils reliés, factures). Sur TV, un QR code à scanner avec le téléphone.
