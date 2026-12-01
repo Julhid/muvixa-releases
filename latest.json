@@ -1,10 +1,10 @@
 {
-  "versionCode": 3700,
-  "versionName": "3.70",
-  "notes": "Compatibilité avec les appareils récents (pages mémoire de 16 Ko) et connexions sécurisées renforcées.",
+  "versionCode": 3710,
+  "versionName": "3.71",
+  "notes": "Synchronisation plus sûre et sources renommées depuis le web.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.70-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.70-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.71-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.71-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

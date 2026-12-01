@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.71 – 2026-12-01
+
+- Synchronisation : ton code n'est plus jamais envoyé, seulement son empreinte. Le code sert de clé de chiffrement à tes sources : nos serveurs ne peuvent donc plus les lire, même en théorie.
+- Une source renommée depuis ton espace client sur muvixa.app prend son nouveau nom sur tous tes appareils à la synchronisation suivante.
+
 ## 3.70 – 2026-12-01
 
 - Moteur VLC mis à jour (3.6.5) : compatible avec les téléphones et TV récents qui utilisent des pages mémoire de 16 Ko (exigence Google).
