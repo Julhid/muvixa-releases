@@ -1,10 +1,10 @@
 {
-  "versionCode": 3760,
-  "versionName": "3.76",
-  "notes": "Compatibilité Android 16 : le bouton et le geste Retour passent par le système de retour d'Android dans le lecteur.",
+  "versionCode": 3770,
+  "versionName": "3.77",
+  "notes": "Portails Stalker (codes MAC) : la mosaïque, les enregistrements et les téléchargements utilisent aussi l'identité d'une box MAG.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.76-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.76-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.77-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.77-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.77 – 2026-12-01
+
+- **Portails Stalker (codes MAC)** : comme la lecture depuis la 3.74, la mosaïque, les enregistrements et les téléchargements se présentent maintenant comme une box MAG. Certains serveurs les refusaient.
+
 ## 3.76 – 2026-12-01
 
 - **Android 16** : MUVIXA cible maintenant Android 16, comme l'exige Google Play pour toute nouvelle version.
