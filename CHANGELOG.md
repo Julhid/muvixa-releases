@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.86 – 2026-12-02
+
+- **Profils depuis l'espace client** : prénom, avatar ou photo, profil enfant (heures autorisées, minutes par jour). Le code du profil est demandé s'il en a un.
+- **Compteur anonyme** : une fois par jour, l'appli signale sa version, le type et le modèle d'appareil et sa langue, pour compter les appareils actifs. Aucun identifiant, rien sur ce que tu regardes. Détails dans la politique de confidentialité.
+
 ## 3.85 – 2026-12-02
 
 - **Mode grand écran simplifié** (Sources & réglages › Apparence) : l'accueil ne montre plus que les chaînes favorites (ou la TNT) en très grandes tuiles, avec l'heure et deux gros boutons. Ni films ni séries. Idéal pour les personnes âgées.
