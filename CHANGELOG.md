@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.81 – 2026-12-01
+
+- **Langue de l'appli** : changer de langue ne ferme plus l'appli (Android 16 et 17). Elle redémarre d'elle-même dans la nouvelle langue.
+- **Pays chargés depuis l'espace client** : sur muvixa.app, Mon compte › Réglages de mes appareils, coche les pays et langues à charger en plus du français (Royaume-Uni, Espagne…), appareil par appareil. Moins de chaînes chargées, c'est une appli plus légère sur les petites box.
+- **Chaînes du direct depuis l'espace client** : favoris, ordre (glisser-déposer), noms et chaînes masquées, pour chaque profil. La liste des chaînes chargées est envoyée chiffrée, à part, seulement quand elle change.
+
 ## 3.80 – 2026-12-01
 
 - **Catégories depuis l'espace client** : sur muvixa.app, Mon compte › Réglages de mes appareils › Catégories. Masque ou épingle les catégories du direct, des films et des séries pour chaque profil, ou d'un coup par pays et langue (ex. tout le Royaume-Uni). Le changement suit le profil sur tous tes appareils.
