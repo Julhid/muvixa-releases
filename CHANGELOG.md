@@ -2,6 +2,13 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.72 – 2026-12-01
+
+- **Favoris à la télécommande** : appui long sur une chaîne › « Ajouter aux favoris » (ou « Retirer des favoris »), sans viser le petit cœur.
+- **Recherche** : bouton « Effacer » pour vider les recherches récentes.
+- **Portails Stalker** : options avancées facultatives pour saisir le numéro de série (SN), le Device ID et le Device ID 2 donnés par certains fournisseurs.
+- **Format d'image** : le format choisi (Adapter, Remplir, Étirer) est gardé d'une chaîne ou d'un épisode à l'autre, y compris avec le lecteur VLC, qui le perdait au changement de vidéo.
+
 ## 3.71 – 2026-12-01
 
 - Synchronisation : ton code n'est plus jamais envoyé, seulement son empreinte. Le code sert de clé de chiffrement à tes sources : nos serveurs ne peuvent donc plus les lire, même en théorie.
