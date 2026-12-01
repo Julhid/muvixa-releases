@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.82 – 2026-12-01
+
+- **Langue de l'appli** : le changement s'applique tout de suite, sans redémarrer l'appli, et on revient sur Sources & réglages. Sur certains téléphones (Android 17), le redémarrage fermait l'appli sans la rouvrir.
+
 ## 3.81 – 2026-12-01
 
 - **Langue de l'appli** : changer de langue ne ferme plus l'appli (Android 16 et 17). Elle redémarre d'elle-même dans la nouvelle langue.
