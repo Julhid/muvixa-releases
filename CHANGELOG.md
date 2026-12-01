@@ -2,6 +2,15 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.78 – 2026-12-01
+
+- **Replay** : une barre de progression couvre toute l'émission, même quand le fournisseur ne donne pas sa durée. On s'y déplace au doigt ou avec ◀ ▶ (de plus en plus vite si on maintient). Les boutons avancer/reculer vont aussi plus loin quand on appuie plusieurs fois d'affilée (10 s, 30 s, 1 min, 2 min).
+- **Synchronisation au démarrage** : elle attend maintenant la fin du chargement. Avant, sur box, la licence était réactivée et toutes les sources réimportées à chaque ouverture (lent, et beaucoup de mémoire utilisée).
+- **Forfait** : un appareil passé à Premium libère les abonnements qu'il réservait au temps du forfait gratuit, pour qu'un autre appareil puisse les utiliser.
+- **Listes M3U** : films et séries reconnus même sans extension de fichier (type annoncé par la liste, catégorie VOD, titre avec année ou S01E01).
+- **VPN** : l'indicateur ne dit plus « VPN actif » quand le VPN est coupé (NordVPN laissait une connexion en veille).
+- **Catégories** : dans « Catégories du fournisseur », l'œil barré masque une catégorie (ex. chaînes, films ou séries UK) ; bouton « Gérer les catégories » pour tout régler par pays et langue.
+
 ## 3.77 – 2026-12-01
 
 - **Portails Stalker (codes MAC)** : comme la lecture depuis la 3.74, la mosaïque, les enregistrements et les téléchargements se présentent maintenant comme une box MAG. Certains serveurs les refusaient.

@@ -1,10 +1,10 @@
 {
-  "versionCode": 3770,
-  "versionName": "3.77",
-  "notes": "Portails Stalker (codes MAC) : la mosaïque, les enregistrements et les téléchargements utilisent aussi l'identité d'une box MAG.",
+  "versionCode": 3780,
+  "versionName": "3.78",
+  "notes": "Replay : barre pour se déplacer et avance rapide. Synchronisation plus légère au démarrage. Films et séries des listes M3U mieux reconnus.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.77-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.77-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.78-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.78-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []
