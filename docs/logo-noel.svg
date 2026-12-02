@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 108 108" role="img" aria-label="MUVIXA">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6D28D9"/><stop offset="0.5" stop-color="#4338CA"/><stop offset="1" stop-color="#0891B2"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="0.37" cy="0.31" r="0.56">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.33"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF4D6D"/><stop offset="1" stop-color="#C8102E"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE58A"/><stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" rx="26" fill="url(#bg)"/>
+  <circle cx="54" cy="54" r="46" fill="url(#shine)"/>
+  <g fill="#FFFFFF" fill-opacity="0.55">
+    <circle cx="16" cy="22" r="1.6"/><circle cx="90" cy="58" r="1.4"/><circle cx="22" cy="60" r="1.1"/>
+    <circle cx="86" cy="86" r="1.6"/><circle cx="62" cy="16" r="1.2"/><circle cx="14" cy="88" r="1.3"/><circle cx="94" cy="20" r="1"/>
+  </g>
+  <path fill="#000" fill-opacity="0.2" d="M35,74V37h8.5l11.5,15.5 11.5,-15.5H75v37h-8.5V52L55,67.5 43.5,52v22z"/>
+  <path fill="#FFF" d="M33,72V35h8.5l11.5,15.5 11.5,-15.5H73v37h-8.5V50L53,65.5 41.5,50v22z"/>
+  <!-- bonnet de Noël posé sur la première branche du M -->
+  <path fill="#000" fill-opacity="0.18" d="M31.5,37.5 C33,27 40,19 51,17.5 C47,22 45.5,28 46,36.5 Z"/>
+  <path fill="url(#hat)" d="M30,35.5 C31.5,25 38.5,17 49.5,15.5 C45.5,20 44,26 44.5,34.5 Z"/>
+  <rect x="27.5" y="32" width="19.5" height="6" rx="3" fill="#FFFFFF"/>
+  <circle cx="50" cy="15.5" r="3.6" fill="#FFFFFF"/>
+  <!-- étoile dorée à la place du point -->
+  <path fill="url(#gold)" d="M78,25.5l2.1,4.6 5,0.6 -3.7,3.4 1,4.9 -4.4,-2.5 -4.4,2.5 1,-4.9 -3.7,-3.4 5,-0.6z"/>
+  <!-- guirlande -->
+  <path d="M30,80 Q42,84.5 54,80 T78,80" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="0.9"/>
+  <circle cx="34" cy="81.6" r="2.3" fill="#FF4D6D"/><circle cx="43" cy="82.6" r="2.3" fill="#FBBF24"/>
+  <circle cx="52" cy="81" r="2.3" fill="#34D399"/><circle cx="61" cy="78.8" r="2.3" fill="#F472B6"/>
+  <circle cx="70" cy="79.2" r="2.3" fill="#22D3EE"/><circle cx="77" cy="80.6" r="2.3" fill="#FF4D6D"/>
+</svg>
