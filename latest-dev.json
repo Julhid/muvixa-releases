@@ -1,9 +1,9 @@
 {
-  "versionCode": 4040,
-  "versionName": "4.04",
-  "notes": "- Statistiques de stabilité anonymes (nombre de plantages et de fermetures anormales par version, sans identifiant) pour décider du passage en version stable.\n- Reprend toutes les nouveautés de la 4.03.",
+  "versionCode": 4050,
+  "versionName": "4.05",
+  "notes": "- Sur box, la nouvelle version est de nouveau proposée à l'ouverture après avoir utilisé « Quitter » (l'appli restait en mémoire et ne revérifiait pas).\n- « Plus tard » : la fenêtre revient à l'ouverture suivante après 12 h au lieu de ne plus jamais s'afficher pour cette version.\n- Statistiques de stabilité anonymes (depuis la 4.04).",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.04-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.04-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.05-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.05-armeabi-v7a.apk"
   }
 }
