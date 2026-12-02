@@ -1,10 +1,10 @@
 {
-  "versionCode": 3960,
-  "versionName": "3.96",
-  "notes": "La mise à jour de ta liste se termine même si tu quittes l'appli juste après l'avoir ouverte. Rapports plus précis.",
+  "versionCode": 3970,
+  "versionName": "3.97",
+  "notes": "Bouton Format corrigé avec le moteur VLC.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.96-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.96-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.97-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.97-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

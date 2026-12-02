@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.97 – 2026-12-02
+
+- Lecteur : le bouton Format agit aussi avec le moteur VLC (souvent utilisé pour les films et séries) : Adapter, Remplir (l'image remplit l'écran, les bords sont rognés) et Étirer, comme avec ExoPlayer. Merci cacou13.
+
 ## 3.96 – 2026-12-02
 
 - Sources : l'actualisation de la liste se termine même si on quitte MUVIXA juste après l'avoir ouverte (avant, elle recommençait à zéro à chaque ouverture). Une notification discrète s'affiche pendant la mise à jour.
