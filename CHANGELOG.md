@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.93 – 2026-12-02
+
+- Menu Plus : la tuile « Mises à jour » ouvre une fenêtre avec le canal (Stable / Dev), la vérification et l'installation.
+- Réglages : la section « Mises à jour » (en doublon) est retirée.
+- Une vérification qui échoue (réseau, serveur) est signalée au lieu d'afficher « Tu as la dernière version ».
+
 ## 3.92 – 2026-12-02
 
 - Espace client : le guide TV et la recherche d'émission s'affichent aussi quand aucun favori n'est une chaîne du direct (chaînes TNT, puis premières chaînes affichées ayant un guide).

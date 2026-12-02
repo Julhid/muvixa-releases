@@ -1,10 +1,10 @@
 {
-  "versionCode": 3920,
-  "versionName": "3.92",
-  "notes": "Espace client : le guide TV et la recherche d'émission s'affichent même sans chaîne en favori (TNT puis chaînes ayant un guide).",
+  "versionCode": 3930,
+  "versionName": "3.93",
+  "notes": "Mises à jour : la tuile du menu Plus ouvre une fenêtre (canal, vérification, installation). Section en doublon retirée des réglages.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.92-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.92-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.93-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.93-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []
