@@ -1,9 +1,9 @@
 {
-  "versionCode": 4050,
-  "versionName": "4.05",
-  "notes": "- Sur box, la nouvelle version est de nouveau proposée à l'ouverture après avoir utilisé « Quitter » (l'appli restait en mémoire et ne revérifiait pas).\n- « Plus tard » : la fenêtre revient à l'ouverture suivante après 12 h au lieu de ne plus jamais s'afficher pour cette version.\n- Statistiques de stabilité anonymes (depuis la 4.04).",
+  "versionCode": 4060,
+  "versionName": "4.06",
+  "notes": "- Télécommande du téléphone : les flèches, OK et Retour agissent maintenant sur la fenêtre ouverte par-dessus l'écran (détail d'un programme, Me rappeler, Enregistrer…) au lieu de l'écran derrière.\n- Reprend les nouveautés de la 4.05 (mise à jour proposée après « Quitter » sur box).",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.05-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.05-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.06-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.06-armeabi-v7a.apk"
   }
 }
