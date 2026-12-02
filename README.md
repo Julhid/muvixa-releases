@@ -41,10 +41,10 @@
 
 <div align="center">
 
-[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.90-arm64-v8a.apk)
-[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.90-armeabi-v7a.apk)
+[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.91-arm64-v8a.apk)
+[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.91-armeabi-v7a.apk)
 
-<sub>Version 3.90 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
+<sub>Version 3.91 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
 
 </div>
 
@@ -131,7 +131,7 @@ Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de
 - **Catégories** à masquer ou épingler, par pays et langue, pour chaque profil.
 - **Chaînes du direct** : TNT en tête, favoris, ordre par glisser-déposer, noms, chaînes masquées.
 - **Profils** : prénom, avatar ou photo, limites des profils enfants (code du profil demandé).
-- **Enregistrer ou se faire rappeler une émission à distance** depuis le guide des chaînes favorites, avec une **recherche** (« Columbo », « PSG »…), et voir, annuler ou supprimer les enregistrements de la box.
+- **Enregistrer ou se faire rappeler une émission à distance** depuis le guide des chaînes favorites, avec une **recherche** (« Columbo », « Koh-Lanta »…), et voir, annuler ou supprimer les enregistrements de la box.
 - **Séries entières** : « toutes les diffusions » d'une émission, à enregistrer ou en **rappel** à chaque diffusion, la box programme d'elle-même chaque nouvelle diffusion trouvée dans le guide (aussi depuis l'appli, dans la fiche d'un programme).
 - **Conflits d'enregistrement** signalés (deux enregistrements en même temps sur le même abonnement), et **notification sur le téléphone** quand la box a fini d'enregistrer.
 - Tout part **chiffré avec ton code de synchronisation** : le serveur ne peut lire ni tes sources, ni tes chaînes.
@@ -152,7 +152,7 @@ Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de
 
 ### Sur une TV Android
 1. Installe une appli de téléchargement depuis le Play Store de la TV (par exemple *Downloader*), ou copie l'APK sur une clé USB.
-2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.90-armeabi-v7a.apk`
+2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.91-armeabi-v7a.apk`
 3. Autorise l'installation d'applis inconnues pour cette appli quand la TV le demande.
 
 ### Mises à jour

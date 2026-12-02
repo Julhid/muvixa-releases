@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.91 – 2026-12-02
+
+- **Enregistrer depuis l'espace client** : le guide envoyé au site comprend maintenant la TNT en plus des favoris, pour avoir toujours un guide où chercher. Le journal indique ce qui a été envoyé (utile si le guide reste vide).
+
 ## 3.90 – 2026-12-02
 
 - **Correction** : avec beaucoup de chaînes, les favoris pouvaient manquer dans la liste envoyée à l'espace client, et le guide « Enregistrer une émission » restait vide. Les favoris, la TNT et les catégories de l'appli sont maintenant toujours envoyés.
@@ -9,7 +13,7 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 
 ## 3.89 – 2026-12-02
 
-- **Toutes les diffusions** : dans la fiche d'un programme (guide), « Toutes les diffusions » programme chaque nouvelle diffusion trouvée dans le guide. Aussi depuis l'espace client, avec la recherche (« Columbo », « PSG »…). Liste des séries suivies dans Plus › Enregistrements.
+- **Toutes les diffusions** : dans la fiche d'un programme (guide), « Toutes les diffusions » programme chaque nouvelle diffusion trouvée dans le guide. Aussi depuis l'espace client, avec la recherche (« Columbo », « Koh-Lanta »…). Liste des séries suivies dans Plus › Enregistrements.
 - **Conflits d'enregistrement** : une alerte quand deux enregistrements se chevauchent sur le même abonnement (souvent une seule connexion autorisée). Aussi signalés dans l'espace client.
 - **Enregistrement terminé** : notification « Columbo est enregistré », sur l'appareil qui enregistre et sur tes autres appareils (le téléphone quand c'est la box qui enregistre).
 - **Espace client** : recherche d'une émission dans le guide de toutes les chaînes favorites.
