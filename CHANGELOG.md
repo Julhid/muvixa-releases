@@ -2,6 +2,13 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.94 – 2026-12-02
+
+- Télécommande téléphone : passe désormais par muvixa.app ; nouvel onglet **Clavier** (le texte tapé s'écrit dans le champ sélectionné sur la TV, Entrée valide) et flèches, OK, retour, menu.
+- Mises à jour (Plus › Mises à jour) : installation **automatique**, **en quittant** l'appli ou **manuelle** (demande de str35m).
+- Enregistrements : ceux faits sur la box se regardent sur le téléphone, à la maison (Sur mes autres appareils).
+- Ma liste : **Partager ma liste** (code ou lien muvixa.app/l/…) et **Importer une liste** ; seuls les noms sont partagés.
+
 ## 3.93 – 2026-12-02
 
 - Menu Plus : la tuile « Mises à jour » ouvre une fenêtre avec le canal (Stable / Dev), la vérification et l'installation.

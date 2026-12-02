@@ -41,10 +41,10 @@
 
 <div align="center">
 
-[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.93-arm64-v8a.apk)
-[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.93-armeabi-v7a.apk)
+[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.94-arm64-v8a.apk)
+[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.94-armeabi-v7a.apk)
 
-<sub>Version 3.93 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
+<sub>Version 3.94 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
 
 </div>
 
@@ -111,7 +111,9 @@
 - **Seulement ta langue** : français de France par défaut, ou anglais, espagnol, allemand, italien, portugais, néerlandais, polonais. Le reste n'est pas chargé, ce qui allège beaucoup l'appli sur les TV. Films et séries désactivables source par source.
 - **Mode grand écran simplifié** : l'accueil réduit aux chaînes favorites (ou à la TNT) en très grand, sans films ni séries. Idéal pour les personnes âgées.
 - **Taille du texte** réglable dans toute l'appli, guide TV compris.
-- **Le téléphone devient une télécommande** (QR code), et le bouton « Sur la TV » lance un film du téléphone sur le téléviseur. Tes liens s'ajoutent aussi **depuis un ordinateur**, en ouvrant l'adresse affichée sous le QR code.
+- **Le téléphone devient une télécommande et un clavier** (QR code) : flèches, OK, retour, et tu tapes ta recherche ou tes identifiants sur le téléphone, le texte s'écrit sur la TV. Le bouton « Sur la TV » lance un film du téléphone sur le téléviseur. Tes liens s'ajoutent aussi **depuis un ordinateur**, en ouvrant l'adresse affichée sous le QR code.
+- **Les enregistrements de la box se regardent sur le téléphone** (Plus › Enregistrements › Sur mes autres appareils), à la maison, quand la box est allumée.
+- **Partage ta liste** de favoris avec un code ou un lien : la personne retrouve les mêmes chaînes, films et séries chez son propre fournisseur (seuls les noms sont partagés).
 - **Chromecast**, image dans l'image, incrustation d'une deuxième chaîne, **mosaïque** jusqu'à 4 chaînes, Assistant Google.
 - Synchronisation des favoris, profils et reprises entre tes appareils.
 - Rangées MUVIXA sur l'écran d'accueil d'Android TV (favoris, TNT, à l'affiche, reprise de lecture).
@@ -152,13 +154,16 @@ Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de
 
 ### Sur une TV Android
 1. Installe une appli de téléchargement depuis le Play Store de la TV (par exemple *Downloader*), ou copie l'APK sur une clé USB.
-2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.93-armeabi-v7a.apk`
+2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.94-armeabi-v7a.apk`
 3. Autorise l'installation d'applis inconnues pour cette appli quand la TV le demande.
 
 ### Mises à jour
-MUVIXA vérifie toute seule s'il existe une nouvelle version et te la propose. Sur TV, elle est même téléchargée en arrière-plan : il ne reste qu'à appuyer sur « Installer ». Elle s'installe par-dessus l'ancienne, sans perdre tes réglages.
+MUVIXA vérifie toute seule s'il existe une nouvelle version. Elle s'installe par-dessus l'ancienne, sans perdre tes réglages. Dans **Plus › Mises à jour**, tu choisis comment :
+- **Automatique** (par défaut) : téléchargée en arrière-plan (Wi-Fi) et proposée à l'ouverture.
+- **En quittant** : téléchargée en arrière-plan, l'installation se lance quand tu quittes MUVIXA, jamais pendant que tu regardes.
+- **Manuelle** : rien ne se fait tout seul, tu vérifies et installes toi-même.
 
-Deux canaux au choix (Plus › Sources & réglages › Mise à jour) :
+Deux canaux au choix (Plus › Mises à jour) :
 - **Stable** (par défaut) : les versions testées, conseillées au quotidien.
 - **Dev (essais)** : les nouveautés en avant-première, pour les testeurs. Elles peuvent avoir des défauts : merci de les signaler !
 

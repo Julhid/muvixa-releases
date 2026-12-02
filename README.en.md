@@ -44,10 +44,10 @@
 
 <div align="center">
 
-[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.93-arm64-v8a.apk)
-[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.93-armeabi-v7a.apk)
+[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.94-arm64-v8a.apk)
+[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.94-armeabi-v7a.apk)
 
-<sub>Version 3.93 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
+<sub>Version 3.94 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
 
 </div>
 
@@ -114,7 +114,9 @@
 - **Only your language**: French by default, or English, Spanish, German, Italian, Portuguese, Dutch, Polish. The rest isn't loaded, which makes the app much lighter on TVs. Movies and series can be turned off source by source.
 - **Simplified big-screen mode**: a home screen reduced to favourite channels (or free-to-air TV) in very large tiles, without movies or series. Ideal for older people.
 - **Text size** adjustable across the whole app, TV guide included.
-- **Your phone becomes a remote** (QR code), and the "On the TV" button starts a movie from the phone on the television. You can also add your links **from a computer**, by opening the address shown under the QR code.
+- **Your phone becomes a remote and a keyboard** (QR code): arrows, OK, back, and you type your search or logins on the phone while the text appears on the TV. The "On the TV" button starts a movie from the phone on the television. You can also add your links **from a computer**, by opening the address shown under the QR code.
+- **Watch the box's recordings on your phone** (More › Recordings › On my other devices), at home, while the box is on.
+- **Share your list** of favourites with a code or a link: the other person finds the same channels, movies and series at their own provider (only names are shared).
 - **Chromecast**, picture-in-picture, second-channel overlay, **multiview** up to 4 channels, Google Assistant.
 - Favourites, profiles and playback positions synced across your devices.
 - MUVIXA rows on the Android TV home screen (favourites, French TV, new releases, continue watching).
@@ -155,13 +157,16 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 
 ### On an Android TV
 1. Install a downloader app from the TV's Play Store (for example *Downloader*), or copy the APK to a USB stick.
-2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.93-armeabi-v7a.apk`
+2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.94-armeabi-v7a.apk`
 3. Allow installing unknown apps for that app when the TV asks.
 
 ### Updates
-MUVIXA checks for new versions on its own and offers them to you. On TV, they are even downloaded in the background: just press "Install". They install over the old one without losing your settings.
+MUVIXA checks for new versions on its own. They install over the old one without losing your settings. In **More › Updates**, choose how:
+- **Automatic** (default): downloaded in the background (Wi-Fi) and offered when you open the app.
+- **On exit**: downloaded in the background, installation starts when you leave MUVIXA, never while you're watching.
+- **Manual**: nothing happens on its own, you check and install yourself.
 
-Two channels to choose from (More › Sources & settings › Update):
+Two channels to choose from (More › Updates):
 - **Stable** (default): tested versions, recommended for everyday use.
 - **Dev (preview)**: new features first, for testers. They may have bugs: please report them!
 
