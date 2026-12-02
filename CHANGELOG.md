@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.88 – 2026-12-02
+
+- **Enregistrements à distance** : sur muvixa.app, la liste des enregistrements de chaque appareil (programmés, en cours, terminés), à annuler ou supprimer d'un clic.
+- **Rappels à distance** : 🔔 depuis le guide des favoris sur le site, l'appareil te prévient au début de l'émission.
+- **GitHub** : présentation mise à jour avec toutes les nouveautés (espace client, mode simplifié, langue du contenu, taille du texte…).
+
 ## 3.87 – 2026-12-02
 
 - **Enregistrer depuis l'espace client** : sur muvixa.app, Mon compte › Réglages de mes appareils › Enregistrer une émission. Choisis la box, une chaîne favorite et l'émission dans le guide : la box la programme à sa synchronisation suivante, même si tu n'es pas à la maison.

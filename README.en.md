@@ -44,10 +44,10 @@
 
 <div align="center">
 
-[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.87-arm64-v8a.apk)
-[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.87-armeabi-v7a.apk)
+[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.88-arm64-v8a.apk)
+[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.88-armeabi-v7a.apk)
 
-<sub>Version 3.87 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
+<sub>Version 3.88 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
 
 </div>
 
@@ -111,19 +111,31 @@
 
 ### 🏠 For the whole household
 - **Profiles** with avatar (emoji or a **photo** from your phone), PIN and parental control; kids profiles with **screen time**.
-- **French content by default**: other languages are hidden (configurable), which makes the app much lighter on TVs.
+- **Only your language**: French by default, or English, Spanish, German, Italian, Portuguese, Dutch, Polish. The rest isn't loaded, which makes the app much lighter on TVs. Movies and series can be turned off source by source.
+- **Simplified big-screen mode**: a home screen reduced to favourite channels (or free-to-air TV) in very large tiles, without movies or series. Ideal for older people.
+- **Text size** adjustable across the whole app, TV guide included.
 - **Your phone becomes a remote** (QR code), and the "On the TV" button starts a movie from the phone on the television. You can also add your links **from a computer**, by opening the address shown under the QR code.
 - **Chromecast**, picture-in-picture, second-channel overlay, **multiview** up to 4 channels, Google Assistant.
 - Favourites, profiles and playback positions synced across your devices.
 - MUVIXA rows on the Android TV home screen (favourites, French TV, new releases, continue watching).
 - Interface in **8 languages**: French, English, Spanish, German, Italian, Portuguese, Dutch and Polish.
-- **Subscription validity** clearly shown (end date and days left), with a reminder before it expires.
+- **Subscription validity** clearly shown (end date and days left), with a reminder before it expires, and a **broken source flagged** when it hasn't responded for 3 days.
 - **Trailers** (with your TMDB key, which you can check in the settings): a “Trailer” button on detail pages and in the home carousel, plus a muted trailer behind the featured poster.
 - **Trakt**: link your account with a code (Sources & settings › Trakt); what you watch is recorded on Trakt and your Trakt history shows as watched.
 - **VPN indicator** in More, and an **app shortcut** (your VPN, for example) to open it without leaving MUVIXA.
 - **My plan** (More › My plan): licence key bought or gifted on [muvixa.app](https://muvixa.app/go/github-site-en), lifetime licence for msieurlolo forum members.
 - **Encrypted backup** to a file, protected by your password (sources, profiles, favourites, resume points, settings).
 - Starts with the TV, Quit button, colour themes, viewing statistics.
+- **Send the report to MUVIXA** in one tap (even on TV): the app shows a code to share on the forum or with support.
+
+### 💻 Control your screens from your account
+On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices’ settings (with sync):
+- **Remote settings**, per device or all at once: video engine, quality, buffer, languages, subtitles, text size, loaded countries, simplified mode. Applied the next time the device opens, even if it was off.
+- **Categories** to hide or pin, by country and language, for each profile.
+- **Live channels**: free-to-air first, favourites, drag-and-drop order, names, hidden channels.
+- **Profiles**: name, avatar or photo, kids limits (profile code required).
+- **Record or get a reminder remotely** from your favourite channels’ guide, and view, cancel or delete the box's recordings.
+- Everything is **encrypted with your sync code**: the server can read neither your sources nor your channels.
 
 ## Installation
 
@@ -141,7 +153,7 @@
 
 ### On an Android TV
 1. Install a downloader app from the TV's Play Store (for example *Downloader*), or copy the APK to a USB stick.
-2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.87-armeabi-v7a.apk`
+2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.88-armeabi-v7a.apk`
 3. Allow installing unknown apps for that app when the TV asks.
 
 ### Updates
@@ -166,7 +178,7 @@ Supported formats: `get.php` and `player_api.php` links (Xtream Codes), **Stalke
 - Your IPTV credentials stay **on your device**.
 - Syncing between devices is **encrypted on the device** (AES-256-GCM, key derived from your code). The server only receives an unreadable blob.
 - The phone remote uses an end-to-end encrypted channel.
-- No ads, no trackers, no account to create.
+- No ads, no trackers, no account to create. Only an anonymous counter (version, device type and model, language, once a day) counts active devices.
 - Diagnostic reports hide usernames and passwords, and are only sent if **you** choose to.
 
 ## FAQ

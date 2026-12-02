@@ -1,10 +1,10 @@
 {
-  "versionCode": 3870,
-  "versionName": "3.87",
-  "notes": "Enregistrer une émission depuis l'espace client, annonces en bandeau sur l'accueil.",
+  "versionCode": 3880,
+  "versionName": "3.88",
+  "notes": "Enregistrements et rappels gérables depuis l'espace client.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.87-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.87-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.88-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.88-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

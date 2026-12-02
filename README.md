@@ -41,10 +41,10 @@
 
 <div align="center">
 
-[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.87-arm64-v8a.apk)
-[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.87-armeabi-v7a.apk)
+[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.88-arm64-v8a.apk)
+[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.88-armeabi-v7a.apk)
 
-<sub>Version 3.87 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
+<sub>Version 3.88 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
 
 </div>
 
@@ -108,19 +108,31 @@
 
 ### 🏠 Pour toute la maison
 - **Profils** avec avatar (emoji ou **photo** de ton téléphone), code et contrôle parental ; profils enfants avec **temps d'écran**.
-- **Français de France par défaut** : contenus étrangers masqués (réglable), ce qui allège beaucoup l'appli sur les TV.
+- **Seulement ta langue** : français de France par défaut, ou anglais, espagnol, allemand, italien, portugais, néerlandais, polonais. Le reste n'est pas chargé, ce qui allège beaucoup l'appli sur les TV. Films et séries désactivables source par source.
+- **Mode grand écran simplifié** : l'accueil réduit aux chaînes favorites (ou à la TNT) en très grand, sans films ni séries. Idéal pour les personnes âgées.
+- **Taille du texte** réglable dans toute l'appli, guide TV compris.
 - **Le téléphone devient une télécommande** (QR code), et le bouton « Sur la TV » lance un film du téléphone sur le téléviseur. Tes liens s'ajoutent aussi **depuis un ordinateur**, en ouvrant l'adresse affichée sous le QR code.
 - **Chromecast**, image dans l'image, incrustation d'une deuxième chaîne, **mosaïque** jusqu'à 4 chaînes, Assistant Google.
 - Synchronisation des favoris, profils et reprises entre tes appareils.
 - Rangées MUVIXA sur l'écran d'accueil d'Android TV (favoris, TNT, à l'affiche, reprise de lecture).
 - Interface en **8 langues** : français, anglais, espagnol, allemand, italien, portugais, néerlandais et polonais (suit la langue de l'appareil, réglable).
-- **Validité de l'abonnement** bien visible (date de fin et jours restants), alerte avant l'expiration.
+- **Validité de l'abonnement** bien visible (date de fin et jours restants), alerte avant l'expiration, et **source en panne signalée** quand elle ne répond plus depuis 3 jours.
 - **Bandes-annonces** (avec ta clé TMDB, vérifiable dans les réglages) : bouton « Bande-annonce » sur les fiches et le carrousel d'accueil, et bande-annonce muette en fond de l'affiche à la une.
 - **Trakt** : relie ton compte avec un code (Sources & réglages › Trakt) ; ce que tu regardes est noté sur Trakt et ton historique Trakt s'affiche en « vu ».
 - **Indicateur VPN** dans Plus, et **raccourci vers une autre appli** (ton VPN par exemple) pour l'ouvrir sans quitter MUVIXA.
 - **Mon forfait** (Plus › Mon forfait) : clé de licence achetée ou offerte sur [muvixa.app](https://muvixa.app/go/github-site), licence à vie pour les membres du forum msieurlolo.
 - **Sauvegarde chiffrée** dans un fichier, protégée par ton mot de passe (sources, profils, favoris, reprises, réglages).
 - Démarrage automatique avec la TV, bouton Quitter, thèmes de couleurs, statistiques de visionnage.
+- **Envoyer le rapport à MUVIXA** en un clic (même sur TV) : l'appli affiche un code à donner sur le forum ou à l'assistance.
+
+### 💻 Pilote tes écrans depuis ton espace client
+Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de mes appareils (avec la synchronisation) :
+- **Réglages à distance**, appareil par appareil ou tous d'un coup : moteur vidéo, qualité, mémoire tampon, langues, sous-titres, taille du texte, pays chargés, mode simplifié. Appliqués à la prochaine ouverture, même si l'appareil était éteint.
+- **Catégories** à masquer ou épingler, par pays et langue, pour chaque profil.
+- **Chaînes du direct** : TNT en tête, favoris, ordre par glisser-déposer, noms, chaînes masquées.
+- **Profils** : prénom, avatar ou photo, limites des profils enfants (code du profil demandé).
+- **Enregistrer ou se faire rappeler une émission à distance** depuis le guide des chaînes favorites, et voir, annuler ou supprimer les enregistrements de la box.
+- Tout part **chiffré avec ton code de synchronisation** : le serveur ne peut lire ni tes sources, ni tes chaînes.
 
 ## Installation
 
@@ -138,7 +150,7 @@
 
 ### Sur une TV Android
 1. Installe une appli de téléchargement depuis le Play Store de la TV (par exemple *Downloader*), ou copie l'APK sur une clé USB.
-2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.87-armeabi-v7a.apk`
+2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.88-armeabi-v7a.apk`
 3. Autorise l'installation d'applis inconnues pour cette appli quand la TV le demande.
 
 ### Mises à jour
@@ -163,7 +175,7 @@ Formats acceptés : liens `get.php` et `player_api.php` (Xtream Codes), **portai
 - Tes accès IPTV restent **sur ton appareil**.
 - La synchronisation entre appareils est **chiffrée sur l'appareil** (AES-256-GCM, clé tirée de ton code). Le serveur ne reçoit qu'un bloc illisible.
 - La télécommande par téléphone passe par un canal chiffré de bout en bout.
-- Aucune publicité, aucun traceur, aucun compte à créer.
+- Aucune publicité, aucun traceur, aucun compte à créer. Seul un compteur anonyme (version, type et modèle d'appareil, langue, une fois par jour) compte les appareils actifs.
 - Les rapports de diagnostic masquent identifiants et mots de passe, et ne partent que si **tu** choisis de les envoyer.
 
 ## Questions fréquentes
