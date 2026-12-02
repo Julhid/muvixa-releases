@@ -1,10 +1,10 @@
 {
-  "versionCode": 4000,
-  "versionName": "4.00",
-  "notes": "Fenêtre du code de rapport : les boutons ne débordent plus sur téléphone.",
+  "versionCode": 4010,
+  "versionName": "4.01",
+  "notes": "DNS sécurisé, « Reprendre ici » pour un film commencé sur un autre appareil, et rapport qui donne lui-même son diagnostic.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.00-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.00-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.01-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.01-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

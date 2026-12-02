@@ -44,10 +44,10 @@
 
 <div align="center">
 
-[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.00-arm64-v8a.apk)
-[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.00-armeabi-v7a.apk)
+[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.01-arm64-v8a.apk)
+[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.01-armeabi-v7a.apk)
 
-<sub>Version 4.00 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
+<sub>Version 4.01 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
 
 </div>
 
@@ -116,6 +116,8 @@
 - **Text size** adjustable across the whole app, TV guide included.
 - **Your phone becomes a remote and a keyboard** (QR code): arrows, OK, back, and you type your search or logins on the phone while the text appears on the TV. The "On the TV" button starts a movie from the phone on the television. You can also add your links **from a computer**, by opening the address shown under the QR code.
 - **Watch the box's recordings on your phone** (More › Recordings › On my other devices), at home, while the box is on; you can also delete them from the phone.
+- **Pick up on another device**: a movie started on the phone, the TV offers "Resume here at 42 min".
+- **Secure DNS** (Cloudflare, Google, Quad9, or automatic with fallback) when your ISP's DNS blocks or fails.
 - **Share your list** of favourites with a code or a link: the other person finds the same channels, movies and series at their own provider (only names are shared).
 - **Chromecast**, picture-in-picture, second-channel overlay, **multiview** up to 4 channels, Google Assistant.
 - Favourites, profiles and playback positions synced across your devices.
@@ -157,7 +159,7 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 
 ### On an Android TV
 1. Install a downloader app from the TV's Play Store (for example *Downloader*), or copy the APK to a USB stick.
-2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.00-armeabi-v7a.apk`
+2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.01-armeabi-v7a.apk`
 3. Allow installing unknown apps for that app when the TV asks.
 
 ### Updates

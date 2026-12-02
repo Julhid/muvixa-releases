@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.01 – 2026-12-02
+
+- DNS sécurisé (Sources & réglages) : Automatique (DNS de l'appareil, Cloudflare en secours), Cloudflare, Google ou Quad9, pour les listes, le guide et la lecture ExoPlayer ; bouton vers le « DNS privé » d'Android pour VLC. Merci mimijoe.
+- Accueil : « Reprendre ici à 42 min » pour un film ou un épisode commencé sur un autre appareil ces 3 derniers jours.
+- Rapport : une ligne « Diagnostic » en tête (liste jamais à jour, actualisation qui recommence, horloge décalée, serveurs introuvables, saccades répétées, plantages, abonnement qui expire…).
+
 ## 4.00 – 2026-12-02
 
 - Diagnostic : dans la fenêtre du code de rapport, les boutons sont empilés (Copier le code, puis Envoyer et Fermer) ; sur téléphone, « Envoyer » était coupé et « Fermer » invisible.
