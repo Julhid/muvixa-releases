@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.90 – 2026-12-02
+
+- **Correction** : avec beaucoup de chaînes, les favoris pouvaient manquer dans la liste envoyée à l'espace client, et le guide « Enregistrer une émission » restait vide. Les favoris, la TNT et les catégories de l'appli sont maintenant toujours envoyés.
+- **Rappel à chaque diffusion** : dans la fiche d'un programme, ou depuis la recherche de l'espace client, une alerte au début de chaque épisode d'une série (sans l'enregistrer).
+
 ## 3.89 – 2026-12-02
 
 - **Toutes les diffusions** : dans la fiche d'un programme (guide), « Toutes les diffusions » programme chaque nouvelle diffusion trouvée dans le guide. Aussi depuis l'espace client, avec la recherche (« Columbo », « PSG »…). Liste des séries suivies dans Plus › Enregistrements.

@@ -44,10 +44,10 @@
 
 <div align="center">
 
-[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.89-arm64-v8a.apk)
-[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.89-armeabi-v7a.apk)
+[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.90-arm64-v8a.apk)
+[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.90-armeabi-v7a.apk)
 
-<sub>Version 3.89 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
+<sub>Version 3.90 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
 
 </div>
 
@@ -135,7 +135,7 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 - **Live channels**: free-to-air first, favourites, drag-and-drop order, names, hidden channels.
 - **Profiles**: name, avatar or photo, kids limits (profile code required).
 - **Record or get a reminder remotely** from your favourite channels’ guide, with a **search** (a series, a team…), and view, cancel or delete the box's recordings.
-- **Whole series**: “every airing” of a programme, the box schedules each new airing it finds in the guide (also from the app, on a programme's card).
+- **Whole series**: “every airing” of a programme, recorded or as a **reminder** each time, the box schedules each new airing it finds in the guide (also from the app, on a programme's card).
 - **Recording conflicts** flagged (two recordings at once on the same subscription), and a **notification on your phone** when the box has finished recording.
 - Everything is **encrypted with your sync code**: the server can read neither your sources nor your channels.
 
@@ -155,7 +155,7 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 
 ### On an Android TV
 1. Install a downloader app from the TV's Play Store (for example *Downloader*), or copy the APK to a USB stick.
-2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.89-armeabi-v7a.apk`
+2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-3.90-armeabi-v7a.apk`
 3. Allow installing unknown apps for that app when the TV asks.
 
 ### Updates

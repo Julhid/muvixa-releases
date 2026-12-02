@@ -1,10 +1,10 @@
 {
-  "versionCode": 3890,
-  "versionName": "3.89",
-  "notes": "Séries entières, conflits d'enregistrement signalés, notification quand la box a fini d'enregistrer.",
+  "versionCode": 3900,
+  "versionName": "3.90",
+  "notes": "Guide des enregistrements à distance corrigé, rappels à chaque diffusion d'une série.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.89-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.89-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.90-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.90-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []
