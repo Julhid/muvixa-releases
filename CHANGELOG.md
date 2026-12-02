@@ -2,6 +2,13 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.89 – 2026-12-02
+
+- **Toutes les diffusions** : dans la fiche d'un programme (guide), « Toutes les diffusions » programme chaque nouvelle diffusion trouvée dans le guide. Aussi depuis l'espace client, avec la recherche (« Columbo », « PSG »…). Liste des séries suivies dans Plus › Enregistrements.
+- **Conflits d'enregistrement** : une alerte quand deux enregistrements se chevauchent sur le même abonnement (souvent une seule connexion autorisée). Aussi signalés dans l'espace client.
+- **Enregistrement terminé** : notification « Columbo est enregistré », sur l'appareil qui enregistre et sur tes autres appareils (le téléphone quand c'est la box qui enregistre).
+- **Espace client** : recherche d'une émission dans le guide de toutes les chaînes favorites.
+
 ## 3.88 – 2026-12-02
 
 - **Enregistrements à distance** : sur muvixa.app, la liste des enregistrements de chaque appareil (programmés, en cours, terminés), à annuler ou supprimer d'un clic.
