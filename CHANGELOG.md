@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.98 – 2026-12-02
+
+- Diagnostic : après « Envoyer le rapport à MUVIXA », le code R-XXXXX s'affiche en grand dans une fenêtre (Copier le code, Envoyer…) et reste visible sous le bouton. Avant, il apparaissait en haut de la page, hors de vue.
+
 ## 3.97 – 2026-12-02
 
 - Lecteur : le bouton Format agit aussi avec le moteur VLC (souvent utilisé pour les films et séries) : Adapter, Remplir (l'image remplit l'écran, les bords sont rognés) et Étirer, comme avec ExoPlayer. Merci cacou13.
