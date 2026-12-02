@@ -1,10 +1,10 @@
 {
-  "versionCode": 3980,
-  "versionName": "3.98",
-  "notes": "Le code du rapport s'affiche en grand après l'envoi, avec Copier et Envoyer.",
+  "versionCode": 3990,
+  "versionName": "3.99",
+  "notes": "Liste des appareils stable sur l'espace client ; horloge décalée signalée dans le rapport.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.98-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.98-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.99-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.99-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

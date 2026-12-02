@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.99 – 2026-12-02
+
+- Espace client : chaque appareil a sa propre fiche dans la synchronisation, la liste « Mes appareils » ne perd plus un appareil quand deux se synchronisent en même temps (merci cacou13). Aide « Un appareil manque ? » et lien « Ajouter une source » sur la page des réglages.
+- Rapport : une horloge d'appareil décalée (date ou heure fausse, qui fausse le guide et le replay) est signalée.
+
 ## 3.98 – 2026-12-02
 
 - Diagnostic : après « Envoyer le rapport à MUVIXA », le code R-XXXXX s'affiche en grand dans une fenêtre (Copier le code, Envoyer…) et reste visible sous le bouton. Avant, il apparaissait en haut de la page, hors de vue.
