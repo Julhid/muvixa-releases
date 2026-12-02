@@ -1,10 +1,10 @@
 {
-  "versionCode": 3950,
-  "versionName": "3.95",
-  "notes": "🎄 MUVIXA s'habille pour Noël ! Clavier du téléphone sur tous les champs de la TV, et suppression des enregistrements de la box depuis le téléphone.",
+  "versionCode": 3960,
+  "versionName": "3.96",
+  "notes": "La mise à jour de ta liste se termine même si tu quittes l'appli juste après l'avoir ouverte. Rapports plus précis.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.95-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.95-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.96-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.96-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

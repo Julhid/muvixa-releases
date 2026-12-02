@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.96 – 2026-12-02
+
+- Sources : l'actualisation de la liste se termine même si on quitte MUVIXA juste après l'avoir ouverte (avant, elle recommençait à zéro à chaque ouverture). Une notification discrète s'affiche pendant la mise à jour.
+- Rapport : résultat de chaque actualisation (durée, nombre de chaînes, films, séries ou erreur), raison de la dernière fermeture de l'appli (Android 11+), et « appli en arrière-plan » distinguée d'un vrai manque de mémoire.
+
 ## 3.95 – 2026-12-02
 
 - 🎄 Habillage de Noël jusqu'au 6 janvier : icône et bannière TV au bonnet, neige sur l'accueil, écran de démarrage festif, rangée « Spécial Noël » (films et séries de Noël de ton fournisseur). Désactivable : Sources & réglages › Décor de Noël.
