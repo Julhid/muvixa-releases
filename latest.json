@@ -1,10 +1,10 @@
 {
-  "versionCode": 3990,
-  "versionName": "3.99",
-  "notes": "Liste des appareils stable sur l'espace client ; horloge décalée signalée dans le rapport.",
+  "versionCode": 4000,
+  "versionName": "4.00",
+  "notes": "Fenêtre du code de rapport : les boutons ne débordent plus sur téléphone.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.99-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.99-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.00-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.00-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

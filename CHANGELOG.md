@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.00 – 2026-12-02
+
+- Diagnostic : dans la fenêtre du code de rapport, les boutons sont empilés (Copier le code, puis Envoyer et Fermer) ; sur téléphone, « Envoyer » était coupé et « Fermer » invisible.
+
 ## 3.99 – 2026-12-02
 
 - Espace client : chaque appareil a sa propre fiche dans la synchronisation, la liste « Mes appareils » ne perd plus un appareil quand deux se synchronisent en même temps (merci cacou13). Aide « Un appareil manque ? » et lien « Ajouter une source » sur la page des réglages.
