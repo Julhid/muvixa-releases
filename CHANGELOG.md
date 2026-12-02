@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.95 – 2026-12-02
+
+- 🎄 Habillage de Noël jusqu'au 6 janvier : icône et bannière TV au bonnet, neige sur l'accueil, écran de démarrage festif, rangée « Spécial Noël » (films et séries de Noël de ton fournisseur). Désactivable : Sources & réglages › Décor de Noël.
+- Télécommande téléphone : sur TV, bouton 📱 à côté de chaque champ de texte ; le texte tapé sur le téléphone s'y écrit même sans ouvrir le clavier de la TV.
+- Enregistrements : supprime depuis le téléphone ceux faits sur la box.
+
 ## 3.94 – 2026-12-02
 
 - Télécommande téléphone : passe désormais par muvixa.app ; nouvel onglet **Clavier** (le texte tapé s'écrit dans le champ sélectionné sur la TV, Entrée valide) et flèches, OK, retour, menu.
