@@ -1,10 +1,10 @@
 {
-  "versionCode": 3910,
-  "versionName": "3.91",
-  "notes": "Guide de l'espace client complété par la TNT.",
+  "versionCode": 3920,
+  "versionName": "3.92",
+  "notes": "Espace client : le guide TV et la recherche d'émission s'affichent même sans chaîne en favori (TNT puis chaînes ayant un guide).",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.91-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.91-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.92-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.92-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.92 – 2026-12-02
+
+- Espace client : le guide TV et la recherche d'émission s'affichent aussi quand aucun favori n'est une chaîne du direct (chaînes TNT, puis premières chaînes affichées ayant un guide).
+
 ## 3.91 – 2026-12-02
 
 - **Enregistrer depuis l'espace client** : le guide envoyé au site comprend maintenant la TNT en plus des favoris, pour avoir toujours un guide où chercher. Le journal indique ce qui a été envoyé (utile si le guide reste vide).
