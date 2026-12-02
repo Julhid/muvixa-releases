@@ -1,9 +1,9 @@
 {
-  "versionCode": 4030,
-  "versionName": "4.03",
-  "notes": "Version d’essai : source de secours automatique pour le direct, Fire TV reconnu comme une TV, générique de début appris quand tu l’avances toi-même.",
+  "versionCode": 4040,
+  "versionName": "4.04",
+  "notes": "- Statistiques de stabilité anonymes (nombre de plantages et de fermetures anormales par version, sans identifiant) pour décider du passage en version stable.\n- Reprend toutes les nouveautés de la 4.03.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.03-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.03-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.04-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.04-armeabi-v7a.apk"
   }
 }
