@@ -1,10 +1,10 @@
 {
-  "versionCode": 3860,
-  "versionName": "3.86",
-  "notes": "Profils modifiables depuis l'espace client. Compteur anonyme des appareils actifs.",
+  "versionCode": 3870,
+  "versionName": "3.87",
+  "notes": "Enregistrer une émission depuis l'espace client, annonces en bandeau sur l'accueil.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.86-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.86-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.87-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-3.87-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

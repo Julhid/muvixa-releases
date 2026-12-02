@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 3.87 – 2026-12-02
+
+- **Enregistrer depuis l'espace client** : sur muvixa.app, Mon compte › Réglages de mes appareils › Enregistrer une émission. Choisis la box, une chaîne favorite et l'émission dans le guide : la box la programme à sa synchronisation suivante, même si tu n'es pas à la maison.
+- **Annonces** : les messages importants (maintenance, nouveautés) s'affichent en bandeau sur l'accueil, et se ferment d'un geste.
+
 ## 3.86 – 2026-12-02
 
 - **Profils depuis l'espace client** : prénom, avatar ou photo, profil enfant (heures autorisées, minutes par jour). Le code du profil est demandé s'il en a un.
