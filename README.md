@@ -41,10 +41,10 @@
 
 <div align="center">
 
-[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.01-arm64-v8a.apk)
-[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.01-armeabi-v7a.apk)
+[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.02-arm64-v8a.apk)
+[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.02-armeabi-v7a.apk)
 
-<sub>Version 4.01 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
+<sub>Version 4.02 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
 
 </div>
 
@@ -156,7 +156,7 @@ Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de
 
 ### Sur une TV Android
 1. Installe une appli de téléchargement depuis le Play Store de la TV (par exemple *Downloader*), ou copie l'APK sur une clé USB.
-2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.01-armeabi-v7a.apk`
+2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.02-armeabi-v7a.apk`
 3. Autorise l'installation d'applis inconnues pour cette appli quand la TV le demande.
 
 ### Mises à jour
@@ -260,6 +260,8 @@ Tu peux aussi offrir un café pour soutenir le développement, c'est entièremen
 <a href="https://ko-fi.com/muvixa"><img src="https://img.shields.io/badge/Ko--fi-Offre--moi%20un%20caf%C3%A9-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Offre-moi un café sur Ko-fi"></a>
 
 <sub>Un don soutient le développement de l'application, pas un contenu : MUVIXA ne fournit aucune chaîne.</sub>
+
+**💜 Merci aux soutiens** : chaque café aide à faire tourner les serveurs, le site et la synchronisation. Les pseudos des personnes qui l'acceptent apparaissent aussi dans l'appli (Plus › À propos).
 
 ## Sous le capot
 

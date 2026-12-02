@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.02 – 2026-12-02
+
+- À propos : carte « 💜 Merci aux soutiens » avec les pseudos de ceux qui l'acceptent. Merci rico !
+- Espace client : chaque appareil affiche son nombre de chaînes, films et séries ; un avertissement apparaît si les appareils n'ont pas les mêmes réglages de contenu (Seulement ma langue, pays, doublons), avec un bouton pour les aligner.
+
 ## 4.01 – 2026-12-02
 
 - DNS sécurisé (Sources & réglages) : Automatique (DNS de l'appareil, Cloudflare en secours), Cloudflare, Google ou Quad9, pour les listes, le guide et la lecture ExoPlayer ; bouton vers le « DNS privé » d'Android pour VLC. Merci mimijoe.
