@@ -1,6 +1,6 @@
 # Changelog
 
-Notable changes to MUVIXA, in English. Older versions are only described in the French [CHANGELOG.md](CHANGELOG.md).
+Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
 ## 4.02 – 2026-12-02
 
@@ -79,3 +79,513 @@ Notable changes to MUVIXA, in English. Older versions are only described in the 
 - **Remote recordings**: on muvixa.app, the list of each device's recordings (scheduled, in progress, finished), to cancel or delete in one click.
 - **Remote reminders**: 🔔 from the favourites guide on the website, the device alerts you when the programme starts.
 - **GitHub**: presentation updated with all the new features (customer area, simplified mode, content language, text size…).
+
+## 3.87 – 2026-12-02
+
+- **Record from the customer area**: on muvixa.app, My account › My devices' settings › Record a programme. Pick the box, a favourite channel and the programme in the guide: the box schedules it at its next sync, even when you're not home.
+- **Announcements**: important messages (maintenance, new features) show as a banner on the home screen and close with one gesture.
+
+## 3.86 – 2026-12-02
+
+- **Profiles from the customer area**: first name, avatar or photo, kid profile (allowed hours, minutes per day). The profile PIN is asked for if it has one.
+- **Anonymous counter**: once a day, the app reports its version, the device type and model and its language, to count active devices. No identifier, nothing about what you watch. Details in the privacy policy.
+
+## 3.85 – 2026-12-02
+
+- **Simple big-screen mode** (Sources & settings › Appearance): the home screen only shows favourite channels (or free-to-air TV) in very large tiles, with the time and two big buttons. No movies or series. Ideal for older people.
+- **Content language** (More › Categories): "Only my language" now works for English, Spanish, German, Italian, Portuguese, Dutch and Polish, not just French. The language follows the app's, or can be chosen separately.
+- **Movies and series per source**: in a source's card, "Load movies" and "Load series" can be turned off. Much lighter on small boxes.
+- **Broken source**: when a source has stopped answering for 3 days (while the others answer), a banner says so on the home screen.
+- Fix: two subscriptions expiring at the same time could crash the home screen.
+
+## 3.84 – 2026-12-02
+
+- **Text size**: Sources & settings › Appearance, from Small to Very large, for the whole app (TV guide included). Also adjustable from the customer area. Thanks, yaoun, for the idea.
+- **Send the report to MUVIXA**: one click, no copy-paste, even on TV. The app shows a code (R-XXXXX) to give on the forum or to support. The report still hides your credentials.
+
+## 3.83 – 2026-12-01
+
+- **Live channels from the customer area**: free-to-air TV (in channel-number order), the app's themes and bundles appear at the top of the categories, before the provider's.
+- **Hide duplicates** can also be set from the customer area, device by device.
+
+## 3.82 – 2026-12-01
+
+- **App language**: the change applies straight away, without restarting the app, and you return to Sources & settings. On some phones (Android 17), the restart closed the app without reopening it.
+
+## 3.81 – 2026-12-01
+
+- **App language**: changing language no longer closes the app (Android 16 and 17). It restarts by itself in the new language.
+- **Countries loaded from the customer area**: on muvixa.app, My account › My devices' settings, tick the countries and languages to load in addition to French (United Kingdom, Spain…), device by device. Fewer channels loaded means a lighter app on small boxes.
+- **Live channels from the customer area**: favourites, order (drag and drop), names and hidden channels, for each profile. The list of loaded channels is sent encrypted, separately, only when it changes.
+
+## 3.80 – 2026-12-01
+
+- **Categories from the customer area**: on muvixa.app, My account › My devices' settings › Categories. Hide or pin live, movie and series categories for each profile, or all at once by country and language (e.g. the whole United Kingdom). The change follows the profile on all your devices.
+- The category list is sent encrypted with your sync code, only when it changes: our server can't read it.
+
+## 3.79 – 2026-12-01
+
+- **Remote settings**: on muvixa.app, My account › My devices' settings. Video engine, channel quality, buffer, languages, subtitles and habits can be set from a computer or a phone, for one device or all at once. Each device applies them the next time it opens; they can still be changed in the app.
+- **Device name**: in Sources & settings › Sync, give each device a name ("Living-room box"…) to recognise it in your customer area.
+
+## 3.78 – 2026-12-01
+
+- **Catch-up**: a progress bar covers the whole programme, even when the provider doesn't give its length. Move along it with your finger or with ◀ ▶ (faster and faster when held). The forward/back buttons also jump further when pressed several times in a row (10 s, 30 s, 1 min, 2 min).
+- **Sync at startup**: it now waits for loading to finish. Before, on boxes, the licence was reactivated and every source re-imported at each launch (slow, and a lot of memory used).
+- **Plan**: a device switched to Premium releases the subscriptions it was holding under the free plan, so another device can use them.
+- **M3U lists**: movies and series recognised even without a file extension (type given by the list, VOD category, title with a year or S01E01).
+- **VPN**: the indicator no longer says "VPN on" when the VPN is off (NordVPN left a connection on standby).
+- **Categories**: in "Provider categories", the crossed-out eye hides a category (e.g. UK channels, movies or series); a "Manage categories" button sets everything by country and language.
+
+## 3.77 – 2026-12-01
+
+- **Stalker portals (MAC codes)**: like playback since 3.74, multiview, recordings and downloads now present themselves as a MAG box. Some servers refused them.
+
+## 3.76 – 2026-12-01
+
+- **Android 16**: MUVIXA now targets Android 16, as Google Play requires for every new version.
+- **Player**: the Back button (remote, gesture or on-screen button) goes through Android's official back system. It always closes the open panel first, then the small window, then the player.
+
+## 3.75 – 2026-12-01
+
+- **My MUVIXA account**: in About, a link opens your area on muvixa.app (licence, linked devices, invoices). On TV, a QR code to scan with your phone.
+
+## 3.74 – 2026-12-01
+
+- **Stalker portals (MAC codes)**: playback now uses a MAG box identity, as for logging in to the portal. Many stream servers refused channels without it ("Playback impossible", and "none of the 3 tested channels start" in the diagnosis).
+
+## 3.73 – 2026-12-01
+
+- **Trakt in production**: MUVIXA is no longer limited to 16 Trakt accounts. Accounts linked with the previous version must be linked once more (Sources & settings › Trakt).
+- **Sync**: the text now explains that your sources are synced too, encrypted with your code.
+- **About**: Trakt credit added.
+
+## 3.72 – 2026-12-01
+
+- **Favourites with the remote**: long-press a channel › "Add to favourites" (or "Remove from favourites"), without aiming at the little heart.
+- **Search**: a "Clear" button empties recent searches.
+- **Stalker portals**: optional advanced settings to enter the serial number (SN), Device ID and Device ID 2 given by some providers.
+- **Picture format**: the chosen format (Fit, Fill, Stretch) is kept from one channel or episode to the next, including with the VLC player, which lost it when the video changed.
+
+## 3.71 – 2026-12-01
+
+- Sync: your code is never sent any more, only its fingerprint. The code is the encryption key for your sources: our servers can no longer read them, even in theory.
+- A source renamed from your customer area on muvixa.app takes its new name on all your devices at the next sync.
+
+## 3.70 – 2026-12-01
+
+- VLC engine updated (3.6.5): compatible with recent phones and TVs that use 16 KB memory pages (a Google requirement).
+- Exchanges with MUVIXA services (licences, sync, updates, details) only use HTTPS; your IPTV sources over HTTP are of course still accepted.
+
+## 3.69 – 2026-12-01
+
+- Sync: a source added from the customer area on muvixa.app (or from another device) is never lost, even if this device changed its sources in the meantime.
+
+## 3.68 – 2026-12-01
+
+- Home, Movies, Series: the posters at the top can be scrolled by hand, by swiping, with the ‹ › arrows on the remote or by touching the little dots. Automatic scrolling then resumes from the chosen poster.
+
+## 3.67 – 2026-12-01
+
+- Live TV: long-press a channel › "Rename" or "Hide this channel" (all its SD, HD and 4K versions together). Hidden or renamed channels are listed in More › Categories, with "Show" and "Original name".
+- Recordings: new "Network share (NAS)" option (SMB 2 and 3) with address, user and password, tested before being saved. The password stays encrypted on the device. If the NAS doesn't answer, the recording is still made on the device.
+- Recordings on the NAS can be played back in MUVIXA (with VLC) and copied or deleted like the others.
+
+## 3.66 – 2026-12-01
+
+- Live TV: long-press a channel › "Move in the list" to move it up or down, or to the very top / bottom. Works in every category and in favourites, with the remote or by touch.
+- The chosen order is followed when zapping and synced with your other devices; "Original order" puts it back as before.
+
+## 3.65 – 2026-12-01
+
+- End of episode: the current episode is no longer cut before the end. The "Next episode" card shows during the credits, and the next episode starts at the real end (or straight away if you press Play).
+- Player: Previous episode and Next episode buttons next to the 10 s buttons.
+- Diagnostic report: state of the sources and the licence noted at each launch.
+
+## 3.64 – 2026-12-01
+
+- Sources received through sync are imported one by one and never while you watch (on a small box, the import froze the picture).
+- Refreshing a source runs at low priority: playback stays smooth if you start a channel in the meantime.
+
+## 3.63 – 2026-11-30
+
+- On TV and boxes, the new version is offered as soon as the app opens (it only came after the guide had loaded).
+- TMDB credit updated in About.
+
+## 3.62 – 2026-11-30
+
+- Movie and series details, HD posters and trailers available to everyone, without a personal TMDB key (provided by MUVIXA; a personal key is still used first).
+
+## 3.61 – 2026-11-30
+
+- **Playback impossible**: the message can be used with the remote, with **Retry** selected by default (Back closes it).
+- **Sync**: when several sources arrive from another device, the TV guide is loaded only once at the end, instead of once per source (much lighter on boxes such as the Freebox Pop).
+
+## 3.60 – 2026-11-30
+
+- **Profiles**: a deleted profile no longer comes back after a restart or through sync between devices (the deletion is now passed on to the other devices).
+
+## 3.59 – 2026-11-30
+
+- **Trakt**: in Sources & settings › Trakt, link your account with a code (QR code to trakt.tv). What you watch to the end, or mark as watched, is sent to Trakt; your Trakt history shows the "watched" badge on movies and episodes already seen elsewhere.
+- **Smoother catch-up**: .ts catch-up streams play with the same settings as live TV (no more frozen picture and sound on some streams). If catch-up still stutters with ExoPlayer, MUVIXA switches to VLC by itself, at the same point.
+
+## 3.58 – 2026-11-30
+
+- **Remote**: when opening a tile in More (Sources & settings, My list…) or going back, the selection lands straight in the screen, no need for the right arrow any more.
+- **Synced licence**: with the same sync code, your Premium key or the msieurlolo forum code activates by itself on your other devices (encrypted, never readable by the server). Works even from a device still on the free plan.
+- **New version**: a window announces it when the app opens (only once per version).
+- Forum code: can be replaced from the site's administration if it leaks.
+
+## 3.57 – 2026-11-30
+
+- **More visible updates**: when a version is available, it shows at the very top of More and the remote lands straight on "Install". New **Updates** tile to check at any time ("you have the latest version").
+- **Error window** (after a crash): it can now be used with the remote (Send the report, Close).
+- On TV, the "Quit" tile in More is removed: the Quit button stays in the side menu.
+- Trakt: integration ready, turned on in a coming version.
+
+## 3.56 – 2026-11-30
+
+- **More menu** redesigned for TV: regular three-column grid, tiles of the same height, more readable text.
+- **Remote**: OK or the right arrow on the More tab puts the selection straight on your profile (and on "Watch" for Home, Movies and Series).
+- **Trailers**: "Trailer" button on details pages and in the carousel, played in the app (no YouTube app needed), and a muted trailer behind the featured poster (adjustable in Sources & settings › TMDB). TMDB key needed.
+- **Check the TMDB key**: new button in Sources & settings.
+- **VPN**: "VPN on / off" indicator at the top of More.
+- **App shortcut**: in More, pick an app (your VPN, for example) to open it without leaving MUVIXA; long-press to change it.
+- **Deleting a source**: no more "Close or wait" freeze with many sources.
+
+## 3.55 – 2026-11-30
+
+- "Premium feature" window with a **See the plans** button when a feature isn't included in the free plan (new source, profiles, sync, Dev channel).
+- **My plan**: the free plan shows its limits (1 source · 1 profile · 1 device).
+- Premium sales are open on [muvixa.app/tarifs](https://muvixa.app/go/github-tarifs). msieurlolo forum members: lifetime Premium with the code posted on the forum.
+
+## 3.54 – 2026-11-30
+
+- More menu reorganised.
+- Free plan: one subscription on a single device (once sales open).
+- Stalker portals more tolerant, clearer errors.
+
+## 3.53 – 2026-11-30
+
+- Premium benefits applied (sources, profiles, sync, Dev channel) as soon as sales open.
+
+## 3.52 – 2026-11-30
+
+- Shared code for the msieurlolo forum members' lifetime licence.
+
+## 3.51 – 2026-11-30
+
+- "My plan" screen linked to muvixa.app (licence keys, devices, msieurlolo lifetime licence).
+
+## 3.50 – 2026-11-30
+
+- Fix for a memory crash on some TVs (Mi TV).
+- Keyboard: only opens with OK on the remote.
+- TV menu: the selection goes straight into the chosen screen.
+- Diagnostic report retrievable on the phone with a QR code.
+- New Android TV banner.
+- Lifetime licence for msieurlolo forum members.
+
+## 3.49 – 2026-11-30
+
+- Stalker / MAG portals (portal address + MAC address).
+- Stable or Dev (preview) update channel.
+- Password-encrypted backup.
+- Diagnosis per source.
+- Less memory used during playback on low-end TVs.
+
+## 3.48 – 2026-11-30
+
+- Several large M3U lists fit on low-end TVs (much less memory used).
+- ⏪ Catch-up section in the guide, and restart of the current programme from the beginning.
+- Warning when casting an MKV to a Chromecast.
+
+## 3.47 – 2026-11-30
+
+- 24-hour catch-up from the TV guide, for channels that offer it.
+
+## 3.46 – 2026-11-30
+
+- Keyboard with the remote: opens with OK only, no more automatic opening.
+- Import of large M3U files and links (100 MB and more).
+- Clearer error messages when adding an M3U link.
+
+## 3.45 – 2026-11-27
+
+- Fix: when the provider numbers several episodes the same way (Kaamelott, compilations…), the next episode always restarted the same one. MUVIXA now follows the real order of the list, and skips a "next" that points to the same file.
+
+## 3.44 – 2026-11-27
+
+- Animated start screen in the banner's colours: the logo bounces, "Your TV. Your content. Your rules.", then the device icons light up one after another while loading. It never makes loading longer.
+- Next episode: it no longer starts before the end of the episode. The "Next episode" card appears during the last seconds (at most 8% of the episode, handy for short episodes) and the next episode starts at the real end. The early switch only happens for a series whose credits you already skipped with "Play", and with the stream's real length.
+- Credits learned by previous versions (sometimes wrong) are reset.
+
+## 3.43 – 2026-11-27
+
+- Unified logo: the header, the TV side menu, the start screen and the introduction now show the real MUVIXA logo, identical to the app icon.
+
+## 3.42 – 2026-11-27
+
+- Remote: an episode's menu (OK held) opens on release and stays open (it used to close straight away).
+- Remote: the "About & support" and "Statistics" pages scroll with the arrows.
+- Thanks: Enzo joins the list of testers.
+- GitHub page: features, FAQ and screenshots updated.
+
+## 3.41 – 2026-11-26
+
+- New "About & support" screen (More tab): version, supporting the project on Ko-fi (QR code on TV), thanks to the testers, libraries used.
+- Episodes with the remote: holding OK opens a small menu (watched / unwatched, download the episode). On phones, a long press still marks watched / unwatched directly.
+- Smoother fast-forward on the progress bar when held: one step every 0.4 s, from 10 s up to 2 min at most.
+
+## 3.40 – 2026-11-26
+
+- Progress bar with the remote: ◀ ▶ skip faster and faster (10 s, 30 s, 1 min, 2 min, 5 min) when held or pressed several times. The target position shows, and playback jumps there on release.
+- Next episode: a small discreet card in the corner, offered later (45 s before the end by default) so the end of the episode is no longer cut.
+- Long-press OK on the remote: marks an episode watched / unwatched (and picture-in-picture of a channel works too). The download icon no longer takes the focus.
+
+## 3.39 – 2026-11-26
+
+- Series: episodes already watched have a green ✓ badge. Long-press an episode to mark it watched or unwatched. Follows the profile on synced devices.
+- A series' card offers the first episode not yet watched.
+- History: new "Clear channel history" button (the channels also disappear from "Recent" on the home screen).
+- Fix: a finished movie or episode could reappear in "Continue" after a sync.
+
+## 3.38 – 2026-11-26
+
+- History: in Sources & settings, two buttons "Clear film history" and "Clear series history". Titles in progress also disappear from "Continue" on the home screen, and don't come back with sync.
+
+## 3.37 – 2026-11-26
+
+- Channel quality: in Sources & settings › Playback, choose Automatic, 4K, Full HD, HD, SD or HEVC. Free-to-air TV and all channels available in several versions follow this choice (HD or SD for ADSL).
+- Compatible sound for VLC: new option for boxes where a movie or series has picture but no sound.
+- Stream info (VLC): each audio track is detailed (name, format, channels), and the current track is marked.
+
+## 3.36 – 2026-11-26
+
+- Country choice: under "Source", a "Country" row (All · 🇫🇷 France · 🇪🇸 Spain…) in Live TV, Movies and Series. It only appears when there are several countries. France always comes first.
+- Country names translated into the 8 languages.
+
+## 3.35 – 2026-11-26
+
+- Profiles: the name can be edited (pencil next to "My profile").
+- "Quit MUVIXA" button on phones too, at the bottom of the More tab.
+- Categories: "Show all" also shows all languages when the "French from France" filter is on (before, nothing changed).
+- Xtream accounts added from the web remote: format chosen automatically, as in the app.
+- Last untranslated texts (profile PINs, voice search, playback notification…).
+
+## 3.34 – 2026-11-26
+
+- Photo avatar: in Profiles, tap 📷 to pick a photo from your gallery. It is cropped, made lighter, and follows your profile on your synced devices (TV included).
+
+## 3.33 – 2026-11-26
+
+- Countries and languages besides French: in More › Categories, tapping a country (Spain, Italy…) adds it to French, channels, movies and series included. Before, it stayed empty when "French from France only" was on.
+- Subscription validity shown in colour in Sources & settings: end date and days left (green, orange under 30 days, red under 7 days).
+- Fix: with the interface in Spanish, German, Italian, Portuguese, Dutch or Polish, an active Xtream account could be refused when added.
+- Fix: "access denied" and "too many connections" errors recognised whatever the language.
+
+## 3.32 – 2026-11-26
+
+- Remote: the first-launch introduction finally responds to the arrows (the hidden menu underneath kept the focus). The first choice is selected by default.
+- Input fields: up and down leave them, and the active field is outlined (you no longer get stuck in them on boxes).
+- Several providers: choice of source (All, or a single one) at the top of Live TV, Movies and Series.
+- Quit button in the menu, on TV and boxes.
+- Adding links from a computer: the remote keyboard's address shows next to the QR code.
+- Faster TV guide: sources read at the same time, dates read much faster, useless channels ignored.
+- Download page: on TV and boxes, always the armeabi-v7a version.
+
+## 3.31 – 2026-11-26
+
+- Interface available in Spanish, German, Italian, Portuguese, Dutch and Polish (as well as French and English). The language follows the device's, adjustable in Sources & settings.
+- Days and months shown in the chosen language (TV guide, statistics, reminders).
+- Widget translated into the 8 languages.
+
+## 3.30 – 2026-11-26
+
+### Added
+- "Watch later": a button on movie and series details, a row on the home screen and in Movies/Series, removed automatically once watched; synced between devices.
+- "Because you watched…" rows for each profile.
+- Phone home-screen widget: resume playback and 4 favourite channels.
+
+## 3.29 – 2026-11-26
+
+### Added
+- Automatic live quality: switches to a lighter version of the same channel when it stutters, kept for 30 minutes.
+- Search in the TV guide: programmes on now and over the next 7 days, with a reminder or recording.
+- Phone player: swipe horizontally to skip forward or back, or to change channel on live TV.
+
+## 3.28 – 2026-11-26
+
+### Changed
+- "Skip intro" shown for only 12 seconds at the start of the episode.
+- Next episode offered as soon as the end credits start, even when the video doesn't give its length; starts automatically after 10 s.
+- Start of the end credits learned for each series when you move on to the next episode.
+
+## 3.27 – 2026-11-26
+
+### Added
+- English interface: follows the device language, adjustable in Sources & settings (Langue · Language).
+- In English, the whole catalogue is shown by default at first launch.
+
+## 3.26 – 2026-11-26
+
+### Added
+- Offline: download movies, episodes or whole seasons, and watch without a connection (More › Offline).
+- Interrupted downloads resume; automatic pause during online playback so as not to use the subscription's connection.
+
+## 3.25 – 2026-11-26
+
+### Changed
+- Movies and series stored on the device (SQLite database) instead of in memory: lists read page by page, search, sorting and categories computed by the database. Memory no longer depends on the size of the subscriptions.
+- First launch: sorting runs in the background, shown by a badge.
+
+## 3.24 – 2026-11-26
+
+### Added
+- On TV, updates download automatically in the background (never during playback), then install in one click.
+- Android TV home screen: "MUVIXA · Free-to-air TV" and "MUVIXA · Now showing" rows, besides favourites and "Continue watching".
+
+## 3.23 – 2026-11-26
+
+### Fixed
+- 3.22 closed as soon as it opened: a title-sorting rule was refused by Android.
+
+### Added
+- Guided introduction at first launch: language, subscription, linked devices.
+- Remote: typing 1 to 26 opens the free-to-air channel with that number, with a preview of the name while typing.
+- On TV, after a crash, the report shows as a QR code to scan with the phone.
+
+## 3.22 – 2026-11-26
+
+### Added
+- Movies and series like a streaming service: scrolling poster, tiles per platform, Box office, New and genre rows.
+- Live TV laid out like a set-top box: free-to-air TV first with the official numbering, then themes, operators' bundles and platforms.
+- A single version per channel (the best quality, the others as backup) and a single card per movie or series, with automatic switch to another source.
+- Length of movies and episodes, end time during playback.
+- Add a source by simply pasting the provider's link or message.
+- AC3, E-AC3 and DTS sound decoded directly (FFmpeg).
+
+### Changed
+- French from France only by default (adjustable): much less memory used.
+- The provider's original categories kept separately.
+
+### Fixed
+- Crashes on TVs with several large subscriptions (out of memory).
+- Clear message when an address is blocked by a private DNS or an ad blocker.
+
+## 3.21 – 2026-11-25
+
+### Added
+- Automatic live format: MUVIXA measures smoothness and keeps the best of MPEG-TS and HLS, source by source.
+
+## 3.20 – 2026-11-25
+
+### Changed
+- Automatic switch to HLS removed, as it caused "too many connections" refusals on single-connection subscriptions.
+- More detailed diagnosis of how the server splits live TV.
+
+## 3.19 – 2026-11-25
+
+### Fixed
+- Chromecast: sound is back on live TV; playback on the phone is really stopped while casting, then resumes at the same point.
+- HTTP 509 error: waits for the provider to release the connection instead of retrying in a loop.
+
+## 3.18 – 2026-11-25
+
+### Fixed
+- Chromecast: first fix for missing sound on live TV.
+
+## 3.17 – 2026-11-25
+
+### Changed
+- A live segment sent again unchanged is no longer downloaded again.
+- The "the stream is stuttering" message now shows only once per session.
+
+## 3.16 – 2026-11-25
+
+### Fixed
+- Live TV without repeated passages when the server sends a segment already seen (realigned on the stream clock).
+
+## 3.15 – 2026-11-25
+
+### Fixed
+- Live TV: continuous reopening when the server cuts the connection about every 20 seconds.
+
+### Changed
+- Automatic channel check turned off by default.
+- Shorter diagnostic report, most recent events first.
+
+## 3.14 – 2026-11-25
+
+### Fixed
+- Automatic reconnection when the provider cuts the stream, resuming at the same point for a movie or episode.
+
+## 3.13 – 2026-11-25
+
+### Fixed
+- Next episode after resuming from "Continue".
+- Catalogues about 25% lighter in memory.
+
+### Added
+- Crash details shown at the next launch, and safe mode after several crashes.
+
+## 3.12 – 2026-11-25
+
+### Added
+- Adaptive buffer, remembered for each channel.
+
+### Changed
+- About 4 times faster opening with large catalogues.
+
+## 3.11 – 2026-11-25
+
+### Added
+- "Who's watching?" at launch, "On TV", viewing statistics, recordings to a USB stick or drive.
+
+### Fixed
+- Freezes every 10 seconds and closures during updates, small screen jumps.
+
+## 3.10 – 2026-11-25
+
+### Added
+- Automatic next episode, seasons played in a row, "Skip intro".
+- Suggestions of the same genre at the end of a movie.
+- Picture-in-picture of a second channel, live preview, resume from one device to another, "Still watching?".
+
+### Fixed
+- Chromecast button crash, duplicate sources after sync.
+
+## 3.9 – 2026-11-25
+
+### Added
+- Phone remote rebuilt (real time, stays connected).
+- Set-top-box style channel list and information banner during playback.
+- Google Assistant, series tracking, screen time for kid profiles.
+
+## 3.8 – 2026-11-25
+
+### Added
+- Channel list during playback, phone remote, 30-second time-shift, recordings, sport alerts, PIN and avatar per profile.
+- Broken channels detected and hidden.
+
+## 3.7 – 2026-11-25
+
+### Added
+- Smart categories (New, Box office, top rated, 4K, platforms, genres), a single "Adult" category, pinned categories.
+- Fixed channel numbers, live pause, automatic start with the TV.
+
+## 3.6 – 2026-11-25
+
+### Fixed
+- Closable "Playback impossible" message, full TV navigation, guide aligned with the time, many layout touch-ups.
+
+## 3.5 – 2026-11-25
+
+### Fixed
+- Out-of-memory crashes with large catalogues, duplicate sources, smoother scrolling.
+
+## 3.4 – 2026-11-24
+
+### Added
+- Adult content adjustable per profile, category selection by country and language, duplicates hidden.
