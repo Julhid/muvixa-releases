@@ -1,9 +1,9 @@
 {
-  "versionCode": 4130,
-  "versionName": "4.13",
-  "notes": "Correction importante de la synchronisation : une source supprimée puis rajoutée (ou restaurée depuis une sauvegarde) ne disparaît plus au bout de quelques secondes.",
+  "versionCode": 4140,
+  "versionName": "4.14",
+  "notes": "Plus de plantage quand une liste ne se met pas à jour (vu sur Freebox Pop). Listes M3U qui renvoyaient « HTTP 302 » : la redirection est maintenant suivie.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.13-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.13-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.14-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.14-armeabi-v7a.apk"
   }
 }
