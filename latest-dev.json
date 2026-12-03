@@ -1,9 +1,9 @@
 {
-  "versionCode": 4120,
-  "versionName": "4.12",
-  "notes": "TV en direct des portails MAC (Stalker) plus fiable : nouveau lien demandé au portail à chaque essai, flux HLS reconnus. « Continuer » suit la série en cours et propose l'épisode suivant au lieu d'une autre série.",
+  "versionCode": 4130,
+  "versionName": "4.13",
+  "notes": "Correction importante de la synchronisation : une source supprimée puis rajoutée (ou restaurée depuis une sauvegarde) ne disparaît plus au bout de quelques secondes.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.12-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.12-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.13-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.13-armeabi-v7a.apk"
   }
 }
