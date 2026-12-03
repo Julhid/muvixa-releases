@@ -1,9 +1,9 @@
 {
-  "versionCode": 4080,
-  "versionName": "4.08",
-  "notes": "- Statistiques anonymes : l'appli indique si elle vient du Play Store ou du site (aucun identifiant)\n- Annonces ciblées selon la source d'installation\n- Notifications : autorisation demandée au lancement d'un enregistrement, d'un téléchargement ou de la lecture écran éteint (4.07)",
+  "versionCode": 4100,
+  "versionName": "4.10",
+  "notes": "- Habillage de saison automatique, suivant le calendrier de muvixa.app : Noël, Nouvel An, Saint-Valentin, Pâques, été, rentrée et Halloween (effet sur l'accueil, logo, message d'accueil et rangée de films à thème)\n- Réglage « Décor de saison » pour le couper\n- Merci à strato80, nouveau testeur",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.08-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.08-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.10-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.10-armeabi-v7a.apk"
   }
 }
