@@ -2,6 +2,18 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.15 – 2026-12-05
+
+- **Remote settings**: every device setting can be changed from muvixa.app; "Remote settings" button (phone: opens the page with the code; TV: QR code to scan).
+- **Sync**: a new device picks up country, languages and duplicates from the last device used; lists never opened on a new device no longer erase other devices' hidden categories and favourites; MAC portals keep their original ID. A source deleted then added again no longer disappears.
+- **MAC portals**: more reliable live TV (new link on each try, HLS detected, direct address as fallback).
+- **Storage screen**: space used by type, clear posters; poster cache sized to the device.
+- **Continue watching**: long press "Remove"; follows the series in progress.
+- **Customer area**: source changes sent from the website (name, password, TV guide, live format).
+- Official Media3 audio decoder (AC3, E-AC3, DTS…), same formats. Warning for http:// sources.
+- Anonymous automatic problem reports (can be turned off) and performance measurements.
+- **Fixes**: no more crash when quickly returning to the player with background audio (Freebox Pop); no more crash when a refresh fails immediately; malformed HTTP 302 M3U redirects followed. Thanks to the forum testers!
+
 ## 4.02 – 2026-12-02
 
 - About: a "💜 Thanks to our supporters" card listing the supporters who agreed to be named. Thanks, rico!

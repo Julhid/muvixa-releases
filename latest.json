@@ -1,10 +1,10 @@
 {
-  "versionCode": 4020,
-  "versionName": "4.02",
-  "notes": "Merci aux soutiens dans À propos ; l'espace client compare le contenu de tes appareils.",
+  "versionCode": 4150,
+  "versionName": "4.15",
+  "notes": "Réglages de chaque appareil depuis muvixa.app, synchro plus fiable, écran Stockage, et plus de plantage en revenant dans le lecteur avec le son en arrière-plan.",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.02-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.02-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.15-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.15-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

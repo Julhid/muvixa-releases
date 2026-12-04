@@ -2,6 +2,18 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.15 – 2026-12-05
+
+- **Réglages à distance** : tous les réglages de l'appareil se changent depuis muvixa.app ; bouton « Réglages à distance » (téléphone : ouvre la page avec le code ; TV : QR code à scanner).
+- **Synchronisation** : un nouvel appareil reprend pays, langues et doublons du dernier appareil utilisé ; des listes jamais ouvertes sur un nouvel appareil n'effacent plus les catégories masquées et favoris des autres ; les portails MAC gardent leur identifiant d'origine. Une source supprimée puis rajoutée ne disparaît plus.
+- **Portails MAC** : direct plus fiable (nouveau lien à chaque essai, HLS reconnu, adresse directe en secours) ; aide « MAG » précisée.
+- **Écran Stockage** : place prise par usage, vider les affiches ; cache d'affiches adapté à l'appareil.
+- **Continuer à regarder** : appui long « Retirer » ; suit la série en cours.
+- **Espace client** : modifications de sources envoyées depuis le site (nom, mot de passe, guide TV, format du direct).
+- Décodeur audio officiel de Media3 (AC3, E-AC3, DTS…), mêmes formats. Avertissement pour les sources en http://.
+- Rapports automatiques anonymes des problèmes (désactivables) et mesures de performance.
+- **Corrections** : plus de plantage en revenant vite dans le lecteur avec le son en arrière-plan (Freebox Pop) ; plus de plantage quand une actualisation échoue tout de suite ; listes M3U en HTTP 302 mal formé suivies. Merci aux testeurs du forum !
+
 ## 4.02 – 2026-12-02
 
 - À propos : carte « 💜 Merci aux soutiens » avec les pseudos de ceux qui l'acceptent. Merci rico !
