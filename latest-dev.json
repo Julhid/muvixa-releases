@@ -1,9 +1,9 @@
 {
-  "versionCode": 4156,
-  "versionName": "4.16-dev.1",
-  "notes": "Version d'essai de la 4.16 : modes uniques (sport, TNT, info, jeunesse, musique, cinéma, séries), guide des programmes refait, replay sur 7 jours, zapping instantané, mosaïque jusqu'à 9 chaînes, « Tout masquer », source en panne signalée tout de suite, date et heure sur l'accueil. Merci de signaler tout souci avec un rapport (Plus › Aide).",
+  "versionCode": 4157,
+  "versionName": "4.16-dev.2",
+  "notes": "Version d'essai de la 4.16 : bouton « Accès » sur chaque source (adresse, identifiant, mot de passe masqué, lien M3U à copier, corrigeables sans supprimer la source), mode gardé par profil (profil enfant en Jeunesse), « Matchs du jour » en mode Sport, écran noir avec le son détecté et relancé tout seul, accueil sans films ni séries dans les modes qui les cachent. Et toujours : modes uniques, guide refait, replay sur 7 jours, zapping instantané, mosaïque jusqu'à 9 chaînes. Merci de signaler tout souci avec un rapport (Plus › Aide).",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.1-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.1-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.2-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.2-armeabi-v7a.apk"
   }
 }
