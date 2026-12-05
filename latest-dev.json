@@ -1,9 +1,9 @@
 {
-  "versionCode": 4140,
-  "versionName": "4.14",
-  "notes": "Plus de plantage quand une liste ne se met pas à jour (vu sur Freebox Pop). Listes M3U qui renvoyaient « HTTP 302 » : la redirection est maintenant suivie.",
+  "versionCode": 4156,
+  "versionName": "4.16-dev.1",
+  "notes": "Version d'essai de la 4.16 : modes uniques (sport, TNT, info, jeunesse, musique, cinéma, séries), guide des programmes refait, replay sur 7 jours, zapping instantané, mosaïque jusqu'à 9 chaînes, « Tout masquer », source en panne signalée tout de suite, date et heure sur l'accueil. Merci de signaler tout souci avec un rapport (Plus › Aide).",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.14-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.14-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.1-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.1-armeabi-v7a.apk"
   }
 }
