@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.15.1 – 2026-12-05
+
+- **Correction** : plus de plantage sur Android 15 et plus quand Android arrête un service de fond (actualisation, téléchargement, enregistrement) qui dure trop longtemps.
+- **Portails MAC** : le journal de diagnostic note la réponse exacte du portail pour le direct, et le test de source explique pourquoi une chaîne ne démarre pas.
+
 ## 4.15 – 2026-12-05
 
 - **Réglages à distance** : tous les réglages de l'appareil se changent depuis muvixa.app ; bouton « Réglages à distance » (téléphone : ouvre la page avec le code ; TV : QR code à scanner).

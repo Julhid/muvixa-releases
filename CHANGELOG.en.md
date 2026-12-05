@@ -2,6 +2,11 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.15.1 – 2026-12-05
+
+- **Fix**: no more crash on Android 15 and later when Android stops a long-running background task (refresh, download, recording).
+- **MAC portals**: the diagnostic log records the portal's exact answer for live TV, and the source test explains why a channel doesn't start.
+
 ## 4.15 – 2026-12-05
 
 - **Remote settings**: every device setting can be changed from muvixa.app; "Remote settings" button (phone: opens the page with the code; TV: QR code to scan).
