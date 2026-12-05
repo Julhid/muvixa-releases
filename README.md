@@ -140,6 +140,14 @@ Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de
 - **Conflits d'enregistrement** signalés (deux enregistrements en même temps sur le même abonnement), et **notification sur le téléphone** quand la box a fini d'enregistrer.
 - Tout part **chiffré avec ton code de synchronisation** : le serveur ne peut lire ni tes sources, ni tes chaînes.
 
+### 🔜 Bientôt dans la 4.16 (déjà sur le canal Dev)
+- **Modes uniques** : Sport, TNT, Info, Jeunesse, Musique, Cinéma ou Séries seulement, gardés par profil, réglables aussi depuis le site ; « Matchs du jour » en mode Sport.
+- **Guide des programmes refait**, replay sur 7 jours, zapping instantané, mosaïque jusqu'à 9 chaînes.
+- **Bouton « Accès »** sur chaque source : adresse, identifiant, mot de passe (derrière un œil), lien M3U à copier, et accès corrigés sans supprimer la source.
+- **Connexions utilisées** sur un compte Xtream, et un message clair quand il est déjà pris sur un autre appareil.
+- **Son Dolby et DTS** décodé par l'appli sur Fire TV (plus de chaînes muettes).
+- Accueil **Google TV** : chaînes récentes et épisode suivant dans « À suivre ».
+
 ## Installation
 
 | Ton appareil | Fichier à prendre |
@@ -169,6 +177,8 @@ Deux canaux au choix (Plus › Mises à jour) :
 - **Stable** (par défaut) : les versions testées, conseillées au quotidien.
 - **Dev (essais)** : les nouveautés en avant-première, pour les testeurs. Elles peuvent avoir des défauts : merci de les signaler !
 
+Installée depuis le **Google Play Store**, MUVIXA est mise à jour par Google : pas de choix de canal. Pour les versions d'essai, il faut l'APK de cette page (désinstalle d'abord la version Play Store : la synchronisation garde tes sources et favoris).
+
 ## Premiers pas
 
 Au premier lancement, trois écrans suffisent :
@@ -184,8 +194,9 @@ Formats acceptés : liens `get.php` et `player_api.php` (Xtream Codes), **portai
 - Tes accès IPTV restent **sur ton appareil**.
 - La synchronisation entre appareils est **chiffrée sur l'appareil** (AES-256-GCM, clé tirée de ton code). Le serveur ne reçoit qu'un bloc illisible.
 - La télécommande par téléphone passe par un canal chiffré de bout en bout.
-- Aucune publicité, aucun traceur, aucun compte à créer. Seul un compteur anonyme (version, type et modèle d'appareil, langue, une fois par jour) compte les appareils actifs.
-- Les rapports de diagnostic masquent identifiants et mots de passe, et ne partent que si **tu** choisis de les envoyer.
+- Aucune publicité, aucun traceur, aucun compte à créer. Une fois par jour, un signal anonyme envoie la version, le type et le modèle d'appareil, la langue et des mesures de fonctionnement (temps de démarrage et de zapping, mémoire, place occupée, minutes regardées, coupures d'image, plantages). Aucun identifiant, aucune adresse, aucun titre regardé.
+- Les rapports de diagnostic masquent identifiants et mots de passe. Tu les envoies toi-même ; après un plantage, une appli figée ou un écran noir, un rapport anonyme peut aussi partir tout seul (désactivable dans Réglages › Diagnostic).
+- Détails : [politique de confidentialité](https://muvixa.app/confidentialite).
 
 ## Questions fréquentes
 
@@ -193,6 +204,24 @@ Formats acceptés : liens `get.php` et `player_api.php` (Xtream Codes), **portai
 <summary><b>Le direct saccade ou se coupe</b></summary>
 
 Laisse le format du direct sur « Automatique » (réglages de la source) : MUVIXA apprend en quelques minutes le format le plus stable chez ton fournisseur. Si ça persiste, envoie le rapport de diagnostic (Plus › Sources & réglages › Envoyer le rapport).
+</details>
+
+<details>
+<summary><b>Pas de son sur certaines chaînes (France 2, M6…) sur Fire TV</b></summary>
+
+Ces chaînes ont souvent un son Dolby Digital Plus que la Fire TV envoie tel quel à la TV, qui ne sait pas toujours le lire. Sur la Fire TV : Paramètres › Affichage et sons › Audio › Son surround → « Stéréo ». Avec la 4.16, le son est décodé par l'appli sur Fire TV (réglage « Son Dolby et DTS »).
+</details>
+
+<details>
+<summary><b>Retrouver l'adresse, l'identifiant ou le mot de passe d'une source</b></summary>
+
+Sur [muvixa.app](https://muvixa.app/go/github-site), Mon espace › Réglages de mes appareils › Mes sources › Modifier : l'adresse et l'identifiant y sont ; le mot de passe n'est jamais réaffiché (il est chiffré), laisse le champ vide pour le garder. Avec la 4.16 : bouton « Accès » sur la source, dans l'appli.
+</details>
+
+<details>
+<summary><b>« Accès refusé par le fournisseur » (HTTP 401 ou 403)</b></summary>
+
+Le fournisseur refuse la lecture : abonnement expiré, ou compte déjà utilisé sur un autre appareil (autre lecteur, PC, box). Arrête la lecture ailleurs et réessaie. Le Diagnostic de la source (4.16) affiche les connexions utilisées.
 </details>
 
 <details>

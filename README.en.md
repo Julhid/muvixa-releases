@@ -143,6 +143,14 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 - **Recording conflicts** flagged (two recordings at once on the same subscription), and a **notification on your phone** when the box has finished recording.
 - Everything is **encrypted with your sync code**: the server can read neither your sources nor your channels.
 
+### 🔜 Coming in 4.16 (already on the Dev channel)
+- **Single-purpose modes**: Sport, national channels, News, Kids, Music, Movies or Series only, kept per profile, also set from the website; “Today’s matches” in Sport mode.
+- **Redesigned TV guide**, 7-day catch-up, instant zapping, multiview up to 9 channels.
+- **“Access” button** on each source: address, username, password (behind an eye icon), M3U link to copy, and login details fixed without deleting the source.
+- **Connections in use** on an Xtream account, with a clear message when it is already used on another device.
+- **Dolby and DTS audio** decoded by the app on Fire TV (no more silent channels).
+- **Google TV** home screen: recent channels and next episode in “Up next”.
+
 ## Installation
 
 | Your device | File to download |
@@ -172,6 +180,8 @@ Two channels to choose from (More › Updates):
 - **Stable** (default): tested versions, recommended for everyday use.
 - **Dev (preview)**: new features first, for testers. They may have bugs: please report them!
 
+Installed from the **Google Play Store**, MUVIXA is updated by Google: there is no channel choice. For preview versions, use the APK from this page (uninstall the Play Store version first: sync keeps your sources and favourites).
+
 ## Getting started
 
 Three screens on first launch:
@@ -187,8 +197,9 @@ Supported formats: `get.php` and `player_api.php` links (Xtream Codes), **Stalke
 - Your IPTV credentials stay **on your device**.
 - Syncing between devices is **encrypted on the device** (AES-256-GCM, key derived from your code). The server only receives an unreadable blob.
 - The phone remote uses an end-to-end encrypted channel.
-- No ads, no trackers, no account to create. Only an anonymous counter (version, device type and model, language, once a day) counts active devices.
-- Diagnostic reports hide usernames and passwords, and are only sent if **you** choose to.
+- No ads, no trackers, no account to create. Once a day, an anonymous signal sends the version, device type and model, language and operating measurements (startup and channel-switch times, memory, storage used, minutes watched, picture interruptions, crashes). No logins, no addresses, no watched titles.
+- Diagnostic reports hide usernames and passwords. You send them yourself; after a crash, a frozen app or a black screen, an anonymous report may also be sent automatically (can be turned off in Settings › Diagnostics).
+- Details: [privacy policy](https://muvixa.app/confidentialite?lang=en).
 
 ## FAQ
 
@@ -196,6 +207,24 @@ Supported formats: `get.php` and `player_api.php` links (Xtream Codes), **Stalke
 <summary><b>Live TV stutters or cuts out</b></summary>
 
 Leave the live format on "Automatique" (source settings): within a few minutes MUVIXA learns the most stable format for your provider. If it persists, send the diagnostic report (Plus › Sources & réglages › Envoyer le rapport).
+</details>
+
+<details>
+<summary><b>No sound on some channels on Fire TV</b></summary>
+
+These channels often carry Dolby Digital Plus audio, which the Fire TV passes to the TV as is, and not every TV can play it. On the Fire TV: Settings › Display & Sounds › Audio › Surround Sound → “Stereo”. From 4.16, audio is decoded by the app on Fire TV (“Dolby and DTS audio” setting).
+</details>
+
+<details>
+<summary><b>Find a source's address, username or password</b></summary>
+
+On [muvixa.app](https://muvixa.app/go/github-site), My account › My devices' settings › My sources › Edit: the address and username are there; the password is never shown again (it is encrypted), leave the field empty to keep it. From 4.16: “Access” button on the source, in the app.
+</details>
+
+<details>
+<summary><b>"Access refused by the provider" (HTTP 401 or 403)</b></summary>
+
+The provider refuses playback: expired subscription, or the account is already in use on another device (another player, PC, box). Stop playback elsewhere and try again. The source Diagnostics (4.16) shows the connections in use.
 </details>
 
 <details>
