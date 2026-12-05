@@ -1,9 +1,9 @@
 {
-  "versionCode": 4158,
-  "versionName": "4.16-dev.3",
-  "notes": "Version d'essai de la 4.16 : appli figée corrigée sur Chromecast au lancement d'une chaîne, connexions utilisées sur les comptes Xtream (diagnostic de la source, message clair quand le compte est déjà pris ailleurs ou expiré), conseil d'alléger une très grosse liste sur une petite box, accueil Android TV avec les chaînes récentes et l'épisode suivant. Et toujours : bouton « Accès », modes uniques, Matchs du jour, guide refait, replay sur 7 jours, zapping instantané. Merci de signaler tout souci avec un rapport (Plus › Aide).",
+  "versionCode": 4159,
+  "versionName": "4.16-dev.4",
+  "notes": "Version d'essai de la 4.16 : l'appli ne se fige plus sur les petites box (Chromecast…) quand elle écrit son journal, ni au premier échec de lecture. Avec tout le reste de la 4.16 : bouton « Accès », connexions utilisées sur les comptes Xtream, modes uniques, Matchs du jour, guide refait, replay sur 7 jours, zapping instantané. Merci de signaler tout souci avec un rapport (Plus › Aide).",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.3-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.3-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.4-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.4-armeabi-v7a.apk"
   }
 }
