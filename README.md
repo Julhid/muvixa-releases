@@ -276,7 +276,7 @@ Si MUVIXA indique que l'adresse « renvoie vers 127.0.0.1 », un DNS privé ou u
 
 Un grand merci aux testeurs, dont les retours ont façonné MUVIXA version après version :
 
-**cacou13** · **cmoi_joe** · **Enzo** · **jaja0131** · **LastofTheName** · **pepere 02** · **rico** · **strato80** · **visiteur57**
+**cacou13** · **cmoi_joe** · **Enzo** · **jaja0131** · **LastofTheName** · **pataboat** · **pepere 02** · **rico** · **strato80** · **tootoon60** · **visiteur57** · **Zéphyr**
 
 <sub>Toi aussi tu testes MUVIXA ? [Signale un problème ou propose une idée](https://github.com/Julhid/muvixa-releases/issues/new/choose).</sub>
 

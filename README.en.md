@@ -279,7 +279,7 @@ If MUVIXA says the address "points to 127.0.0.1", a private DNS or an ad blocker
 
 A big thank-you to the testers whose feedback shaped MUVIXA, release after release:
 
-**cacou13** · **cmoi_joe** · **Enzo** · **jaja0131** · **LastofTheName** · **pepere 02** · **rico** · **strato80** · **visiteur57**
+**cacou13** · **cmoi_joe** · **Enzo** · **jaja0131** · **LastofTheName** · **pataboat** · **pepere 02** · **rico** · **strato80** · **tootoon60** · **visiteur57** · **Zéphyr**
 
 <sub>Testing MUVIXA too? [Report a problem or suggest an idea](https://github.com/Julhid/muvixa-releases/issues/new/choose).</sub>
 
