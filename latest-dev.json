@@ -1,9 +1,9 @@
 {
-  "versionCode": 4179,
-  "versionName": "4.16-dev.16",
-  "notes": "- Choix du mode : le bouton Valider garde sa taille, même avec un grand texte\n- Textes de l'appli sans le mot IPTV (lecteur multimédia, tes sources)\n- Rappel dev.15 : guide TV refait à la télécommande",
+  "versionCode": 4181,
+  "versionName": "4.16-dev.17",
+  "notes": "- Filtres réunis : une seule ligne montre ce qui est filtré (source, pays, mode, bouquets), un toucher ouvre tout, avec « Tout remettre par défaut »\n- Direct : les passages répétés quand le serveur coupe sans arrêt sont écartés\n- Moins de gels à l'ouverture (favoris chargés en arrière-plan)\n- Nouveau : « Donner mon avis » dans Plus › À propos",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.16-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.16-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.17-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.17-armeabi-v7a.apk"
   }
 }
