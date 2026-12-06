@@ -145,7 +145,7 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 
 ### 🔜 Coming in 4.16 (already on the Dev channel)
 - **Single-purpose modes**: Sport, national channels, News, Kids, Music, Movies or Series only, kept per profile, also set from the website; “Today’s matches” in Sport mode.
-- **Redesigned TV guide**, 7-day catch-up, instant zapping, multiview up to 9 channels.
+- **Redesigned TV guide**, 7-day catch-up, instant zapping, multiview up to 9 channels (depending on the device: 4 on small boxes).
 - **“Access” button** on each source: address, username, password (behind an eye icon), M3U link to copy, and login details fixed without deleting the source.
 - **Connections in use** on an Xtream account, with a clear message when it is already used on another device.
 - **Dolby and DTS audio** decoded by the app on Fire TV (no more silent channels).

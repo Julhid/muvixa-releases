@@ -142,7 +142,7 @@ Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de
 
 ### 🔜 Bientôt dans la 4.16 (déjà sur le canal Dev)
 - **Modes uniques** : Sport, TNT, Info, Jeunesse, Musique, Cinéma ou Séries seulement, gardés par profil, réglables aussi depuis le site ; « Matchs du jour » en mode Sport.
-- **Guide des programmes refait**, replay sur 7 jours, zapping instantané, mosaïque jusqu'à 9 chaînes.
+- **Guide des programmes refait**, replay sur 7 jours, zapping instantané, mosaïque jusqu'à 9 chaînes (selon l'appareil : 4 sur les petites box comme la Freebox Pop).
 - **Bouton « Accès »** sur chaque source : adresse, identifiant, mot de passe (derrière un œil), lien M3U à copier, et accès corrigés sans supprimer la source.
 - **Connexions utilisées** sur un compte Xtream, et un message clair quand il est déjà pris sur un autre appareil.
 - **Son Dolby et DTS** décodé par l'appli sur Fire TV (plus de chaînes muettes).
