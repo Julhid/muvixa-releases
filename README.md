@@ -162,6 +162,12 @@ Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de
 - **Réglages à distance** sur muvixa.app : télécommande dessinée pour choisir l'action de chaque touche, et renommage de chaque TV ou téléphone.
 - **Stockage nettoyé tout seul** chaque jour (fichiers temporaires, anciennes mises à jour, base compactée), et guide des programmes qui tient avec de nombreuses sources.
 - **Écran « Plus » réorganisé** (une couleur par tuile, tuile « Envoyer un rapport ») et case du guide bien visible.
+- **Hub Sport** (Plus › Sport) : tous les matchs et courses du guide, en direct et sur 36 h, filtrés par sport, avec tes équipes suivies et un rappel d'un toucher.
+- **Filtres réunis** : une seule ligne dit ce qui est filtré (source, pays, mode, bouquets) ; un toucher ouvre tout, avec « Tout remettre par défaut ».
+- **Guide à la télécommande refait** : haut/bas restent à la même heure, la grille ne glisse plus toute seule, sélection très visible.
+- **Retour d'une fiche** : chaque liste reprend là où tu étais (films, séries, catégories, direct, favoris, recherche).
+- **Beaucoup moins de place** sur l'appareil : catalogues compressés (4 à 6 fois plus petits), ménage automatique, bouton « Libérer de la place ».
+- **Donner mon avis** depuis l'appli (Plus › À propos), avec réponse par e-mail si tu le souhaites.
 
 ## Installation
 

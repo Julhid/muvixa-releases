@@ -165,6 +165,12 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 - **Remote settings** on muvixa.app: a drawn remote to pick each button's action, and renaming of each TV or phone.
 - **Storage cleaned automatically** every day (temporary files, old updates, compacted database), and a TV guide that copes with many sources.
 - **Reorganised “More” screen** (one colour per tile, a “Send a report” tile) and a clearly visible guide cell.
+- **Sports hub** (More › Sport): every match and race in the guide, live and over 36 h, filtered by sport, with your followed teams and a one-tap reminder.
+- **Filters in one place**: one line says what is filtered (source, country, mode, bundles); one tap opens everything, with “Reset everything”.
+- **Remote-friendly guide**: up/down stay at the same time, the grid no longer drifts sideways, the selection is clearly visible.
+- **Back from a detail page**: every list stays where you were (movies, series, categories, live, favourites, search).
+- **Much less storage**: compressed catalogues (4 to 6 times smaller), automatic clean-up, “Free up space” button.
+- **Give feedback** from the app (More › About), with an email reply if you wish.
 
 ## Installation
 
