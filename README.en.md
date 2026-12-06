@@ -160,7 +160,11 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 - **My channel**: the films from My list and “Watch later” played back to back like a real channel, with a new line-up every week.
 - **Ad-break zapping**: zap during the ads and MUVIXA takes you back to your channel after 4 minutes (as a thumbnail if your subscription allows 2 connections).
 - **Tonight on TV**: around 5:30 pm, the evening shows on your favourite channels.
-- **Reliability of each subscription** (freezes per hour, channels that start) and **sources chosen device by device**, also from muvixa.app.
+- **Reliability of each subscription** (freezes per hour, channels that start) and **sources chosen device by device**, also from muvixa.app; if a source degrades, MUVIXA warns you and switches the channel to a reliable source.
+- **Watch together and My channel with series** (next episode played automatically), invite by a simple link.
+- **Remote settings** on muvixa.app: a drawn remote to pick each button's action, and renaming of each TV or phone.
+- **Storage cleaned automatically** every day (temporary files, old updates, compacted database), and a TV guide that copes with many sources.
+- **Reorganised “More” screen** (one colour per tile, a “Send a report” tile) and a clearly visible guide cell.
 
 ## Installation
 

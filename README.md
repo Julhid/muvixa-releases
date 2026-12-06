@@ -157,7 +157,11 @@ Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de
 - **Ma chaîne** : les films de Ma liste et « À regarder plus tard » enchaînés comme une vraie chaîne, programme renouvelé chaque semaine.
 - **Zapping pub** : tu zappes pendant la pub, MUVIXA te ramène sur ta chaîne au bout de 4 minutes (en vignette si ton abonnement permet 2 connexions).
 - **Ce soir à la TV** : vers 17 h 30, les programmes de la soirée de tes chaînes favorites.
-- **Fiabilité de chaque abonnement** (gels par heure, chaînes qui démarrent) et **sources choisies appareil par appareil**, aussi depuis muvixa.app.
+- **Fiabilité de chaque abonnement** (gels par heure, chaînes qui démarrent) et **sources choisies appareil par appareil**, aussi depuis muvixa.app ; si une source se dégrade, MUVIXA prévient et bascule la chaîne sur une source fiable.
+- **Regarder ensemble et Ma chaîne avec les séries** (épisode suivant automatique), invitation par simple lien.
+- **Réglages à distance** sur muvixa.app : télécommande dessinée pour choisir l'action de chaque touche, et renommage de chaque TV ou téléphone.
+- **Stockage nettoyé tout seul** chaque jour (fichiers temporaires, anciennes mises à jour, base compactée), et guide des programmes qui tient avec de nombreuses sources.
+- **Écran « Plus » réorganisé** (une couleur par tuile, tuile « Envoyer un rapport ») et case du guide bien visible.
 
 ## Installation
 
