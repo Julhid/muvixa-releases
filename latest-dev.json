@@ -1,9 +1,9 @@
 {
-  "versionCode": 4167,
-  "versionName": "4.16-dev.10",
-  "notes": "- Plus de gels sur toutes les chaînes : une chaîne quittée ne garde plus la connexion\n- Plus de plantage au démarrage avec beaucoup de sources\n- Regarder ensemble et Ma chaîne : séries aussi, lien d'invitation\n- Abonnement peu fiable : prévenu, et passage par un abonnement fiable\n- Place libérée chaque jour sur l'appareil ; téléphone-télécommande au premier lancement",
+  "versionCode": 4169,
+  "versionName": "4.16-dev.11",
+  "notes": "- Démo intégrée : essaie MUVIXA sans abonnement (Sources › Ajouter › Démo)\n- Portails MAC : lecture qui ne lâche plus après une coupure (lien à usage unique), chaînes « indisponibles » corrigées\n- Nom de chaque appareil modifiable depuis muvixa.app\n- Guide : titres dans ta langue (ARTE), replay avec le logo entier\n- Fire TV : plus de plantage en choisissant une photo de profil",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.10-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.10-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.11-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.11-armeabi-v7a.apk"
   }
 }
