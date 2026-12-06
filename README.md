@@ -153,6 +153,11 @@ Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de
 - **Annonce de la chaîne à voix haute** au changement de chaîne (accessibilité).
 - **« Ton année avec MUVIXA »** : en décembre, ton récap calculé sur l'appareil, en image à partager.
 - **Essai Premium de 7 jours**, sans carte ni compte.
+- **Regarder ensemble** : le même film au même moment chez deux amis, chacun avec son abonnement (un code à 6 caractères, pause et sauts suivis par tout le monde).
+- **Ma chaîne** : les films de Ma liste et « À regarder plus tard » enchaînés comme une vraie chaîne, programme renouvelé chaque semaine.
+- **Zapping pub** : tu zappes pendant la pub, MUVIXA te ramène sur ta chaîne au bout de 4 minutes (en vignette si ton abonnement permet 2 connexions).
+- **Ce soir à la TV** : vers 17 h 30, les programmes de la soirée de tes chaînes favorites.
+- **Fiabilité de chaque abonnement** (gels par heure, chaînes qui démarrent) et **sources choisies appareil par appareil**, aussi depuis muvixa.app.
 
 ## Installation
 

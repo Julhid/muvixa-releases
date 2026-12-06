@@ -156,6 +156,11 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 - **Channel name read aloud** when you change channel (accessibility).
 - **“Your year with MUVIXA”**: in December, your recap worked out on the device, as an image to share.
 - **7-day Premium trial**, no card, no account.
+- **Watch together**: the same film at the same time at two friends' homes, each with their own subscription (a 6-character code; pause and jumps followed by everyone).
+- **My channel**: the films from My list and “Watch later” played back to back like a real channel, with a new line-up every week.
+- **Ad-break zapping**: zap during the ads and MUVIXA takes you back to your channel after 4 minutes (as a thumbnail if your subscription allows 2 connections).
+- **Tonight on TV**: around 5:30 pm, the evening shows on your favourite channels.
+- **Reliability of each subscription** (freezes per hour, channels that start) and **sources chosen device by device**, also from muvixa.app.
 
 ## Installation
 

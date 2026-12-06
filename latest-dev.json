@@ -1,9 +1,9 @@
 {
-  "versionCode": 4164,
-  "versionName": "4.16-dev.8",
-  "notes": "- VLC : plus de passages répétés quand le serveur coupe, et son muet repéré puis relancé\n- Pause du direct : plus de passages répétés à la reprise\n- « Annoncer la chaîne à voix haute » réglable aussi depuis muvixa.app\n- Flux du direct qui ne sont pas en MPEG-TS lus en entier",
+  "versionCode": 4165,
+  "versionName": "4.16-dev.9",
+  "notes": "- Regarder ensemble : le même film au même moment chez un ami, avec un code\n- Ma chaîne : tes films de Ma liste enchaînés comme une chaîne\n- Zapping pub : MUVIXA te ramène sur ta chaîne au bout de 4 min\n- Ce soir à la TV, fiabilité de chaque abonnement, sources par appareil\n- Portails MAC : chaînes « indisponibles » corrigées ; boutons jamais coupés en grand texte",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.8-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.8-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.9-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.9-armeabi-v7a.apk"
   }
 }
