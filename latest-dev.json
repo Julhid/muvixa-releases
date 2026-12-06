@@ -1,9 +1,9 @@
 {
-  "versionCode": 4162,
-  "versionName": "4.16-dev.7",
-  "notes": "- Plus de passages de quelques secondes répétés en direct quand le serveur coupe souvent\n- Fire TV : VLC garde le son quand le son est décodé par l'appli\n- Touche Recherche de la télécommande : recherche vocale directe, dans la langue de l'appli\n- Chaînes, films et séries dans la recherche de l'accueil Android TV\n- « Ton année avec MUVIXA » : ton récap de l'année, à partager\n- Message clair quand l'appareil n'a plus de place",
+  "versionCode": 4164,
+  "versionName": "4.16-dev.8",
+  "notes": "- VLC : plus de passages répétés quand le serveur coupe, et son muet repéré puis relancé\n- Pause du direct : plus de passages répétés à la reprise\n- « Annoncer la chaîne à voix haute » réglable aussi depuis muvixa.app\n- Flux du direct qui ne sont pas en MPEG-TS lus en entier",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.7-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.7-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.8-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.8-armeabi-v7a.apk"
   }
 }
