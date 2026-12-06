@@ -1,9 +1,9 @@
 {
-  "versionCode": 4171,
-  "versionName": "4.16-dev.12",
-  "notes": "- Direct figé : passage automatique sur VLC\n- Plus de double son en zappant ou après la touche Accueil (TV et box)\n- Fiabilité de l'abonnement plus juste (petits rechargements ignorés)\n- Retour d'une fiche : la liste reprend où elle était\n- Démo intégrée, portails MAC plus fiables, nom des appareils depuis muvixa.app",
+  "versionCode": 4173,
+  "versionName": "4.16-dev.13",
+  "notes": "- Beaucoup moins de place sur l'appareil : catalogues des sources compressés (4 à 6 fois plus petits), cache des bandes-annonces et anciennes mises à jour vidés automatiquement, bouton « Libérer de la place » dans Stockage\n- Au retour d'une fiche, toutes les listes reprennent là où tu étais (accueil Films/Séries, catégories, direct, favoris, recherche, guide), et à la télécommande la sélection revient sur l'élément d'où tu étais parti",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.12-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.12-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.13-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.13-armeabi-v7a.apk"
   }
 }
