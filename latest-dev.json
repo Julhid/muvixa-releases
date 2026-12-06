@@ -1,9 +1,9 @@
 {
-  "versionCode": 4175,
-  "versionName": "4.16-dev.14",
-  "notes": "- Nouveau hub Sport (Plus › Sport) : tous les matchs et courses du guide TV, en direct et dans les 36 prochaines heures, filtrables par sport, avec tes équipes suivies\n- Le nom d'une source se change aussi depuis « Nom et accès » (pepere 02)\n- Rappel de la dev.13 : catalogues compressés, ménage automatique, position gardée partout au retour d'une fiche",
+  "versionCode": 4177,
+  "versionName": "4.16-dev.15",
+  "notes": "- Guide TV refait à la télécommande : haut/bas restent à la même heure et la grille ne glisse plus toute seule sur le côté ; sélection très visible (case blanche, cadre cyan, ligne surlignée)\n- Au doigt, glisser sur le côté pour changer d'heure\n- Téléphones puissants plus traités comme une petite box (guide complet)\n- Rappel dev.14 : hub Sport, nom de la source dans « Nom et accès »",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.14-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.14-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.15-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.15-armeabi-v7a.apk"
   }
 }
