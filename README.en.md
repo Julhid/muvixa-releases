@@ -150,6 +150,12 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 - **Connections in use** on an Xtream account, with a clear message when it is already used on another device.
 - **Dolby and DTS audio** decoded by the app on Fire TV (no more silent channels).
 - **Google TV** home screen: recent channels and next episode in “Up next”.
+- **Remote control**: customisable buttons (long press OK, colour, Menu, Info), Search button for **voice search**, and your channels, movies and series in Android TV search.
+- **HDHomeRun tuners** found on the network and added as a source.
+- **No more repeated passages** when the provider's server keeps cutting out, in live TV, paused live TV and with VLC.
+- **Channel name read aloud** when you change channel (accessibility).
+- **“Your year with MUVIXA”**: in December, your recap worked out on the device, as an image to share.
+- **7-day Premium trial**, no card, no account.
 
 ## Installation
 

@@ -147,6 +147,12 @@ Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de
 - **Connexions utilisées** sur un compte Xtream, et un message clair quand il est déjà pris sur un autre appareil.
 - **Son Dolby et DTS** décodé par l'appli sur Fire TV (plus de chaînes muettes).
 - Accueil **Google TV** : chaînes récentes et épisode suivant dans « À suivre ».
+- **Télécommande** : touches réglables (appui long OK, couleurs, Menu, Info), touche Recherche pour la **recherche vocale**, et tes chaînes, films et séries dans la recherche d'Android TV.
+- **Tuners HDHomeRun** trouvés sur le réseau et ajoutés comme une source.
+- **Plus de passages répétés** quand le serveur du fournisseur coupe souvent, au direct, en pause du direct et avec VLC.
+- **Annonce de la chaîne à voix haute** au changement de chaîne (accessibilité).
+- **« Ton année avec MUVIXA »** : en décembre, ton récap calculé sur l'appareil, en image à partager.
+- **Essai Premium de 7 jours**, sans carte ni compte.
 
 ## Installation
 
