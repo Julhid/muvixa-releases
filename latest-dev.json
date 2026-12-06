@@ -1,9 +1,9 @@
 {
-  "versionCode": 4173,
-  "versionName": "4.16-dev.13",
-  "notes": "- Beaucoup moins de place sur l'appareil : catalogues des sources compressés (4 à 6 fois plus petits), cache des bandes-annonces et anciennes mises à jour vidés automatiquement, bouton « Libérer de la place » dans Stockage\n- Au retour d'une fiche, toutes les listes reprennent là où tu étais (accueil Films/Séries, catégories, direct, favoris, recherche, guide), et à la télécommande la sélection revient sur l'élément d'où tu étais parti",
+  "versionCode": 4175,
+  "versionName": "4.16-dev.14",
+  "notes": "- Nouveau hub Sport (Plus › Sport) : tous les matchs et courses du guide TV, en direct et dans les 36 prochaines heures, filtrables par sport, avec tes équipes suivies\n- Le nom d'une source se change aussi depuis « Nom et accès » (pepere 02)\n- Rappel de la dev.13 : catalogues compressés, ménage automatique, position gardée partout au retour d'une fiche",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.13-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.13-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.14-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.14-armeabi-v7a.apk"
   }
 }
