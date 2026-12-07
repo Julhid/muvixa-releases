@@ -1,9 +1,9 @@
 {
-  "versionCode": 4196,
-  "versionName": "4.16-dev.25",
-  "notes": "- Regarder ensemble : réactions en emoji, visibles chez tout le monde\n- Rangées « Revoir » et « Récemment » de l'accueil réglables aussi depuis muvixa.app",
+  "versionCode": 4197,
+  "versionName": "4.16-dev.26",
+  "notes": "- Banc d'essai (Sources & réglages › Diagnostic) : démarrage, 10 changements de chaîne, mémoire et place\n- Option Premium : sauvegarde des enregistrements dans ton cloud (Nextcloud, kDrive, pCloud, Koofr, Synology…)\n- Regarder ensemble plus tard : séance à l'heure choisie (fiche du film), rappel 2 minutes avant",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.25-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.25-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.26-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.26-armeabi-v7a.apk"
   }
 }
