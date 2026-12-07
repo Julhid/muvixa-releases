@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.4 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
+
+- Mon espace : nombre de chaînes, films ou séries à côté de chaque catégorie.
+- Alerte sur l'accueil quand il reste moins de 300 Mo sur l'appareil.
+- Chaînes 24/7 sans guide : le nom du programme diffusé s'affiche. Fichiers : [apk/dev/4.17-dev.4](apk/dev/4.17-dev.4/README.md).
+
 ## 4.17-dev.3 – 2026-12-07 (canal Dev, essais — pas sur Google Play)
 
 - Si ExoPlayer fige l'image sur plusieurs chaînes d'un appareil, le direct s'ouvre directement avec VLC sur cet appareil (moteur Automatique).

@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.4 – 2026-12-08 (Dev channel, testing — not on Google Play)
+
+- My space: number of channels, movies or series next to each category.
+- Home banner when less than 300 MB is left on the device.
+- 24/7 channels without a guide: the name of what is showing is displayed. Files: [apk/dev/4.17-dev.4](apk/dev/4.17-dev.4/README.md).
+
 ## 4.17-dev.3 – 2026-12-07 (Dev channel, testing — not on Google Play)
 
 - If ExoPlayer freezes the picture on several channels of a device, live TV now opens with VLC straight away on that device (Automatic engine).
