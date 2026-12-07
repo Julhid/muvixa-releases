@@ -1,9 +1,9 @@
 {
-  "versionCode": 4193,
-  "versionName": "4.16-dev.23",
-  "notes": "- Mot de passe du NAS visible (œil) et connexion aux PC Windows avec compte Microsoft\n- Box sans sélecteur de dossier : enregistrement direct sur la clé USB\n- Image figée avec le son : nouvel essai, puis VLC\n- Replay : l'avance rapide ne coupe plus la lecture\n- Accueil : rangées « Revoir » et « Récemment » masquables\n- Catégories du fournisseur : ta langue en premier\n- Les pays masqués le restent après l'ajout d'une source\n- Portails Stalker : message clair sur « no handshake »",
+  "versionCode": 4194,
+  "versionName": "4.16-dev.24",
+  "notes": "- Séries : langue audio réelle sur la fiche et en badge, filtre « sans ma langue audio » aussi pour les séries\n- Mot de passe du NAS visible et connexion aux PC Windows avec compte Microsoft\n- Box sans sélecteur de dossier : enregistrement direct sur la clé USB\n- Image figée avec le son : nouvel essai, puis VLC\n- Replay : l'avance rapide ne coupe plus la lecture\n- Accueil : rangées « Revoir » et « Récemment » masquables\n- Catégories du fournisseur : ta langue en premier",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.23-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.23-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.24-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.24-armeabi-v7a.apk"
   }
 }
