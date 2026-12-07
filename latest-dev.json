@@ -1,9 +1,9 @@
 {
-  "versionCode": 4189,
-  "versionName": "4.16-dev.21",
-  "notes": "- Changer de clé : l'ancienne licence libère la place de cet appareil\n- Licence Illimitée reconnue (écrans illimités)\n- Rappel dev.20 : langue audio des films, catégories en 3 étapes",
+  "versionCode": 4191,
+  "versionName": "4.16-dev.22",
+  "notes": "- Direct : image non décodée par l'appareil (écran noir répété ou erreur de décodage) → passage automatique sur VLC\n- Films : la langue audio est apprise pendant la lecture (fiche, badge et filtre)\n- Guide : « gauche » ne fait plus reculer la grille de plus d'une heure",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.21-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.21-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.22-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.22-armeabi-v7a.apk"
   }
 }
