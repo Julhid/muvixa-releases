@@ -1,9 +1,9 @@
 {
-  "versionCode": 4183,
-  "versionName": "4.16-dev.18",
-  "notes": "- Guide TV à la télécommande : la sélection ne saute plus hors de l'écran quand une chaîne n'a pas de programme à cette heure-là, et la grille ne part plus sur le côté\n- Très grosses listes (beaucoup de sources) : guide réduit pour éviter les plantages de mémoire",
+  "versionCode": 4185,
+  "versionName": "4.16-dev.19",
+  "notes": "- Direct : quand le lecteur se relance sur la même chaîne, les secondes déjà jouées ne repassent plus (séquences en boucle)\n- Rapports : numéro de build indiqué à côté de la version\n- Rappel dev.18 : guide à la télécommande sans glissement sur le côté",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.18-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.18-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.19-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.19-armeabi-v7a.apk"
   }
 }
