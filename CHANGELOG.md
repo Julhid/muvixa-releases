@@ -2,6 +2,17 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.2 – 2026-12-07 (canal Dev, essais — pas sur Google Play)
+
+- **Catégories depuis Mon espace** : choix des catégories à importer pour plusieurs sources de milliers de catégories, réparties équitablement ; une source trop grande est signalée au lieu de disparaître.
+- Un changement fait sur l'appareil n'est plus écrasé par une demande plus ancienne du site ; une demande attend la fin d'une actualisation ou de la lecture, puis s'applique.
+- « Appliquée » n'est affiché qu'après vérification sur l'appareil ; demandes gardées 7 jours et annulables.
+- Version Test séparée (« MUVIXA Test ») installable à côté de MUVIXA. Fichiers : [apk/dev/4.17-dev.2](apk/dev/4.17-dev.2/README.md).
+
+## 4.17-dev.1 – 2026-12-07 (canal Dev, essais — pas sur Google Play)
+
+- Adresses de secours du fournisseur, import sélectif (pays, langues, catégories), favoris gardés en changeant de fournisseur, santé des abonnements, guides TV fusionnés, assistant de remplacement d'abonnement annulable, rapport de test 4.17.
+
 ## 4.15.1 – 2026-12-05
 
 - **Correction** : plus de plantage sur Android 15 et plus quand Android arrête un service de fond (actualisation, téléchargement, enregistrement) qui dure trop longtemps.

@@ -2,6 +2,17 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.2 – 2026-12-07 (Dev channel, testing — not on Google Play)
+
+- **Categories from My space**: choose which categories to import for several sources with thousands of categories, shared fairly; a source that is too large is flagged instead of disappearing.
+- A change made on the device is no longer overwritten by an older request from the site; a request waits for a refresh or playback to end, then applies.
+- "Applied" only shows after a check on the device; requests are kept 7 days and can be cancelled.
+- Separate Test build ("MUVIXA Test") that installs next to MUVIXA. Files: [apk/dev/4.17-dev.2](apk/dev/4.17-dev.2/README.md).
+
+## 4.17-dev.1 – 2026-12-07 (Dev channel, testing — not on Google Play)
+
+- Provider backup addresses, selective import (countries, languages, categories), favourites kept when changing provider, subscription health, merged TV guides, undoable subscription replacement assistant, 4.17 test report.
+
 ## 4.15.1 – 2026-12-05
 
 - **Fix**: no more crash on Android 15 and later when Android stops a long-running background task (refresh, download, recording).

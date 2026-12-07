@@ -1,9 +1,9 @@
 {
-  "versionCode": 4300,
-  "versionName": "4.17-dev.1",
-  "notes": "- Adresses de secours du fournisseur : MUVIXA bascule seul si le serveur ne répond plus (HTTPS utilisé s'il existe)\n- Import sélectif : choisis pays, langues et catégories (visible, masquée ou non importée), aussi depuis Mon espace\n- Favoris gardés quand tu changes de fournisseur, avec choix si plusieurs chaînes conviennent\n- Santé des abonnements : état, fin, connexions, pannes, diagnostic simple\n- Guide TV : plusieurs guides fusionnés sans chevauchement, associations proposées\n- Assistant pour remplacer un abonnement, annulable\n- Rapport de test 4.17 dans Sources : envoie-le après tes essais",
+  "versionCode": 4301,
+  "versionName": "4.17-dev.2",
+  "notes": "- Catégories à importer depuis Mon espace : milliers de catégories et plusieurs sources gérées équitablement\n- Un changement fait sur l'appareil n'est plus écrasé par une demande plus ancienne du site\n- Demande reportée si la source s'actualise ou pendant la lecture, puis appliquée\n- « Appliquée » seulement après vérification sur l'appareil ; demandes annulables\n- Adresses de secours du fournisseur : MUVIXA bascule seul si le serveur ne répond plus (HTTPS utilisé s'il existe)\n- Import sélectif : choisis pays, langues et catégories (visible, masquée ou non importée), aussi depuis Mon espace\n- Favoris gardés quand tu changes de fournisseur, avec choix si plusieurs chaînes conviennent\n- Santé des abonnements : état, fin, connexions, pannes, diagnostic simple\n- Guide TV : plusieurs guides fusionnés sans chevauchement, associations proposées\n- Assistant pour remplacer un abonnement, annulable\n- Rapport de test 4.17 dans Sources : envoie-le après tes essais",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.17-dev.1-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.17-dev.1-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.17-dev.2/MUVIXA-4.17-dev.2-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.17-dev.2/MUVIXA-4.17-dev.2-armeabi-v7a.apk"
   }
 }
