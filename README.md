@@ -168,6 +168,12 @@ Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de
 - **Retour d'une fiche** : chaque liste reprend là où tu étais (films, séries, catégories, direct, favoris, recherche).
 - **Beaucoup moins de place** sur l'appareil : catalogues compressés (4 à 6 fois plus petits), ménage automatique, bouton « Libérer de la place ».
 - **Donner mon avis** depuis l'appli (Plus › À propos), avec réponse par e-mail si tu le souhaites.
+- **Langue audio réelle** des films et des séries sur leur fiche (un film rangé en « MULTI » qui n'est qu'en espagnol se voit tout de suite), avec un filtre pour masquer ceux sans ta langue.
+- **Réactions en emoji** pendant « Regarder ensemble » : elles s'affichent quelques secondes chez tout le monde.
+- **Langues et catégories en 3 étapes** (ma langue, en plus, catégories à masquer, par pays) ; les pays masqués le restent quand tu ajoutes une source.
+- **Enregistrements** sur clé USB même sur les box sans sélecteur de dossiers, et sur un partage réseau (NAS, PC Windows avec compte Microsoft), mot de passe affichable.
+- **Image figée avec le son** ou image non décodée : nouvel essai, puis passage automatique sur VLC.
+- **Replay** : l'avance rapide ne coupe plus la lecture ; rangées « Revoir » et « Récemment » de l'accueil masquables (aussi depuis le site).
 
 ## Installation
 

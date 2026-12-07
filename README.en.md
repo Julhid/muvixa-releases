@@ -171,6 +171,12 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 - **Back from a detail page**: every list stays where you were (movies, series, categories, live, favourites, search).
 - **Much less storage**: compressed catalogues (4 to 6 times smaller), automatic clean-up, “Free up space” button.
 - **Give feedback** from the app (More › About), with an email reply if you wish.
+- **Real audio language** of movies and series on their page (a title filed as "MULTI" that is only in Spanish shows at once), with a filter to hide those without your language.
+- **Emoji reactions** during "Watch together": they show for a few seconds on everyone's screen.
+- **Languages and categories in 3 steps** (my language, extra, categories to hide, by country); hidden countries stay hidden when you add a source.
+- **Recordings** to a USB drive even on boxes without a folder picker, and to a network share (NAS, Windows PC with a Microsoft account), password can be shown.
+- **Frozen picture with sound** or undecoded picture: retried, then switched to VLC automatically.
+- **Catch-up**: fast-forward no longer stops playback; "Catch up" and "Recent" Home rows can be hidden (also from the website).
 
 ## Installation
 
