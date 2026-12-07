@@ -2,6 +2,11 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.3 – 2026-12-07 (Dev channel, testing — not on Google Play)
+
+- If ExoPlayer freezes the picture on several channels of a device, live TV now opens with VLC straight away on that device (Automatic engine).
+- Fire TV: no more closing on "Choose a file" or "Restore" (no file picker). Files: [apk/dev/4.17-dev.3](apk/dev/4.17-dev.3/README.md).
+
 ## 4.17-dev.2 – 2026-12-07 (Dev channel, testing — not on Google Play)
 
 - **Categories from My space**: choose which categories to import for several sources with thousands of categories, shared fairly; a source that is too large is flagged instead of disappearing.

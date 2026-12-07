@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.3 – 2026-12-07 (canal Dev, essais — pas sur Google Play)
+
+- Si ExoPlayer fige l'image sur plusieurs chaînes d'un appareil, le direct s'ouvre directement avec VLC sur cet appareil (moteur Automatique).
+- Fire TV : plus de fermeture sur « Choisir un fichier » ou « Restaurer » (pas de sélecteur de fichiers). Fichiers : [apk/dev/4.17-dev.3](apk/dev/4.17-dev.3/README.md).
+
 ## 4.17-dev.2 – 2026-12-07 (canal Dev, essais — pas sur Google Play)
 
 - **Catégories depuis Mon espace** : choix des catégories à importer pour plusieurs sources de milliers de catégories, réparties équitablement ; une source trop grande est signalée au lieu de disparaître.
