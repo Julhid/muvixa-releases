@@ -1,9 +1,9 @@
 {
-  "versionCode": 4181,
-  "versionName": "4.16-dev.17",
-  "notes": "- Filtres réunis : une seule ligne montre ce qui est filtré (source, pays, mode, bouquets), un toucher ouvre tout, avec « Tout remettre par défaut »\n- Direct : les passages répétés quand le serveur coupe sans arrêt sont écartés\n- Moins de gels à l'ouverture (favoris chargés en arrière-plan)\n- Nouveau : « Donner mon avis » dans Plus › À propos",
+  "versionCode": 4183,
+  "versionName": "4.16-dev.18",
+  "notes": "- Guide TV à la télécommande : la sélection ne saute plus hors de l'écran quand une chaîne n'a pas de programme à cette heure-là, et la grille ne part plus sur le côté\n- Très grosses listes (beaucoup de sources) : guide réduit pour éviter les plantages de mémoire",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.17-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.17-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.18-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.18-armeabi-v7a.apk"
   }
 }
