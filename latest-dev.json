@@ -1,9 +1,9 @@
 {
-  "versionCode": 4197,
-  "versionName": "4.16-dev.26",
-  "notes": "- Banc d'essai (Sources & réglages › Diagnostic) : démarrage, 10 changements de chaîne, mémoire et place\n- Option Premium : sauvegarde des enregistrements dans ton cloud (Nextcloud, kDrive, pCloud, Koofr, Synology…)\n- Regarder ensemble plus tard : séance à l'heure choisie (fiche du film), rappel 2 minutes avant",
+  "versionCode": 4198,
+  "versionName": "4.16-dev.27",
+  "notes": "- Liste commune : une liste de films et séries remplie à plusieurs (bouton sur les fiches)\n- Pronos entre amis dans le hub Sport (Plus › Sport)\n- Mode Gîte / location : accueil des voyageurs, « Nouveau séjour » (aussi depuis muvixa.app)\n- Sauvegarde dans ton cloud : Google Drive et OneDrive arrivent (WebDAV dispo)",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.26-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.26-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.27-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.27-armeabi-v7a.apk"
   }
 }
