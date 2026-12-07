@@ -1,9 +1,9 @@
 {
-  "versionCode": 4185,
-  "versionName": "4.16-dev.19",
-  "notes": "- Direct : quand le lecteur se relance sur la même chaîne, les secondes déjà jouées ne repassent plus (séquences en boucle)\n- Rapports : numéro de build indiqué à côté de la version\n- Rappel dev.18 : guide à la télécommande sans glissement sur le côté",
+  "versionCode": 4187,
+  "versionName": "4.16-dev.20",
+  "notes": "- Fiche d'un film : la vraie langue audio (« Audio : espagnol »), avec un avertissement si ta langue n'y est pas ; filtre pour masquer ces films (Filtres)\n- Catégories et langues en 3 étapes : ma langue, en plus, catégories à masquer\n- Guide : les titres restent lisibles au bord de l'écran\n- Codes du forum : 5 appareils par pseudo",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.19-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.19-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.20-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/MUVIXA-4.16-dev.20-armeabi-v7a.apk"
   }
 }
