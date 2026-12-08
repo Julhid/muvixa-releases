@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.12 – 2026-12-09 (Dev channel, testing — not on Google Play)
+
+- Stabilisation: subscription replacement (verified saves, re-import when undoing), Chromecast (transfers closed, bounded memory), numbering and zapping following the “One entry per channel” setting.
+- Series: a cut at the very end is retried, “Automatic next episode” respected; updates verified (signature, published SHA-256).
+- Anonymous statistics can be turned off, each measurement sent once. Files: [apk/dev/4.17-dev.12](apk/dev/4.17-dev.12/README.md).
+
 ## 4.17-dev.11 – 2026-12-08 (Dev channel, testing — not on Google Play)
 
 - Update: shorter window with buttons always visible; a damaged download is fetched again instead of being offered in a loop.

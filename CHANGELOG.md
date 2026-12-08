@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.12 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
+
+- Stabilisation : remplacement d'abonnement (enregistrements vérifiés, réimport lors d'une annulation), Chromecast (transferts coupés, mémoire bornée), numéros et zapping selon le réglage « Une seule entrée par chaîne ».
+- Séries : coupure en toute fin retentée, « Épisode suivant automatique » respecté ; mises à jour vérifiées (signature, empreinte SHA-256 publiée).
+- Statistiques anonymes désactivables, chaque mesure envoyée une seule fois. Fichiers : [apk/dev/4.17-dev.12](apk/dev/4.17-dev.12/README.md).
+
 ## 4.17-dev.11 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
 
 - Mise à jour : fenêtre courte avec les boutons toujours visibles ; fichier abîmé retéléchargé au lieu d'être reproposé en boucle.
