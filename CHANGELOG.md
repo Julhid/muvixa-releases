@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.6 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
+
+- Télécommande : la sélection ne saute plus toute seule dans le menu de gauche ni en haut de l'écran ; elle revient sur l'élément quitté.
+- Guide des programmes : grille stable pendant la navigation, sélection gardée sur sa chaîne quand le guide se recharge.
+- TV : option « Recevoir les vidéos même fermée » pour « Sur la TV ». Fichiers : [apk/dev/4.17-dev.6](apk/dev/4.17-dev.6/README.md).
+
 ## 4.17-dev.5 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
 
 - La clé de licence du forum n'est plus acceptée comme code de synchronisation.

@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.6 – 2026-12-08 (Dev channel, testing — not on Google Play)
+
+- Remote control: the selection no longer jumps to the left menu or to the top of the screen by itself; it returns to the item you left.
+- Programme guide: the grid stays put while you browse, and the selection stays on its channel when the guide reloads.
+- TV: new "Receive videos even when closed" option for "On the TV". Files: [apk/dev/4.17-dev.6](apk/dev/4.17-dev.6/README.md).
+
 ## 4.17-dev.5 – 2026-12-08 (Dev channel, testing — not on Google Play)
 
 - The forum licence key is no longer accepted as a sync code.
