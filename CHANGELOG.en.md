@@ -2,6 +2,11 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.9 – 2026-12-08 (Dev channel, testing — not on Google Play)
+
+- Faster channel switching: a provider refusal or a network drop no longer moves all live TV to VLC; learned switches are reset once, then last 7 days at most.
+- New Volume setting: “Even volume” across channels and ads, or “Night mode”; synced across your devices. Files: [apk/dev/4.17-dev.9](apk/dev/4.17-dev.9/README.md).
+
 ## 4.17-dev.8 – 2026-12-08 (Dev channel, testing — not on Google Play)
 
 - Chromecast: the channel goes through the phone, in the format the Chromecast accepts; refusals explained.

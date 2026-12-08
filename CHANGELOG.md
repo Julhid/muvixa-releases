@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.9 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
+
+- Changement de chaîne plus rapide : un refus du fournisseur ou une coupure réseau ne fait plus passer tout le direct sur VLC ; bascules apprises remises à zéro une fois, puis limitées à 7 jours.
+- Nouveau réglage Volume : « Volume égal » entre chaînes et pubs, ou « Mode nuit » ; synchronisé entre tes appareils. Fichiers : [apk/dev/4.17-dev.9](apk/dev/4.17-dev.9/README.md).
+
 ## 4.17-dev.8 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
 
 - Chromecast : la chaîne passe par le téléphone, au format accepté par le Chromecast ; refus expliqué.
