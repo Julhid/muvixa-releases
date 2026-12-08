@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.5 – 2026-12-08 (Dev channel, testing — not on Google Play)
+
+- The forum licence key is no longer accepted as a sync code.
+- Single-connection accounts: automatic retry when the provider has not yet released the previous connection.
+- Storage: cleanup also finds forgotten files; "Forget adjustments" resets the counters. Files: [apk/dev/4.17-dev.5](apk/dev/4.17-dev.5/README.md).
+
 ## 4.17-dev.4 – 2026-12-08 (Dev channel, testing — not on Google Play)
 
 - My space: number of channels, movies or series next to each category.

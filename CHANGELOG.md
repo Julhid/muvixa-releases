@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.5 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
+
+- La clé de licence du forum n'est plus acceptée comme code de synchronisation.
+- Compte à une connexion : nouvel essai automatique quand le fournisseur n'a pas encore libéré la connexion précédente.
+- Stockage : le ménage retrouve aussi les fichiers oubliés ; « Oublier les ajustements » remet les compteurs à zéro. Fichiers : [apk/dev/4.17-dev.5](apk/dev/4.17-dev.5/README.md).
+
 ## 4.17-dev.4 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
 
 - Mon espace : nombre de chaînes, films ou séries à côté de chaque catégorie.
