@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.7 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
+
+- Remplacement d'abonnement : annulation plus complète (catégories, favoris communs) et retentée si elle échoue.
+- Mon espace : commande annulée qui ne revient plus, relance qui n'écrase pas les changements récents, expiration fiable.
+- Ajout de source qui continue hors de l'écran ; refus « HTTP 407 » expliqué ; import sélectif proposé sur les petits appareils. Fichiers : [apk/dev/4.17-dev.7](apk/dev/4.17-dev.7/README.md).
+
 ## 4.17-dev.6 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
 
 - Télécommande : la sélection ne saute plus toute seule dans le menu de gauche ni en haut de l'écran ; elle revient sur l'élément quitté.

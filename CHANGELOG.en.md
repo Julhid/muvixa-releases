@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.7 – 2026-12-08 (Dev channel, testing — not on Google Play)
+
+- Subscription replacement: more complete undo (categories, favourites in both subscriptions), retried if it fails.
+- My space: a cancelled order no longer comes back, a retry no longer overwrites recent changes, reliable expiry.
+- Adding a source keeps going off-screen; "HTTP 407" refusals explained; selective import suggested on small devices. Files: [apk/dev/4.17-dev.7](apk/dev/4.17-dev.7/README.md).
+
 ## 4.17-dev.6 – 2026-12-08 (Dev channel, testing — not on Google Play)
 
 - Remote control: the selection no longer jumps to the left menu or to the top of the screen by itself; it returns to the item you left.
