@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.11 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
+
+- Mise à jour : fenêtre courte avec les boutons toujours visibles ; fichier abîmé retéléchargé au lieu d'être reproposé en boucle.
+- Épisode suivant fiable (liste rechargée, fin de fichier mal annoncée gérée) ; mesures de performance envoyées automatiquement, sans identifiant.
+- Moteur et son : rien n'est appris après un échec réseau, choix manuel gardé ; volume égal et mode nuit appliqués tout de suite. Fichiers : [apk/dev/4.17-dev.11](apk/dev/4.17-dev.11/README.md).
+
 ## 4.17-dev.10 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
 
 - Chromecast en direct : plus de passages rejoués (le téléphone reste sur le même serveur du fournisseur) ; relais limité et coupé proprement.

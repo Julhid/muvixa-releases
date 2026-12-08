@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.11 – 2026-12-08 (Dev channel, testing — not on Google Play)
+
+- Update: shorter window with buttons always visible; a damaged download is fetched again instead of being offered in a loop.
+- More reliable next episode (list reloaded, badly reported end of file handled); performance measurements sent automatically, with no identifier.
+- Engine and sound: nothing is learned after a network failure, manual choice kept; even volume and night mode apply immediately. Files: [apk/dev/4.17-dev.11](apk/dev/4.17-dev.11/README.md).
+
 ## 4.17-dev.10 – 2026-12-08 (Dev channel, testing — not on Google Play)
 
 - Chromecast live: no more replayed passages (the phone sticks to the same provider server); relay bounded and closed cleanly.
