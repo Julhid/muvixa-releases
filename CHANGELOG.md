@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.10 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
+
+- Chromecast en direct : plus de passages rejoués (le téléphone reste sur le même serveur du fournisseur) ; relais limité et coupé proprement.
+- Chaîne suivante/précédente dans la liste d'origine, même sur une version de secours ; une seule entrée et un seul numéro par chaîne (HD, FHD, 4K, SD regroupées).
+- Remplacement d'abonnement enregistré avant d'être déclaré terminé. Version Test séparée fournie. Fichiers : [apk/dev/4.17-dev.10](apk/dev/4.17-dev.10/README.md).
+
 ## 4.17-dev.9 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
 
 - Changement de chaîne plus rapide : un refus du fournisseur ou une coupure réseau ne fait plus passer tout le direct sur VLC ; bascules apprises remises à zéro une fois, puis limitées à 7 jours.

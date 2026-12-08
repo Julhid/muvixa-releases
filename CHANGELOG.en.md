@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.10 – 2026-12-08 (Dev channel, testing — not on Google Play)
+
+- Chromecast live: no more replayed passages (the phone sticks to the same provider server); relay bounded and closed cleanly.
+- Next/previous channel stays in the original list, even on a fallback version; one entry and one number per channel (HD, FHD, 4K, SD merged).
+- Subscription replacement saved before it is reported complete. Separate Test build provided. Files: [apk/dev/4.17-dev.10](apk/dev/4.17-dev.10/README.md).
+
 ## 4.17-dev.9 – 2026-12-08 (Dev channel, testing — not on Google Play)
 
 - Faster channel switching: a provider refusal or a network drop no longer moves all live TV to VLC; learned switches are reset once, then last 7 days at most.
