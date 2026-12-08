@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.8 – 2026-12-08 (Dev channel, testing — not on Google Play)
+
+- Chromecast: the channel goes through the phone, in the format the Chromecast accepts; refusals explained.
+- No more echo of the previous channel's sound when switching; correct multiview counter.
+- Lighter app (3.1 MB less on 64-bit). Files: [apk/dev/4.17-dev.8](apk/dev/4.17-dev.8/README.md).
+
 ## 4.17-dev.7 – 2026-12-08 (Dev channel, testing — not on Google Play)
 
 - Subscription replacement: more complete undo (categories, favourites in both subscriptions), retried if it fails.

@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.8 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
+
+- Chromecast : la chaîne passe par le téléphone, au format accepté par le Chromecast ; refus expliqué.
+- Plus de son de l'ancienne chaîne en écho au changement de chaîne ; compteur de la mosaïque juste.
+- Appli plus légère (3,1 Mo de moins en 64 bits). Fichiers : [apk/dev/4.17-dev.8](apk/dev/4.17-dev.8/README.md).
+
 ## 4.17-dev.7 – 2026-12-08 (canal Dev, essais — pas sur Google Play)
 
 - Remplacement d'abonnement : annulation plus complète (catégories, favoris communs) et retentée si elle échoue.
