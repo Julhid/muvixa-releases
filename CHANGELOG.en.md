@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.22 – 2026-12-09 (Dev channel, testing — not on Google Play)
+
+- Stabilisation (dev.21 audit), to be audited again before any RC1. Anonymous statistics: your latest saved choice always wins, even if settings were lost; turning them off no longer depends on any other operation in progress.
+- Replacing a subscription: categories hidden or pinned during the operation, dropped pending favourites and profile changes are always respected; undo only reverts what the replacement did.
+- Settings: always saved in their latest version. Files: [apk/dev/4.17-dev.22](apk/dev/4.17-dev.22/README.md).
+
 ## 4.17-dev.21 – 2026-12-09 (Dev channel, testing — not on Google Play)
 
 - Final stabilisation (dev.20 audit), to be audited again before any RC1. Anonymous statistics: a failed purge is redone before any new measurement, even after the app is killed; the screen always matches exactly what is collected.
