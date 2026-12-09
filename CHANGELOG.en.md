@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.14 – 2026-12-09 (Dev channel, testing — not on Google Play)
+
+- Measurements: an unconfirmed send is kept and sent again unchanged (never counted twice); with anonymous statistics off, nothing is collected.
+- Automatic measurements: each batch keeps its original version and is removed only after the server confirms it.
+- End of video accepted only in the last 20 seconds; a replaced engine can no longer trigger an error or the next episode. Files: [apk/dev/4.17-dev.14](apk/dev/4.17-dev.14/README.md).
+
 ## 4.17-dev.13 – 2026-12-09 (Dev channel, testing — not on Google Play)
 
 - Measurements visible right away: a new version is counted at first launch, measurements sent every 15 min on test versions; “Send measurements now” button.

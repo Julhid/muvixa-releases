@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.14 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
+
+- Mesures : un envoi non confirmé est gardé et renvoyé tel quel (jamais compté deux fois) ; statistiques anonymes désactivées = aucune mesure collectée.
+- Mesures automatiques : chaque lot garde sa version d'origine et n'est retiré qu'après la confirmation du serveur.
+- Fin de vidéo admise seulement dans les 20 dernières secondes ; un moteur remplacé ne peut plus déclencher d'erreur ni d'épisode suivant. Fichiers : [apk/dev/4.17-dev.14](apk/dev/4.17-dev.14/README.md).
+
 ## 4.17-dev.13 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
 
 - Mesures visibles tout de suite : nouvelle version comptée dès son lancement, mesures envoyées toutes les 15 min sur les versions d'essai ; bouton « Envoyer les mesures maintenant ».
