@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.23 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
+
+- Correctif unique (audit de la dev.22), à soumettre à un audit limité avant toute RC1. Statistiques anonymes : seul ton choix explicite (interrupteur, ou commande depuis l'espace client) les active ou les coupe ; une modification d'un autre réglage, même faite à partir d'une ancienne copie, ne peut plus les réactiver ni les couper. Fichiers : [apk/dev/4.17-dev.23](apk/dev/4.17-dev.23/README.md).
+
 ## 4.17-dev.22 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
 
 - Stabilisation (audit de la dev.21), à soumettre à un nouvel audit avant toute RC1. Statistiques anonymes : ton dernier choix enregistré l'emporte toujours, même si les réglages ont été perdus ; les couper ne dépend plus d'aucune autre opération en cours.

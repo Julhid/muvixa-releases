@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.23 – 2026-12-09 (Dev channel, testing — not on Google Play)
+
+- Single fix (dev.22 audit), to be audited before any RC1. Anonymous statistics: only your explicit choice (switch, or command from the customer area) turns them on or off; changing any other setting, even from an old copy, can no longer re-enable or disable them. Files: [apk/dev/4.17-dev.23](apk/dev/4.17-dev.23/README.md).
+
 ## 4.17-dev.22 – 2026-12-09 (Dev channel, testing — not on Google Play)
 
 - Stabilisation (dev.21 audit), to be audited again before any RC1. Anonymous statistics: your latest saved choice always wins, even if settings were lost; turning them off no longer depends on any other operation in progress.
