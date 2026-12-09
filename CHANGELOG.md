@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.16 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
+
+- Stabilisation seulement (audit de la dev.15). Statistiques anonymes : désactiver puis réactiver aussitôt ne peut plus rien mélanger ; une mesure n'est jamais envoyée deux fois ni comptée deux fois après minuit.
+- Annulation d'un changement d'abonnement : une position, un nom ou un guide modifiés depuis ne sont jamais écrasés ; une appli fermée en plein remplacement retrouve tout au démarrage.
+- Lecture : erreurs et fins d'une lecture précédente reconnues par le moteur lui-même ; pas de fausse fin d'épisode sur un Wi-Fi sans Internet ou une panne du fournisseur. Fichiers : [apk/dev/4.17-dev.16](apk/dev/4.17-dev.16/README.md).
+
 ## 4.17-dev.15 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
 
 - Stabilisation seulement (audit de la dev.14). Statistiques anonymes désactivées : rien de ce qui attendait d'être envoyé ne partira, même après réactivation ; mesures gardées intactes en cas d'arrêt brutal, jamais comptées deux fois.

@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.16 – 2026-12-09 (Dev channel, testing — not on Google Play)
+
+- Stabilisation only (dev.15 audit). Anonymous statistics: turning them off and straight back on can no longer mix anything up; a measurement is never sent twice or counted twice after midnight.
+- Undoing a subscription change: a position, name or guide changed since is never overwritten; an app closed in the middle of a replacement gets everything back at the next start.
+- Playback: errors and ends from a previous playback are recognised by the engine itself; no false end of episode on Wi-Fi without Internet or during a provider outage. Files: [apk/dev/4.17-dev.16](apk/dev/4.17-dev.16/README.md).
+
 ## 4.17-dev.15 – 2026-12-09 (Dev channel, testing — not on Google Play)
 
 - Stabilisation only (dev.14 audit). Anonymous statistics turned off: nothing that was waiting to be sent will go out, even after turning them back on; measurements kept intact after a sudden shutdown, never counted twice.
