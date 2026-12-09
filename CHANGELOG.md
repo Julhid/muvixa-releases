@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.13 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
+
+- Mesures visibles tout de suite : nouvelle version comptée dès son lancement, mesures envoyées toutes les 15 min sur les versions d'essai ; bouton « Envoyer les mesures maintenant ».
+- Mesures automatiques par lots confirmés (rien de perdu ni de compté deux fois) ; journal de remplacement relu depuis sa copie de secours.
+- Annulation d'un remplacement : liste M3U retéléchargée et catégories rendues (testé). Fichiers : [apk/dev/4.17-dev.13](apk/dev/4.17-dev.13/README.md).
+
 ## 4.17-dev.12 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
 
 - Stabilisation : remplacement d'abonnement (enregistrements vérifiés, réimport lors d'une annulation), Chromecast (transferts coupés, mémoire bornée), numéros et zapping selon le réglage « Une seule entrée par chaîne ».

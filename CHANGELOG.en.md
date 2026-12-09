@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.13 – 2026-12-09 (Dev channel, testing — not on Google Play)
+
+- Measurements visible right away: a new version is counted at first launch, measurements sent every 15 min on test versions; “Send measurements now” button.
+- Automatic measurements in confirmed batches (nothing lost or counted twice); replacement journal read from its backup copy.
+- Undoing a replacement: M3U list downloaded again and categories restored (tested). Files: [apk/dev/4.17-dev.13](apk/dev/4.17-dev.13/README.md).
+
 ## 4.17-dev.12 – 2026-12-09 (Dev channel, testing — not on Google Play)
 
 - Stabilisation: subscription replacement (verified saves, re-import when undoing), Chromecast (transfers closed, bounded memory), numbering and zapping following the “One entry per channel” setting.
