@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.20 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
+
+- Stabilisation seulement (audit de la dev.19). Statistiques anonymes : chaque choix porte un numéro, le dernier l'emporte toujours, même après un arrêt brutal ; l'écran dit quand une activation ou une désactivation est vraiment enregistrée.
+- Changement d'abonnement : renommer, déplacer une chaîne, reprendre une lecture ou décaler le guide pendant l'opération ne perd plus rien ; un échec d'enregistrement remet tout comme avant.
+- Mesures : un signal trop ancien ou daté dans le futur (horloge changée) ne part jamais ; le serveur vérifie aussi sa date. Fichiers : [apk/dev/4.17-dev.20](apk/dev/4.17-dev.20/README.md).
+
 ## 4.17-dev.19 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
 
 - Stabilisation seulement (audit de la dev.18). Statistiques anonymes : une désactivation l'emporte toujours, même tombée au milieu d'un envoi ou suivie d'un arrêt de l'appli ; l'écran dit si elle est bien enregistrée.

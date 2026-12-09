@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.20 – 2026-12-09 (Dev channel, testing — not on Google Play)
+
+- Stabilisation only (dev.19 audit). Anonymous statistics: every choice is numbered and the latest always wins, even after the app is killed; the screen says when turning them on or off is really saved.
+- Replacing a subscription: renaming, moving a channel, resuming playback or shifting the guide during the operation no longer loses anything; a failed save puts everything back.
+- Measurements: a signal that is too old or dated in the future (clock changed) is never sent; the server also checks its date. Files: [apk/dev/4.17-dev.20](apk/dev/4.17-dev.20/README.md).
+
 ## 4.17-dev.19 – 2026-12-09 (Dev channel, testing — not on Google Play)
 
 - Stabilisation only (dev.18 audit). Anonymous statistics: turning them off always wins, even mid-send or followed by the app being closed; the screen says whether it is saved.
