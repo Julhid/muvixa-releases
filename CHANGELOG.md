@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.17 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
+
+- Stabilisation seulement (audit de la dev.16). Statistiques anonymes : signal et mesures automatiques obéissent au même consentement, vérifié jusqu'à la dernière milliseconde ; un effacement raté bloque tout envoi jusqu'à sa reprise.
+- Changement d'abonnement : ce qui est modifié pendant l'opération (autre appareil, position enregistrée) n'est jamais écrasé ; une appli coupée à n'importe quel moment retrouve tout au redémarrage.
+- Lecture : chaque rappel d'ExoPlayer et de VLC vérifie d'abord qu'il appartient à la lecture en cours ; une coupure réseau ou une panne du fournisseur n'est plus jamais prise pour la fin d'un épisode. Fichiers : [apk/dev/4.17-dev.17](apk/dev/4.17-dev.17/README.md).
+
 ## 4.17-dev.16 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
 
 - Stabilisation seulement (audit de la dev.15). Statistiques anonymes : désactiver puis réactiver aussitôt ne peut plus rien mélanger ; une mesure n'est jamais envoyée deux fois ni comptée deux fois après minuit.
