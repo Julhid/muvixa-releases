@@ -1,0 +1,43 @@
+# MUVIXA 4.17-dev.21 — canal Dev (essais), stabilisation finale
+
+Version de **stabilisation uniquement** (aucune nouvelle fonction, aucun nouveau texte à l'écran), **pas publiée sur Google Play**, et **pas une RC1** : elle doit passer un nouvel audit indépendant avant toute décision. La version stable reste la 4.16 (sortie le 11 décembre), non modifiée.
+Code de version 4320. Construite depuis le commit [`21c1875`](https://github.com/Julhid/muvixa-app/commit/21c1875) (branche `feature/4.17-smart-sources`), le même que celui testé par GitHub Actions ([passage 48391660067](https://github.com/Julhid/muvixa-app/actions/runs/48391660067)). Site : [`8c1d2b9`](https://github.com/Julhid/muvixa-web/commit/8c1d2b9).
+
+| Appareil | Fichier | Taille | SHA-256 |
+|---|---|---|---|
+| Téléphones et box récents (64 bits) | [MUVIXA-4.17-dev.21-arm64-v8a.apk](https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.17-dev.21/MUVIXA-4.17-dev.21-arm64-v8a.apk) | 31,1 Mo | `9cdc15aeaa1defdf45fffd14fe3fbc725b595e80b27387ea02cca7a1160bcd4e` |
+| Box et TV anciennes, Fire TV Stick (32 bits) | [MUVIXA-4.17-dev.21-armeabi-v7a.apk](https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.17-dev.21/MUVIXA-4.17-dev.21-armeabi-v7a.apk) | 29,8 Mo | `21fac8a2c24044fe668d84af938275bd913e156a6b7f97a1d73149c14be47aed` |
+
+**Version Test séparée** (« MUVIXA Test », s'installe à côté, données à part ; même commit) :
+
+| Appareil | Fichier | SHA-256 |
+|---|---|---|
+| 64 bits | [MUVIXA-Test-4.17-dev.21-arm64-v8a.apk](https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.17-dev.21/test/MUVIXA-Test-4.17-dev.21-arm64-v8a.apk) | `4518ee21992bd3400c14ec1334881dbb543bef437e3bd649a959945ea040b08c` |
+| 32 bits | [MUVIXA-Test-4.17-dev.21-armeabi-v7a.apk](https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.17-dev.21/test/MUVIXA-Test-4.17-dev.21-armeabi-v7a.apk) | `e31389a9636ebd70fb513e1f56144847af7b391263e4fdce6be898506a937914` |
+
+## Vérifier les APK soi-même
+
+```
+sha256sum MUVIXA-4.17-dev.21-arm64-v8a.apk          # empreinte du tableau
+apksigner verify --print-certs MUVIXA-4.17-dev.21-arm64-v8a.apk
+#   Signer #1 certificate SHA-256 digest: 0c01bc9f9dba1861b5e1e905e8efc542013bb4412048b7c99ee98ba8659b4165
+zipalign -c -P 16 4 MUVIXA-4.17-dev.21-arm64-v8a.apk
+aapt2 dump badging MUVIXA-4.17-dev.21-arm64-v8a.apk | head -1
+#   package: name='app.muvixa.player' versionCode='4320' versionName='4.17-dev.21'
+```
+
+Résultat sur les 4 APK publiés : signature vérifiée (même certificat que toutes les versions de MUVIXA), alignement correct, paquet et version conformes (`app.muvixa.player.test`, `4.17-dev.21-test` pour la version Test). Les APK distribués sont construits sur la machine de build ; la CI compile et teste le même commit avec sa propre copie de la clé (fichiers différents, même code).
+
+## Corrections de l'audit de la dev.20
+
+| Réf. | Correction | Vérifiée par (tests déterministes : verrous, barrières, points d'arrêt, injections d'erreurs ; aucun délai fixe) |
+|---|---|---|
+| P0-01 | **État toujours déduit** : l'état affiché est calculé, sous le même verrou court, à partir des champs qui décident aussi de la collecte (dernier choix, purge en cours, purge ratée, écriture ratée, réactivation enregistrée) : « activée » ⇔ collecte permise, en session comme après redémarrage. **Purge ratée puis réactivation** : la purge est refaite avant toute réouverture ; la collecte ne rouvre qu'une fois les effacements faits **et** `purgePending` retiré durablement. Invariant : tant que `purgePending` est sur le disque, rien n'a été collecté depuis ; une purge reprise au démarrage (faite avant toute collecte, même si le dernier choix est « activé ») n'efface donc jamais une mesure d'une génération réactivée. Une purge dépassée ne touche pas non plus aux mesures d'une réactivation enregistrée depuis. **Ordre** : les tâches sont soumises sous le verrou des transitions, donc exécutées dans l'ordre des numéros de décision. **Fil principal** : toujours sans attente disque (`apply()`, puis `commit()` sur un fil à part). | `PingKeepTest.aFailedPurgeThenASavedGrantRecoversAfterACrash` (effacements impossibles, réactivation enregistrée, arrêt brutal : purge refaite au démarrage avec l'écran « en cours » et la collecte fermée, puis « activée » ; l'ancien signal ne part jamais), `aFailedPurgeIsRedoneBeforeAGrantOpens`, `aCutBeforeAnyWriteOrClearIsNotClaimedRecovered` (coupure avant toute écriture et tout effacement : jamais affichée « enregistrée », rien n'est prétendu récupéré, l'écran dit la vérité du disque), `concurrentDecisionsRunInTheOrderOfTheirNumbers` (réactivation sur un 2e fil bloquée pendant la désactivation : purge puis réactivation), `aPurgeNeverErasesMeasuresOfTheReactivatedGeneration` ; chaque test vérifie « écran ⇔ collecte » |
+| P0-03 | **Recensement complet** des chemins de mutation des collections touchées par le remplacement et son annulation (favoris, favoris en attente, plus tard, historique, positions, chaînes masquées, noms, ordres, guides, décalages, catégories masquées et épinglées) : tous passent par le verrou de la transaction — dont `setWatched`, `forgetResume`, `clearHistory`, `confirmWaiting`, `dropWaiting`, `markWatched`, `toggleHidden`, `setHidden`, `togglePinned`, `movePinned`, `toggleLater`, `addFavorites`, `resetChannelOrder`, la réconciliation des favoris, la suppression d'une source, le changement de profil et le retour en arrière lui-même. **`savePosition`** : lecture de « vu », nouvelle position et retrait de « plus tard » en une seule section. **Réglages** : une copie des réglages lue avant un remplacement n'efface plus les décalages du guide qu'il a posés (même objet qu'avant = pas modifié par l'appelant). **Une seule restauration** : un journal dev.21 sans « applied » signifie que rien n'a changé (état remis sous le verrou, ou mutation jamais commencée) : aucune seconde restauration, ni tout de suite ni au démarrage. **Origine notée au moment de la mutation** (chaînes ajoutées au masquage, favoris et « plus tard » déjà présents). | `ReplaceSourceTest.everyMutationPathWaitsForTheTransactionLock` (22 chemins, chacun attesté bloqué sur le verrou, un par un), `editsOnRemappedIdsDuringTheMutationAreKept` (9 modifications sur les identifiants **réellement remappés** n1 ← o1 et n4 ← o4, chacune attestée bloquée, puis vérifiées après le remplacement et **deux redémarrages successifs**), `anIndependentHideIsNeverUndoneByASecondRestore` (chaîne de destination masquée entre le journal initial et la mutation, puis échec du journal complété : masquage gardé, deux redémarrages), `aKillBeforeTheMutationUndoesNothingIndependent` ; le délai de 400 ms de la dev.20 est remplacé par ces barrières |
+| P1-01 | **Migration** : un signal en attente de la dev.19 ou d'avant (corps sans `at`) est envoyé avec la date de préparation notée dans `pendingMeta`, **avec son pid d'origine** (déduplication inchangée) ; la transformation est refaite à chaque envoi, rien n'est réécrit sur le disque. Signal sans aucune date connue (versions d'avant la dev.18) : abandonné, son âge ne pouvant être jugé ni par l'appareil ni par le serveur. **Serveur** : lecture D1 impossible pendant le traitement d'un signal expiré → erreur temporaire 503 (l'appli garde le signal) au lieu de le croire inconnu ; bornes incluses (exactement 30 jours et exactement 24 h d'avance acceptés). La 4.16 n'est pas modifiée ; ses signaux, sans date, sont traités comme avant par le serveur. | `PingKeepTest.aLegacyPendingIsSentWithItsDateAndOriginalPid`, `aLegacyPendingWithLostAbandonWritesIsNeverResent` (signal dev.19, perte de toutes les écritures d'abandon, arrêt brutal, horloge reculée), `theServerDecisionAppliesToOldAndNewSignals` (503 temporaire : gardé et renvoyé avec le même pid ; « expired » : abandonné ; doublon : confirmé), `aPendingWithoutAnyDateIsDropped` ; côté serveur `tools/test-ping-save.mjs` : 30 j exacts / 30 j + 1 ms, 24 h exactes / 24 h + 1 ms, lecture D1 impossible (503, rien compté), et route `/api/ping` complète avec des corps dev.19 (sans date), dev.19 migré et dev.21 |
+
+P1-02 et P1-04 non retouchés. Tests automatiques de l'appli : 667, tous réussis (machine de build et GitHub Actions) ; tests du site : tous réussis avant déploiement.
+
+**Limite connue** (inchangée) : une décision sur les statistiques dont aucune écriture n'a atteint le disque avant un arrêt brutal (fraction de seconde après le geste) ne peut pas être retrouvée ; l'écran ne l'a jamais présentée comme enregistrée (test `aCutBeforeAnyWriteOrClearIsNotClaimedRecovered`).
+
+Version précédente : [4.17-dev.20](../4.17-dev.20/README.md).
