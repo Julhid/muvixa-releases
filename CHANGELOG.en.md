@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.19 – 2026-12-09 (Dev channel, testing — not on Google Play)
+
+- Stabilisation only (dev.18 audit). Anonymous statistics: turning them off always wins, even mid-send or followed by the app being closed; the screen says whether it is saved.
+- Replacing a subscription: its changes and their origin are saved together; no save happening at the same time can split them.
+- Measurements: an abandoned signal stays abandoned, even after a restart or a clock change. Files: [apk/dev/4.17-dev.19](apk/dev/4.17-dev.19/README.md).
+
 ## 4.17-dev.18 – 2026-12-09 (Dev channel, testing — not on Google Play)
 
 - Stabilisation only (dev.17 audit). Anonymous statistics: nothing is measured at start-up until the saved choice is read; turning them off no longer makes the screen wait; several successive turn-offs no longer interfere.
