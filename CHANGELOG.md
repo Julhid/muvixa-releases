@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-dev.15 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
+
+- Stabilisation seulement (audit de la dev.14). Statistiques anonymes désactivées : rien de ce qui attendait d'être envoyé ne partira, même après réactivation ; mesures gardées intactes en cas d'arrêt brutal, jamais comptées deux fois.
+- Remplacement d'abonnement : un film ou une chaîne présents dans les deux abonnements gardent leurs positions, noms, guides et ordres ; l'annulation rend exactement les valeurs d'origine.
+- Lecture : la fin d'un épisode n'est admise qu'après deux erreurs rapprochées au même endroit, hors coupure du réseau ; relances et événements d'une lecture précédente ignorés. Fichiers : [apk/dev/4.17-dev.15](apk/dev/4.17-dev.15/README.md).
+
 ## 4.17-dev.14 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
 
 - Mesures : un envoi non confirmé est gardé et renvoyé tel quel (jamais compté deux fois) ; statistiques anonymes désactivées = aucune mesure collectée.

@@ -2,6 +2,7 @@
 
 Version d'essai de **stabilisation**, **pas publiée sur Google Play**. La version stable reste la 4.16 (sortie le 11 décembre).
 Code de version 4313, signée avec la clé habituelle de MUVIXA (SHA-256 du certificat `0C:01:BC:9F…65:9B:41:65`).
+Construite depuis le commit [`7729f9d`](https://github.com/Julhid/muvixa-app/commit/7729f9d) (branche `feature/4.17-smart-sources`). Les commits suivants ne changent pas cet APK : correctif d'un test Chromecast (tests seulement) et passage au code 4314 pour la version suivante.
 
 | Appareil | Fichier | Taille | SHA-256 |
 |---|---|---|---|
