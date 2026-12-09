@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-dev.18 – 2026-12-09 (Dev channel, testing — not on Google Play)
+
+- Stabilisation only (dev.17 audit). Anonymous statistics: nothing is measured at start-up until the saved choice is read; turning them off no longer makes the screen wait; several successive turn-offs no longer interfere.
+- Replacing a subscription: after an interruption, data whose origin is not certain is always kept.
+- Measurements and playback: an abandoned signal never goes out, even after a restart; ExoPlayer and VLC sound and picture watchers no longer act on a finished playback. Files: [apk/dev/4.17-dev.18](apk/dev/4.17-dev.18/README.md).
+
 ## 4.17-dev.17 – 2026-12-09 (Dev channel, testing — not on Google Play)
 
 - Stabilisation only (dev.16 audit). Anonymous statistics: the signal and automatic measurements follow the same consent, checked up to the last moment; a failed wipe blocks every send until it is retried.
