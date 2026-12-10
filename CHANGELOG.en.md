@@ -2,6 +2,11 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-rc2 – 2026-12-10 (Dev channel — stable release candidate, not on Google Play)
+
+- Updates work again on Fire TV and Android 9 boxes ("update file unreadable"): install this version once by hand.
+- Scrollable update window; hidden countries stay hidden after adding a source; no more crash on a progress bar without a duration. Files: [apk/dev/4.17-rc2](apk/dev/4.17-rc2/README.md).
+
 ## 4.17-rc1 – 2026-12-10 (Dev channel — stable release candidate, not on Google Play)
 
 - First release candidate of 4.17 (audit: no blockers), to try on your devices before the stable release.

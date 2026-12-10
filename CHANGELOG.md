@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-rc2 – 2026-12-10 (canal Dev — candidate à la version stable, pas sur Google Play)
+
+- Mises à jour de nouveau possibles sur les Fire TV et box Android 9 (« Fichier de mise à jour illisible ») : installe cette version une fois à la main.
+- Fenêtre de mise à jour défilante ; pays masqués qui restent masqués après l'ajout d'une source ; plus de plantage d'une barre de progression sans durée. Fichiers : [apk/dev/4.17-rc2](apk/dev/4.17-rc2/README.md).
+
 ## 4.17-rc1 – 2026-12-10 (canal Dev — candidate à la version stable, pas sur Google Play)
 
 - Première candidate à la version stable de la 4.17 (audit : aucun bloquant), à essayer sur tes appareils avant la version stable.
