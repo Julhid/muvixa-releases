@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-rc1 – 2026-12-10 (canal Dev — candidate à la version stable, pas sur Google Play)
+
+- Première candidate à la version stable de la 4.17 (audit : aucun bloquant), à essayer sur tes appareils avant la version stable.
+- Corrige l'appli figée quand on ouvre une chaîne ou touche un favori pendant le chargement du catalogue (avec beaucoup de sources). Fichiers : [apk/dev/4.17-rc1](apk/dev/4.17-rc1/README.md).
+
 ## 4.17-dev.23 – 2026-12-09 (canal Dev, essais — pas sur Google Play)
 
 - Correctif unique (audit de la dev.22), à soumettre à un audit limité avant toute RC1. Statistiques anonymes : seul ton choix explicite (interrupteur, ou commande depuis l'espace client) les active ou les coupe ; une modification d'un autre réglage, même faite à partir d'une ancienne copie, ne peut plus les réactiver ni les couper. Fichiers : [apk/dev/4.17-dev.23](apk/dev/4.17-dev.23/README.md).
