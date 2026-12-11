@@ -17,6 +17,10 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 - Recordings to a USB drive or network share, even on boxes without a folder picker
 - Dolby and DTS audio decoded by the app on Fire TV, remappable remote buttons, HDHomeRun tuners
 
+## 4.17-rc5 – 2026-12-11 (Dev channel — stable release candidate, not on Google Play)
+
+- Much faster startup with lots of movies and series: sorting them (up to 76 s on a phone with 486,000 titles) is no longer redone at restart when nothing changed. Files: [apk/dev/4.17-rc5](apk/dev/4.17-rc5/README.md).
+
 ## 4.17-rc4 – 2026-12-11 (Dev channel — stable release candidate, not on Google Play)
 
 - Large Stalker portals: no more frozen app while refreshing (channel list read as a stream).

@@ -17,6 +17,10 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 - Enregistrements sur clé USB et partage réseau, même sur les box sans sélecteur de dossiers
 - Son Dolby et DTS décodé par l'appli sur Fire TV, touches de la télécommande réglables, tuners HDHomeRun
 
+## 4.17-rc5 – 2026-12-11 (canal Dev — candidate à la version stable, pas sur Google Play)
+
+- Démarrage bien plus rapide avec beaucoup de films et séries : le rangement (jusqu'à 76 s sur un téléphone avec 486 000 titres) n'est plus refait au redémarrage quand rien n'a changé. Fichiers : [apk/dev/4.17-rc5](apk/dev/4.17-rc5/README.md).
+
 ## 4.17-rc4 – 2026-12-11 (canal Dev — candidate à la version stable, pas sur Google Play)
 
 - Gros portails Stalker : plus d'appli figée à l'actualisation (liste des chaînes lue au fil de l'eau).
