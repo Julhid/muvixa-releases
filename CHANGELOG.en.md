@@ -2,6 +2,11 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17-rc3 – 2026-12-11 (Dev channel — stable release candidate, not on Google Play)
+
+- Dev versions installed by hand update again, even without the "Dev channel" switch: if yours got stuck (for example on 4.17-dev.1), install this version once by hand.
+- Stalker portals on small boxes: no more out-of-memory when adding the portal. Files: [apk/dev/4.17-rc3](apk/dev/4.17-rc3/README.md).
+
 ## 4.17-rc2 – 2026-12-10 (Dev channel — stable release candidate, not on Google Play)
 
 - Updates work again on Fire TV and Android 9 boxes ("update file unreadable"): install this version once by hand.

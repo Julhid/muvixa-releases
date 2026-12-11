@@ -2,6 +2,11 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17-rc3 – 2026-12-11 (canal Dev — candidate à la version stable, pas sur Google Play)
+
+- Les versions Dev installées à la main se mettent de nouveau à jour, même sans l'interrupteur « Canal Dev » : si la tienne est restée bloquée (par exemple en 4.17-dev.1), installe cette version une fois à la main.
+- Portails Stalker sur petite box : plus de manque de mémoire à l'ajout du portail. Fichiers : [apk/dev/4.17-rc3](apk/dev/4.17-rc3/README.md).
+
 ## 4.17-rc2 – 2026-12-10 (canal Dev — candidate à la version stable, pas sur Google Play)
 
 - Mises à jour de nouveau possibles sur les Fire TV et box Android 9 (« Fichier de mise à jour illisible ») : installe cette version une fois à la main.
