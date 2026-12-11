@@ -17,6 +17,11 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 - Recordings to a USB drive or network share, even on boxes without a folder picker
 - Dolby and DTS audio decoded by the app on Fire TV, remappable remote buttons, HDHomeRun tuners
 
+## 4.17-rc4 – 2026-12-11 (Dev channel — stable release candidate, not on Google Play)
+
+- Large Stalker portals: no more frozen app while refreshing (channel list read as a stream).
+- VLC player: no more stuck screen when leaving a channel whose server stopped answering. Files: [apk/dev/4.17-rc4](apk/dev/4.17-rc4/README.md).
+
 ## 4.17-rc3 – 2026-12-11 (Dev channel — stable release candidate, not on Google Play)
 
 - Dev versions installed by hand update again, even without the "Dev channel" switch: if yours got stuck (for example on 4.17-dev.1), install this version once by hand.

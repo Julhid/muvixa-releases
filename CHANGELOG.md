@@ -17,6 +17,11 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 - Enregistrements sur clé USB et partage réseau, même sur les box sans sélecteur de dossiers
 - Son Dolby et DTS décodé par l'appli sur Fire TV, touches de la télécommande réglables, tuners HDHomeRun
 
+## 4.17-rc4 – 2026-12-11 (canal Dev — candidate à la version stable, pas sur Google Play)
+
+- Gros portails Stalker : plus d'appli figée à l'actualisation (liste des chaînes lue au fil de l'eau).
+- Lecteur VLC : plus d'écran bloqué en quittant une chaîne dont le serveur ne répond plus. Fichiers : [apk/dev/4.17-rc4](apk/dev/4.17-rc4/README.md).
+
 ## 4.17-rc3 – 2026-12-11 (canal Dev — candidate à la version stable, pas sur Google Play)
 
 - Les versions Dev installées à la main se mettent de nouveau à jour, même sans l'interrupteur « Canal Dev » : si la tienne est restée bloquée (par exemple en 4.17-dev.1), installe cette version une fois à la main.
