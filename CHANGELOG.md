@@ -2,6 +2,21 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.16 – 2026-12-11
+
+- **Hub Sport** : tous les matchs et courses du guide, en direct et sur 36 h, filtrés par sport, rappel d'un toucher
+- **Guide refait** pour la télécommande : haut et bas restent à la même heure, la case choisie est bien visible, titres toujours lisibles
+- **Regarder ensemble** : le même film au même moment chez un ami (code à 6 caractères ou lien), avec réactions en emoji
+- **Ma chaîne** : tes films et séries enchaînés comme une vraie chaîne
+- **Modes** Sport, TNT, Info, Jeunesse, Musique, Cinéma ou Séries seulement, par profil
+- **Langues et catégories en 3 étapes** : ma langue, en plus, catégories à masquer ; une seule barre Filtres avec « Tout remettre par défaut »
+- **Langue audio réelle** des films et des séries sur leur fiche, avec filtre pour masquer ceux qui n'ont pas ta langue
+- **Zapping pub**, **Ce soir à la TV**, fiabilité de chaque abonnement et bascule sur une source qui marche
+- **Démo intégrée** pour essayer sans abonnement, **Donner mon avis** depuis l'appli
+- **Beaucoup moins de place** sur l'appareil, plus de passages répétés en direct, moins de gels
+- Enregistrements sur clé USB et partage réseau, même sur les box sans sélecteur de dossiers
+- Son Dolby et DTS décodé par l'appli sur Fire TV, touches de la télécommande réglables, tuners HDHomeRun
+
 ## 4.17-rc3 – 2026-12-11 (canal Dev — candidate à la version stable, pas sur Google Play)
 
 - Les versions Dev installées à la main se mettent de nouveau à jour, même sans l'interrupteur « Canal Dev » : si la tienne est restée bloquée (par exemple en 4.17-dev.1), installe cette version une fois à la main.

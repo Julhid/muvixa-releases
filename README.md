@@ -41,10 +41,10 @@
 
 <div align="center">
 
-[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.15.1-arm64-v8a.apk)
-[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.15.1-armeabi-v7a.apk)
+[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.16-arm64-v8a.apk)
+[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.16-armeabi-v7a.apk)
 
-<sub>Version 4.15.1 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
+<sub>Version 4.16 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
 
 </div>
 
@@ -140,7 +140,7 @@ Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de
 - **Conflits d'enregistrement** signalés (deux enregistrements en même temps sur le même abonnement), et **notification sur le téléphone** quand la box a fini d'enregistrer.
 - Tout part **chiffré avec ton code de synchronisation** : le serveur ne peut lire ni tes sources, ni tes chaînes.
 
-### 🔜 Bientôt dans la 4.16 (déjà sur le canal Dev)
+### ✨ Nouveau dans la 4.16
 - **Modes uniques** : Sport, TNT, Info, Jeunesse, Musique, Cinéma ou Séries seulement, gardés par profil, réglables aussi depuis le site ; « Matchs du jour » en mode Sport.
 - **Guide des programmes refait**, replay sur 7 jours, zapping instantané, mosaïque jusqu'à 9 chaînes (selon l'appareil : 4 sur les petites box comme la Freebox Pop).
 - **Bouton « Accès »** sur chaque source : adresse, identifiant, mot de passe (derrière un œil), lien M3U à copier, et accès corrigés sans supprimer la source.
@@ -191,7 +191,7 @@ Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de
 
 ### Sur une TV Android
 1. Installe une appli de téléchargement depuis le Play Store de la TV (par exemple *Downloader*), ou copie l'APK sur une clé USB.
-2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.15.1-armeabi-v7a.apk`
+2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.16-armeabi-v7a.apk`
 3. Autorise l'installation d'applis inconnues pour cette appli quand la TV le demande.
 
 ### Mises à jour

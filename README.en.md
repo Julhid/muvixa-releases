@@ -44,10 +44,10 @@
 
 <div align="center">
 
-[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.15.1-arm64-v8a.apk)
-[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.15.1-armeabi-v7a.apk)
+[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.16-arm64-v8a.apk)
+[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.16-armeabi-v7a.apk)
 
-<sub>Version 4.15.1 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
+<sub>Version 4.16 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
 
 </div>
 
@@ -143,7 +143,7 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 - **Recording conflicts** flagged (two recordings at once on the same subscription), and a **notification on your phone** when the box has finished recording.
 - Everything is **encrypted with your sync code**: the server can read neither your sources nor your channels.
 
-### 🔜 Coming in 4.16 (already on the Dev channel)
+### ✨ New in 4.16
 - **Single-purpose modes**: Sport, national channels, News, Kids, Music, Movies or Series only, kept per profile, also set from the website; “Today’s matches” in Sport mode.
 - **Redesigned TV guide**, 7-day catch-up, instant zapping, multiview up to 9 channels (depending on the device: 4 on small boxes).
 - **“Access” button** on each source: address, username, password (behind an eye icon), M3U link to copy, and login details fixed without deleting the source.
@@ -194,7 +194,7 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 
 ### On an Android TV
 1. Install a downloader app from the TV's Play Store (for example *Downloader*), or copy the APK to a USB stick.
-2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.15.1-armeabi-v7a.apk`
+2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.16-armeabi-v7a.apk`
 3. Allow installing unknown apps for that app when the TV asks.
 
 ### Updates

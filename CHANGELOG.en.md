@@ -2,6 +2,21 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.16 – 2026-12-11
+
+- **Sports hub**: every match and race in the guide, live and over 36 h, filtered by sport, one-tap reminders
+- **Redesigned guide** for the remote: up and down keep the same time, the selected cell is clearly visible, titles always readable
+- **Watch together**: the same film at the same time at a friend's (6-character code or link), with emoji reactions
+- **My channel**: your movies and series played back to back like a real channel
+- **Modes**: Sport, national TV, News, Kids, Music, Movies or Series only, per profile
+- **Languages and categories in 3 steps**: my language, extra, categories to hide; one Filters bar with "Reset everything"
+- **Real audio language** of movies and series on their page, with a filter to hide those without your language
+- **Ad-break zapping**, **Tonight on TV**, reliability of each subscription and switch to a source that works
+- **Built-in demo** to try without a subscription, **Give feedback** from the app
+- **Far less storage** on the device, no more repeated bits in live TV, fewer freezes
+- Recordings to a USB drive or network share, even on boxes without a folder picker
+- Dolby and DTS audio decoded by the app on Fire TV, remappable remote buttons, HDHomeRun tuners
+
 ## 4.17-rc3 – 2026-12-11 (Dev channel — stable release candidate, not on Google Play)
 
 - Dev versions installed by hand update again, even without the "Dev channel" switch: if yours got stuck (for example on 4.17-dev.1), install this version once by hand.

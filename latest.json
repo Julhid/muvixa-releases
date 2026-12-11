@@ -1,10 +1,10 @@
 {
-  "versionCode": 4151,
-  "versionName": "4.15.1",
-  "notes": "Correctif : plus de plantage sur Android 15 et plus quand une actualisation dure longtemps en arrière-plan. Diagnostic détaillé des portails MAC.",
+  "versionCode": 4200,
+  "versionName": "4.16",
+  "notes": "- Hub Sport, guide refait, Regarder ensemble, Ma chaîne\n- Modes Sport, TNT, Info, Jeunesse, Cinéma ou Séries seulement\n- Démo intégrée, beaucoup moins de place, moins de gels",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.15.1-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.15.1-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.16-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.16-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []
