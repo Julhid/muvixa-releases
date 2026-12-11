@@ -17,6 +17,13 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 - Enregistrements sur clé USB et partage réseau, même sur les box sans sélecteur de dossiers
 - Son Dolby et DTS décodé par l'appli sur Fire TV, touches de la télécommande réglables, tuners HDHomeRun
 
+## 4.17-rc7 – 2026-12-11 (canal Dev — candidate à la version stable)
+
+- Direct : une source dont le serveur coupe sans arrêt est évitée 24 h, les chaînes s'ouvrent directement ailleurs.
+- Hors ligne : Pause, Reprendre et la corbeille atteignables à la télécommande ; appui long sur OK pour supprimer.
+- Stockage : fichiers restés après un téléchargement proposés au ménage, ancien cache d'affiches effacé.
+- Contrôle parental renforcé, bandes-annonces et serveurs locaux sécurisés. Fichiers : [apk/dev/4.17-rc7](apk/dev/4.17-rc7/README.md).
+
 ## 4.17-rc6 – 2026-12-11 (canal Dev — candidate à la version stable)
 
 - Direct : quand le serveur d'une source coupe sans arrêt (gels en série), MUVIXA passe tout seul sur la même chaîne chez une autre source.
