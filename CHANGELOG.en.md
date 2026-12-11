@@ -17,6 +17,13 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 - Recordings to a USB drive or network share, even on boxes without a folder picker
 - Dolby and DTS audio decoded by the app on Fire TV, remappable remote buttons, HDHomeRun tuners
 
+## 4.17-rc6 – 2026-12-11 (Dev channel — stable release candidate)
+
+- Live TV: when a source's server keeps cutting out (repeated freezes), MUVIXA switches by itself to the same channel on another source.
+- No more back-and-forth between two versions of a channel after freezes.
+- Interrupted offline downloads resume by themselves where they stopped.
+- Big poster arrows: the selection stays on them; « About » shows Google Play or website version. Files: [apk/dev/4.17-rc6](apk/dev/4.17-rc6/README.md).
+
 ## 4.17-rc5 – 2026-12-11 (Dev channel — stable release candidate, not on Google Play)
 
 - Much faster startup with lots of movies and series: sorting them (up to 76 s on a phone with 486,000 titles) is no longer redone at restart when nothing changed. Files: [apk/dev/4.17-rc5](apk/dev/4.17-rc5/README.md).

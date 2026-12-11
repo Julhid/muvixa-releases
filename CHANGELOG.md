@@ -17,6 +17,13 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 - Enregistrements sur clé USB et partage réseau, même sur les box sans sélecteur de dossiers
 - Son Dolby et DTS décodé par l'appli sur Fire TV, touches de la télécommande réglables, tuners HDHomeRun
 
+## 4.17-rc6 – 2026-12-11 (canal Dev — candidate à la version stable)
+
+- Direct : quand le serveur d'une source coupe sans arrêt (gels en série), MUVIXA passe tout seul sur la même chaîne chez une autre source.
+- Plus d'allers-retours entre deux versions d'une chaîne après des gels.
+- Téléchargements hors ligne coupés : repris tout seuls là où ils s'étaient arrêtés.
+- Flèches de la grande affiche : la sélection y reste ; « À propos » indique version Google Play ou version du site. Fichiers : [apk/dev/4.17-rc6](apk/dev/4.17-rc6/README.md).
+
 ## 4.17-rc5 – 2026-12-11 (canal Dev — candidate à la version stable, pas sur Google Play)
 
 - Démarrage bien plus rapide avec beaucoup de films et séries : le rangement (jusqu'à 76 s sur un téléphone avec 486 000 titres) n'est plus refait au redémarrage quand rien n'a changé. Fichiers : [apk/dev/4.17-rc5](apk/dev/4.17-rc5/README.md).
