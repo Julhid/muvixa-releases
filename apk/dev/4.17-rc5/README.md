@@ -3,7 +3,7 @@
 Cinquième candidate à la version stable de la 4.17 : **la rc4 + un démarrage bien plus rapide avec beaucoup de films et séries**. Elle est publiée sur le canal Dev uniquement : **pas sur Google Play**, pas encore stable. La version stable est la 4.16.
 Code de version 4327. Construite depuis le commit [`d7fbda5`](https://github.com/Julhid/muvixa-app/commit/d7fbda5) (branche `feature/4.17-smart-sources`).
 
-> **Vérification :** les 689 tests automatiques ont tous réussi, sur la machine de build et sur GitHub Actions.
+> **Vérification :** les 688 tests automatiques ont tous réussi, sur la machine de build et sur GitHub Actions.
 
 > **Version Dev restée bloquée** (par exemple sur Fire TV en 4.17-dev.19) : installe cette version **une fois à la main** ; ensuite, les mises à jour Dev repassent toutes seules.
 
@@ -40,6 +40,6 @@ Résultat sur les 4 APK publiés : signature vérifiée (même certificat que to
 
 Le premier lancement après la mise à jour fait encore le calcul une fois ; les suivants en profitent.
 
-Tests automatiques : 689, tous réussis.
+Tests automatiques : 688, tous réussis.
 
 Version précédente : [4.17-rc4](../4.17-rc4/README.md).
