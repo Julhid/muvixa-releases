@@ -1,10 +1,10 @@
 {
-  "versionCode": 4200,
-  "versionName": "4.16",
-  "notes": "- Hub Sport, guide refait, Regarder ensemble, Ma chaîne\n- Modes Sport, TNT, Info, Jeunesse, Cinéma ou Séries seulement\n- Démo intégrée, beaucoup moins de place, moins de gels",
+  "versionCode": 4331,
+  "versionName": "4.17",
+  "notes": "- Démarrage bien plus rapide avec beaucoup de films et séries\n- Sources plus fiables : adresses de secours, import sélectif, source qui coupe évitée\n- Volume égal et mode nuit, Chromecast en direct, Quitter ferme vraiment l'appli",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.16-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.16-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.17-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.17-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": []

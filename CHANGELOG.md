@@ -2,6 +2,22 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.17 – 2026-12-14
+
+- **Démarrage bien plus rapide** avec beaucoup de films et séries : le rangement n'est plus refait à chaque ouverture quand rien n'a changé (jusqu'à 76 s sur un téléphone avec 486 000 titres)
+- **Sources plus fiables** : adresses de secours du fournisseur, import sélectif (pays, langues, catégories), santé de chaque abonnement, guides TV fusionnés
+- **Remplacer un abonnement** avec un assistant annulable : favoris, positions, noms et catégories gardés
+- **Direct** : une source dont le serveur coupe sans arrêt est évitée 24 h, la chaîne s'ouvre chez une autre source ; une seule entrée et un seul numéro par chaîne (HD, FHD, 4K, SD regroupées)
+- **Volume égal** entre chaînes et pubs, ou **Mode nuit**, synchronisés entre tes appareils
+- **Chromecast** : le direct passe par le téléphone, au format accepté, sans passages rejoués
+- Changement de chaîne plus rapide, plus de son de l'ancienne chaîne en écho
+- Télécommande et guide plus stables : la sélection ne saute plus et revient sur l'élément quitté
+- **Hors ligne** : téléchargements coupés repris tout seuls, Pause et corbeille à la télécommande ; ménage du stockage plus complet
+- **Catégories depuis Mon espace**, nombre de titres par catégorie ; demandes du site appliquées seulement après vérification sur l'appareil
+- Sous-titres « Désactivés » respectés, **Quitter** ferme vraiment l'appli, contrôle parental renforcé
+- Mises à jour vérifiées (signature et empreinte SHA-256 publiée) ; statistiques anonymes désactivables
+- Corrige l'appli figée au chargement avec beaucoup de sources, les gros portails Stalker sur petite box et les mises à jour impossibles sur Fire TV et Android 9
+
 ## 4.16 – 2026-12-11
 
 - **Hub Sport** : tous les matchs et courses du guide, en direct et sur 36 h, filtrés par sport, rappel d'un toucher

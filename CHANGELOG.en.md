@@ -2,6 +2,22 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.17 – 2026-12-14
+
+- **Much faster startup** with lots of movies and series: sorting is no longer redone at every launch when nothing has changed (up to 76 s on a phone with 486,000 titles)
+- **More reliable sources**: provider backup addresses, selective import (countries, languages, categories), health of each subscription, merged TV guides
+- **Replace a subscription** with an assistant you can undo: favourites, positions, names and categories kept
+- **Live TV**: a source whose server keeps cutting out is avoided for 24 h and the channel opens from another source; one entry and one number per channel (HD, FHD, 4K, SD grouped)
+- **Even volume** between channels and ads, or **Night mode**, synced across your devices
+- **Chromecast**: live TV goes through the phone, in a format the Chromecast accepts, with no replayed passages
+- Faster channel switching, no more echo of the previous channel's sound
+- Steadier remote control and guide: the selection no longer jumps and returns to the item you left
+- **Offline**: interrupted downloads resume by themselves, Pause and bin reachable with the remote; more thorough storage clean-up
+- **Categories from My account**, number of titles per category; website requests applied only once checked on the device
+- "Off" subtitles respected, **Quit** really closes the app, stronger parental controls
+- Verified updates (signature and published SHA-256 fingerprint); anonymous statistics can be turned off
+- Fixes the app freezing while loading many sources, large Stalker portals on small boxes and updates failing on Fire TV and Android 9
+
 ## 4.16 – 2026-12-11
 
 - **Sports hub**: every match and race in the guide, live and over 36 h, filtered by sport, one-tap reminders
