@@ -204,7 +204,7 @@ Deux canaux au choix (Plus › Mises à jour) :
 - **Stable** (par défaut) : les versions testées, conseillées au quotidien.
 - **Dev (essais)** : les nouveautés en avant-première, pour les testeurs. Elles peuvent avoir des défauts : merci de les signaler ! En ce moment : [4.17-rc8](apk/dev/4.17-rc8/README.md), candidate à la version stable.
 
-Pour les curieux : **MUVIXA Test 4.18**, un aperçu de la prochaine version sous forme d'une appli à part, qui s'installe à côté de MUVIXA sans la toucher ([4.18-dev.7](apk/dev/4.18-dev.7/README.md)).
+Pour les curieux : **MUVIXA Test 4.18**, un aperçu de la prochaine version sous forme d'une appli à part, qui s'installe à côté de MUVIXA sans la toucher ([4.18-dev.8](apk/dev/4.18-dev.8/README.md)).
 
 Installée depuis le **Google Play Store**, MUVIXA est mise à jour par Google : pas de choix de canal (les testeurs Google Play reçoivent certaines versions d'essai, pas toutes). Pour savoir quelle version tu as : Plus › À propos & soutien. Pour les versions d'essai, il faut l'APK de cette page (désinstalle d'abord la version Play Store : la synchronisation garde tes sources et favoris).
 
