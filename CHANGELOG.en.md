@@ -17,6 +17,11 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 - Recordings to a USB drive or network share, even on boxes without a folder picker
 - Dolby and DTS audio decoded by the app on Fire TV, remappable remote buttons, HDHomeRun tuners
 
+## 4.17-rc8 – 2026-12-12 (Dev channel — stable release candidate)
+
+- Subtitles set to "Off" are respected: no more translation forced by the stream on every episode.
+- Quit really closes MUVIXA (services stopped, no more background restart). Files: [apk/dev/4.17-rc8](apk/dev/4.17-rc8/README.md).
+
 ## 4.17-rc7 – 2026-12-11 (Dev channel — stable release candidate)
 
 - Live TV: a source whose server keeps cutting out is avoided for 24 h, channels open elsewhere right away.

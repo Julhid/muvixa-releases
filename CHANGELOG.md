@@ -17,6 +17,11 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 - Enregistrements sur clé USB et partage réseau, même sur les box sans sélecteur de dossiers
 - Son Dolby et DTS décodé par l'appli sur Fire TV, touches de la télécommande réglables, tuners HDHomeRun
 
+## 4.17-rc8 – 2026-12-12 (canal Dev — candidate à la version stable)
+
+- Sous-titres « Désactivés » respectés : plus de traduction imposée par le flux à chaque épisode.
+- Quitter ferme vraiment MUVIXA (services arrêtés, plus de relance en arrière-plan). Fichiers : [apk/dev/4.17-rc8](apk/dev/4.17-rc8/README.md).
+
 ## 4.17-rc7 – 2026-12-11 (canal Dev — candidate à la version stable)
 
 - Direct : une source dont le serveur coupe sans arrêt est évitée 24 h, les chaînes s'ouvrent directement ailleurs.

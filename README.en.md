@@ -205,7 +205,7 @@ MUVIXA checks for new versions on its own. They install over the old one without
 
 Two channels to choose from (More › Updates):
 - **Stable** (default): tested versions, recommended for everyday use.
-- **Dev (preview)**: new features first, for testers. They may have bugs: please report them! Right now: [4.17-rc7](apk/dev/4.17-rc7/README.md), a stable release candidate.
+- **Dev (preview)**: new features first, for testers. They may have bugs: please report them! Right now: [4.17-rc8](apk/dev/4.17-rc8/README.md), a stable release candidate.
 
 For the curious: **MUVIXA Test 4.18**, a preview of the next version as a separate app that installs next to MUVIXA without touching it ([4.18-dev.3](apk/dev/4.18-dev.3/README.md)).
 
