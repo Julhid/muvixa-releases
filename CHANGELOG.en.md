@@ -17,6 +17,12 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 - Recordings to a USB drive or network share, even on boxes without a folder picker
 - Dolby and DTS audio decoded by the app on Fire TV, remappable remote buttons, HDHomeRun tuners
 
+## 4.17-rc11 – 2026-12-13 (Dev channel — stable release candidate)
+
+- Channel switching: a provider refusal (HTTP 401, 403, 407) is reported right away, without 6 more tries (up to 21 s of waiting before).
+- Boxes without a file picker: no more closing when exporting a backup.
+- Favourites kept when a category is excluded from My space. Files: [apk/dev/4.17-rc11](apk/dev/4.17-rc11/README.md).
+
 ## 4.17-rc10 – 2026-12-13 (Dev channel — stable release candidate)
 
 - Updates: MUVIXA no longer installs them itself, so Google Play Protect stops blocking it. The button opens the file in the browser; on a box without a browser, type muvixa.app/maj in the Downloader app.
