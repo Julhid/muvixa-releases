@@ -17,6 +17,12 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 - Recordings to a USB drive or network share, even on boxes without a folder picker
 - Dolby and DTS audio decoded by the app on Fire TV, remappable remote buttons, HDHomeRun tuners
 
+## 4.17-rc10 – 2026-12-13 (Dev channel — stable release candidate)
+
+- Updates: MUVIXA no longer installs them itself, so Google Play Protect stops blocking it. The button opens the file in the browser; on a box without a browser, type muvixa.app/maj in the Downloader app.
+- No more frozen app with very large lists (Categories screen, sorting categories by country).
+- Live TV: a "too many connections" refusal (HTTP 407) now sets the source aside for 1 minute only. Files: [apk/dev/4.17-rc10](apk/dev/4.17-rc10/README.md).
+
 ## 4.17-rc9 – 2026-12-12 (Dev channel — stable release candidate)
 
 - Live TV: no more back-and-forth between two sources (a freeze every 5 to 9 s when the replacement source could not play the channel).

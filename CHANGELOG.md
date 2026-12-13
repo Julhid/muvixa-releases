@@ -17,6 +17,12 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 - Enregistrements sur clé USB et partage réseau, même sur les box sans sélecteur de dossiers
 - Son Dolby et DTS décodé par l'appli sur Fire TV, touches de la télécommande réglables, tuners HDHomeRun
 
+## 4.17-rc10 – 2026-12-13 (canal Dev — candidate à la version stable)
+
+- Mises à jour : MUVIXA ne les installe plus elle-même, pour ne plus être bloquée par Google Play Protect. Le bouton ouvre le fichier dans le navigateur ; sur une box sans navigateur, tape muvixa.app/maj dans l'appli Downloader.
+- Plus d'appli figée avec les très grosses listes (écran Catégories, tri des catégories par pays).
+- Direct : un refus « trop de connexions » (HTTP 407) n'écarte plus la source que 1 minute. Fichiers : [apk/dev/4.17-rc10](apk/dev/4.17-rc10/README.md).
+
 ## 4.17-rc9 – 2026-12-12 (canal Dev — candidate à la version stable)
 
 - Direct : plus d'allers-retours entre deux sources (un gel toutes les 5 à 9 s quand la source de remplacement ne lisait pas la chaîne).
