@@ -17,6 +17,11 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 - Recordings to a USB drive or network share, even on boxes without a folder picker
 - Dolby and DTS audio decoded by the app on Fire TV, remappable remote buttons, HDHomeRun tuners
 
+## 4.17-rc12 – 2026-12-13 (Dev channel — stable release candidate)
+
+- Fewer frozen pictures on Fire TV and Freebox Pop: when another channel already froze on the box this week, MUVIXA reacts in 4 s and switches straight to VLC.
+- Faster start with very large lists. Files: [apk/dev/4.17-rc12](apk/dev/4.17-rc12/README.md).
+
 ## 4.17-rc11 – 2026-12-13 (Dev channel — stable release candidate)
 
 - Channel switching: a provider refusal (HTTP 401, 403, 407) is reported right away, without 6 more tries (up to 21 s of waiting before).
