@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.21-dev.3 – 2026-12-15 (appli à part)
+
+- Guide sur TV jusqu'à 7 jours, toutes les chaînes dans le guide des petites box (programmes sur le stockage). Fichiers : [apk/dev/4.21-dev.3](apk/dev/4.21-dev.3/README.md).
+
 ## MUVIXA Test 4.21-dev.2 – 2026-12-15 (appli à part)
 
 - Guide sur 7 jours (rangé sur le stockage au-delà de 36 h), guides gratuits par pays (open-epg.com) en complément, « Où enregistrer » choisi depuis Mon espace. Fichiers : [apk/dev/4.21-dev.2](apk/dev/4.21-dev.2/README.md).

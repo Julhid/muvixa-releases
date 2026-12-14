@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.21-dev.3 – 2026-12-15 (separate app)
+
+- TV guide grid up to 7 days, every channel in the guide on small boxes (listings stored on the device). Files: [apk/dev/4.21-dev.3](apk/dev/4.21-dev.3/README.md).
+
 ## MUVIXA Test 4.21-dev.2 – 2026-12-15 (separate app)
 
 - 7-day guide (stored on the device beyond 36 h), free guides by country (open-epg.com) as a complement, “Where to record” chosen from My account. Files: [apk/dev/4.21-dev.2](apk/dev/4.21-dev.2/README.md).
