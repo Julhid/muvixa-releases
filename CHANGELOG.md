@@ -17,6 +17,10 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 - Enregistrements sur clé USB et partage réseau, même sur les box sans sélecteur de dossiers
 - Son Dolby et DTS décodé par l'appli sur Fire TV, touches de la télécommande réglables, tuners HDHomeRun
 
+## 4.17-rc17 – 2026-12-14 (canal Dev — candidate à la version stable)
+
+- Enregistrements sur un NAS de nouveau possibles (ils ne commençaient plus depuis la rc13). Fichiers : [apk/dev/4.17-rc17](apk/dev/4.17-rc17/README.md).
+
 ## 4.17-rc16 – 2026-12-14 (canal Dev — candidate à la version stable)
 
 - Direct VLC de nouveau stable : le réglage ajouté le 14/12 pour recaler le son (rc13 à rc15) faisait jeter le son et les images au moindre à-coup du réseau ; il est retiré. Fichiers : [apk/dev/4.17-rc16](apk/dev/4.17-rc16/README.md).
