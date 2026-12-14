@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.21-dev.2 – 2026-12-15 (appli à part)
+
+- Guide sur 7 jours (rangé sur le stockage au-delà de 36 h), guides gratuits par pays (open-epg.com) en complément, « Où enregistrer » choisi depuis Mon espace. Fichiers : [apk/dev/4.21-dev.2](apk/dev/4.21-dev.2/README.md).
+
 ## 4.20.1 – 2026-12-14
 
 - Direct : une chaîne dont le serveur renvoie en boucle les mêmes images est abandonnée au bout de 20 s et rouverte
