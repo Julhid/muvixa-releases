@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.20.1 – 2026-12-14
+
+- Direct : une chaîne dont le serveur renvoie en boucle les mêmes images est abandonnée au bout de 20 s et rouverte
+- Direct : un abonnement qui refuse « trop de connexions » à répétition est laissé tranquille 5 puis 15 minutes
+- Ces deux correctifs étaient dans la 4.17-rc15 à rc18 du canal Dev ; ils reviennent dans la version stable
+
 ## 4.20 – 2026-12-14
 
 - **Zapping plus rapide** et **beaucoup moins de gels sur le direct** : lecture qui s'adapte puis revient près du direct, serveur qui coupe évité, bascule sur une autre source

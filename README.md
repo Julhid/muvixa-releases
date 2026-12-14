@@ -41,10 +41,10 @@
 
 <div align="center">
 
-[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.20-arm64-v8a.apk)
-[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.20-armeabi-v7a.apk)
+[![Télécharger pour téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9phone%20%26%20tablette-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.20.1-arm64-v8a.apk)
+[![Télécharger pour TV et box](https://img.shields.io/badge/TV%2C%20box%20%26%20appareil%20ancien-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.20.1-armeabi-v7a.apk)
 
-<sub>Version 4.20 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
+<sub>Version 4.20.1 · Android 7.0 ou plus · [quel fichier choisir ?](#installation)</sub>
 
 </div>
 
@@ -203,7 +203,7 @@ Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de
 
 ### Sur une TV Android
 1. Installe une appli de téléchargement depuis le Play Store de la TV (par exemple *Downloader*), ou copie l'APK sur une clé USB.
-2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.20-armeabi-v7a.apk`
+2. Ouvre ce lien et lance le fichier téléchargé : `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.20.1-armeabi-v7a.apk`
 3. Autorise l'installation d'applis inconnues pour cette appli quand la TV le demande.
 
 ### Mises à jour
@@ -211,7 +211,7 @@ MUVIXA vérifie toute seule s'il existe une nouvelle version et te prévient. Le
 
 Deux canaux au choix (Plus › Mises à jour) :
 - **Stable** (par défaut) : les versions testées, conseillées au quotidien.
-- **Dev (essais)** : les nouveautés en avant-première, pour les testeurs. Elles peuvent avoir des défauts : merci de les signaler ! En ce moment : la 4.20, comme la version stable (la prochaine candidate viendra plus tard).
+- **Dev (essais)** : les nouveautés en avant-première, pour les testeurs. Elles peuvent avoir des défauts : merci de les signaler ! En ce moment : la 4.20.1, comme la version stable (la prochaine candidate viendra plus tard).
 
 Pour les curieux : **MUVIXA Test 4.21**, un aperçu de la prochaine version sous forme d'une appli à part, qui s'installe à côté de MUVIXA sans la toucher ([4.21-dev.1](apk/dev/4.21-dev.1/README.md)).
 

@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.20.1 – 2026-12-14
+
+- Live: a channel whose server keeps sending the same pictures in a loop is dropped after 20 s and reopened
+- Live: a subscription that repeatedly refuses with "too many connections" is left alone for 5, then 15 minutes
+- Both fixes were in 4.17-rc15 to rc18 on the Dev channel; they are back in the stable version
+
 ## 4.20 – 2026-12-14
 
 - **Faster zapping** and **far fewer live freezes**: playback adapts then gets back close to live, a server that keeps cutting out is avoided, switch to another source
