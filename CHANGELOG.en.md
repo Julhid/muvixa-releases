@@ -17,6 +17,10 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 - Recordings to a USB drive or network share, even on boxes without a folder picker
 - Dolby and DTS audio decoded by the app on Fire TV, remappable remote buttons, HDHomeRun tuners
 
+## 4.17-rc14 – 2026-12-14 (Dev channel — stable release candidate)
+
+- VLC audio fixed on boxes such as the Freebox Pop: no more lost or out-of-sync sound when MUVIXA decodes the audio. Files: [apk/dev/4.17-rc14](apk/dev/4.17-rc14/README.md).
+
 ## 4.17-rc13 – 2026-12-14 (Dev channel — stable release candidate)
 
 - Freebox Pop and small boxes: no more frozen screen during playback, sound back in sync after a channel change (VLC), adjustable audio delay in the Audio menu.
