@@ -17,6 +17,10 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 - Recordings to a USB drive or network share, even on boxes without a folder picker
 - Dolby and DTS audio decoded by the app on Fire TV, remappable remote buttons, HDHomeRun tuners
 
+## 4.17-rc18 – 2026-12-14 (Dev channel — stable release candidate)
+
+- Live TV: frozen picture with VLC is detected (channel reopened automatically); a subscription refused by the provider (“Banned”…) is no longer used as a backup. Files: [apk/dev/4.17-rc18](apk/dev/4.17-rc18/README.md).
+
 ## 4.17-rc17 – 2026-12-14 (Dev channel — stable release candidate)
 
 - Recording to a NAS works again (recordings no longer started since rc13). Files: [apk/dev/4.17-rc17](apk/dev/4.17-rc17/README.md).
