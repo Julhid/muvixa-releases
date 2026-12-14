@@ -17,6 +17,10 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 - Enregistrements sur clé USB et partage réseau, même sur les box sans sélecteur de dossiers
 - Son Dolby et DTS décodé par l'appli sur Fire TV, touches de la télécommande réglables, tuners HDHomeRun
 
+## 4.17-rc16 – 2026-12-14 (canal Dev — candidate à la version stable)
+
+- Direct VLC de nouveau stable : le réglage ajouté le 14/12 pour recaler le son (rc13 à rc15) faisait jeter le son et les images au moindre à-coup du réseau ; il est retiré. Fichiers : [apk/dev/4.17-rc16](apk/dev/4.17-rc16/README.md).
+
 ## 4.17-rc15 – 2026-12-14 (canal Dev — candidate à la version stable)
 
 - Direct plus solide : une chaîne dont le serveur renvoie en boucle les mêmes images (Gulli) est reconnectée toute seule ; un fournisseur qui refuse à répétition est laissé tranquille 5 puis 15 minutes. Fichiers : [apk/dev/4.17-rc15](apk/dev/4.17-rc15/README.md).
