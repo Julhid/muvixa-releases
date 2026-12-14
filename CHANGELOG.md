@@ -17,6 +17,11 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 - Enregistrements sur clé USB et partage réseau, même sur les box sans sélecteur de dossiers
 - Son Dolby et DTS décodé par l'appli sur Fire TV, touches de la télécommande réglables, tuners HDHomeRun
 
+## 4.17-rc13 – 2026-12-14 (canal Dev — candidate à la version stable)
+
+- Freebox Pop et petites box : plus de blocage de l'écran pendant la lecture, son recalé après un changement de chaîne (VLC), son décalé réglable dans le menu Audio.
+- Appareil plein : enregistrement arrêté proprement, téléchargement sans reprises en boucle ; rapports bien plus complets. Fichiers : [apk/dev/4.17-rc13](apk/dev/4.17-rc13/README.md).
+
 ## 4.17-rc12 – 2026-12-13 (canal Dev — candidate à la version stable)
 
 - Moins d'images figées sur Fire TV et Freebox Pop : quand une autre chaîne a déjà figé sur la box dans la semaine, MUVIXA réagit en 4 s et passe tout de suite sur VLC.
