@@ -17,6 +17,10 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 - Recordings to a USB drive or network share, even on boxes without a folder picker
 - Dolby and DTS audio decoded by the app on Fire TV, remappable remote buttons, HDHomeRun tuners
 
+## 4.17-rc15 – 2026-12-14 (Dev channel — stable release candidate)
+
+- Sturdier live TV: a channel whose server keeps resending the same pictures (Gulli) reconnects by itself; a provider that keeps refusing is left alone for 5 then 15 minutes. Files: [apk/dev/4.17-rc15](apk/dev/4.17-rc15/README.md).
+
 ## 4.17-rc14 – 2026-12-14 (Dev channel — stable release candidate)
 
 - VLC audio fixed on boxes such as the Freebox Pop: no more lost or out-of-sync sound when MUVIXA decodes the audio. Files: [apk/dev/4.17-rc14](apk/dev/4.17-rc14/README.md).
