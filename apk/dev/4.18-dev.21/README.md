@@ -7,7 +7,7 @@ Construite depuis le commit [`dd0b880`](https://github.com/Julhid/muvixa-app/com
 | Appareil | Fichier | Taille | SHA-256 |
 |---|---|---|---|
 | Téléphones et box récents (64 bits) | [MUVIXA-Test-4.18-dev.21-arm64-v8a.apk](https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.18-dev.21/test/MUVIXA-Test-4.18-dev.21-arm64-v8a.apk) | 29,8 Mo | `cab8413a843095d79c37779d85667c34d6d93de174da0b18db42ede571b79910` |
-| Box et TV anciennes, Freebox Pop, Fire TV Stick (32 bits) | [MUVIXA-Test-4.18-dev.21-armeabi-v7a.apk](https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.18-dev.21/test/MUVIXA-Test-4.18-dev.21-armeabi-v7a.apk) | 28,5 Mo | `53ea54caed753730f2d10f1070db726101c8d40a9358254288df6ebd829f1199` |
+| Box et TV anciennes, Freebox Pop, Fire TV Stick (32 bits) | [MUVIXA-Test-4.18-dev.21-armeabi-v7a.apk](https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.18-dev.21/test/MUVIXA-Test-4.18-dev.21-armeabi-v7a.apk) | 28,6 Mo | `53ea54caed753730f2d10f1070db726101c8d40a9358254288df6ebd829f1199` |
 
 > Comme ses données sont à part, MUVIXA Test démarre vide : ajoute une source (ou relie-la avec ton code de synchronisation), ou essaie la démo intégrée.
 
