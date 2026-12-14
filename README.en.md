@@ -44,10 +44,10 @@
 
 <div align="center">
 
-[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.16-arm64-v8a.apk)
-[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.16-armeabi-v7a.apk)
+[![Download for phones and tablets](https://img.shields.io/badge/Phone%20%26%20tablet-arm64--v8a-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.20-arm64-v8a.apk)
+[![Download for TVs and boxes](https://img.shields.io/badge/TV%2C%20box%20%26%20older%20devices-armeabi--v7a-0891B2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.20-armeabi-v7a.apk)
 
-<sub>Version 4.16 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
+<sub>Version 4.20 · Android 7.0 or later · [which file should I pick?](#installation)</sub>
 
 </div>
 
@@ -143,6 +143,18 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 - **Recording conflicts** flagged (two recordings at once on the same subscription), and a **notification on your phone** when the box has finished recording.
 - Everything is **encrypted with your sync code**: the server can read neither your sources nor your channels.
 
+### ✨ New in 4.20
+- **Faster zapping**: the player is kept from one channel to the next, and a channel that won't start is dropped sooner.
+- **Far fewer live freezes**: playback adapts by itself, then gets back close to live; a server that keeps cutting out is avoided and the channel switches to another source.
+- **Frozen picture or black screen**: a new attempt, then an automatic switch, including when the picture freezes with VLC.
+- **Audio out of sync** fixed on channel change, and adjustable in the Audio menu (for one channel or all of them).
+- **Small boxes** (Freebox Pop, Fire TV): no more hangs during playback.
+- **Very large lists**: faster start-up, no more frozen app.
+- **Provider refusals** reported right away; a blocked or expired subscription is never used as a fallback.
+- **Full device**: recordings and downloads stop cleanly; offline downloads resume on their own after a network cut.
+- "Off" subtitles respected, and "Quit" really closes MUVIXA.
+- **Diagnostic reports** much more complete.
+
 ### ✨ New in 4.16
 - **Single-purpose modes**: Sport, national channels, News, Kids, Music, Movies or Series only, kept per profile, also set from the website; “Today’s matches” in Sport mode.
 - **Redesigned TV guide**, 7-day catch-up, instant zapping, multiview up to 9 channels (depending on the device: 4 on small boxes).
@@ -194,20 +206,17 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 
 ### On an Android TV
 1. Install a downloader app from the TV's Play Store (for example *Downloader*), or copy the APK to a USB stick.
-2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.16-armeabi-v7a.apk`
+2. Open this link and launch the downloaded file: `https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.20-armeabi-v7a.apk`
 3. Allow installing unknown apps for that app when the TV asks.
 
 ### Updates
-MUVIXA checks for new versions on its own. They install over the old one without losing your settings. In **More › Updates**, choose how:
-- **Automatic** (default): downloaded in the background (Wi-Fi) and offered when you open the app.
-- **On exit**: downloaded in the background, installation starts when you leave MUVIXA, never while you're watching.
-- **Manual**: nothing happens on its own, you check and install yourself.
+MUVIXA checks for new versions on its own and lets you know. The file opens in your browser; on a box without a browser, open the **Downloader** app and type `muvixa.app/maj`. The new version installs over the old one without losing your settings. Since 4.20, MUVIXA no longer installs updates itself, so Play Protect no longer blocks it.
 
 Two channels to choose from (More › Updates):
 - **Stable** (default): tested versions, recommended for everyday use.
-- **Dev (preview)**: new features first, for testers. They may have bugs: please report them! Right now: [4.17-rc18](apk/dev/4.17-rc18/README.md), a stable release candidate.
+- **Dev (preview)**: new features first, for testers. They may have bugs: please report them! Right now: 4.20, the same as the stable version (the next candidate will come later).
 
-For the curious: **MUVIXA Test 4.18**, a preview of the next version as a separate app that installs next to MUVIXA without touching it ([4.18-dev.27](apk/dev/4.18-dev.27/README.md)).
+For the curious: **MUVIXA Test 4.21**, a preview of the next version as a separate app that installs next to MUVIXA without touching it ([4.21-dev.1](apk/dev/4.21-dev.1/README.md)).
 
 Installed from the **Google Play Store**, MUVIXA is updated by Google: there is no channel choice (Google Play testers get some preview versions, not all of them). To see which version you have: More › About & support. For preview versions, use the APK from this page (uninstall the Play Store version first: sync keeps your sources and favourites).
 

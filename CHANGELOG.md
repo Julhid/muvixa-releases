@@ -2,6 +2,21 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## 4.20 – 2026-12-14
+
+- **Zapping plus rapide** et **beaucoup moins de gels sur le direct** : lecture qui s'adapte puis revient près du direct, serveur qui coupe évité, bascule sur une autre source
+- **Image figée ou écran noir** rattrapés tout seuls, y compris avec VLC
+- **Son décalé** recalé au changement de chaîne et réglable dans le menu Audio
+- **Petites box** (Freebox Pop, Fire TV) : plus de blocage pendant la lecture ; très grosses listes plus rapides
+- **Refus du fournisseur** signalés tout de suite ; abonnement bloqué ou expiré jamais pris en secours
+- Appareil plein géré proprement, téléchargements hors ligne repris après une coupure, sous-titres « Désactivés » respectés
+- **Mises à jour** : MUVIXA prévient, ton navigateur ou Downloader (`muvixa.app/maj`) télécharge — plus de blocage par Play Protect
+- Même version que sur Google Play
+
+## MUVIXA Test 4.21-dev.1 – 2026-12-14 (appli à part)
+
+- Premier aperçu de la 4.21 : image figée de VLC rattrapée, abonnement refusé écarté des secours. Fichiers : [apk/dev/4.21-dev.1](apk/dev/4.21-dev.1/README.md).
+
 ## 4.16 – 2026-12-11
 
 - **Hub Sport** : tous les matchs et courses du guide, en direct et sur 36 h, filtrés par sport, rappel d'un toucher

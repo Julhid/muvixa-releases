@@ -1,11 +1,15 @@
 {
-  "versionCode": 4200,
-  "versionName": "4.16",
-  "notes": "- Hub Sport, guide refait, Regarder ensemble, Ma chaîne\n- Modes Sport, TNT, Info, Jeunesse, Cinéma ou Séries seulement\n- Démo intégrée, beaucoup moins de place, moins de gels",
+  "versionCode": 4504,
+  "versionName": "4.20",
+  "notes": "- Zapping plus rapide, beaucoup moins de gels sur le direct\n- Son décalé recalé, plus de blocage sur les petites box (Freebox Pop, Fire TV)\n- Image figée rattrapée toute seule, abonnement refusé jamais pris en secours\n- Mises à jour : ton navigateur ou Downloader (muvixa.app/maj) les télécharge",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.16-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.16-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20-armeabi-v7a.apk"
   },
   "revoked": [],
-  "banned": []
+  "banned": [],
+  "sha256": {
+    "arm64-v8a": "6d42d4c4e12fb0bd4f1e1e0d91786a1c6774f19d3a2285e0797a3289cd7f0642",
+    "armeabi-v7a": "6a3798d13ae33732d4f363ff617751e5f32c4429e67e54be3091513402f8f22d"
+  }
 }

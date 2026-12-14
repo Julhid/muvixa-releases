@@ -2,6 +2,21 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## 4.20 – 2026-12-14
+
+- **Faster zapping** and **far fewer live freezes**: playback adapts then gets back close to live, a server that keeps cutting out is avoided, switch to another source
+- **Frozen picture or black screen** recovered on their own, including with VLC
+- **Audio out of sync** fixed on channel change and adjustable in the Audio menu
+- **Small boxes** (Freebox Pop, Fire TV): no more hangs during playback; very large lists faster
+- **Provider refusals** reported right away; a blocked or expired subscription is never used as a fallback
+- Full device handled cleanly, offline downloads resumed after a cut, "Off" subtitles respected
+- **Updates**: MUVIXA lets you know, your browser or Downloader (`muvixa.app/maj`) downloads it — no more Play Protect blocking
+- Same version as on Google Play
+
+## MUVIXA Test 4.21-dev.1 – 2026-12-14 (separate app)
+
+- First 4.21 preview: frozen VLC picture recovered, refused subscription no longer used as a fallback. Files: [apk/dev/4.21-dev.1](apk/dev/4.21-dev.1/README.md).
+
 ## 4.16 – 2026-12-11
 
 - **Sports hub**: every match and race in the guide, live and over 36 h, filtered by sport, one-tap reminders
