@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.21-dev.4 – 2026-12-15 (appli à part)
+
+- La version proposée de chaque chaîne tient compte de sa fiabilité mesurée sur l'appareil ; guide gratuit ajouté d'un toucher depuis le diagnostic ; nouvel écran de démarrage. Fichiers : [apk/dev/4.21-dev.4](apk/dev/4.21-dev.4/README.md).
+
 ## MUVIXA Test 4.21-dev.3 – 2026-12-15 (appli à part)
 
 - Guide sur TV jusqu'à 7 jours, toutes les chaînes dans le guide des petites box (programmes sur le stockage). Fichiers : [apk/dev/4.21-dev.3](apk/dev/4.21-dev.3/README.md).

@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.21-dev.4 – 2026-12-15 (separate app)
+
+- Each channel's offered version now takes its measured reliability on the device into account; free guide added in one tap from the diagnostics; new start screen. Files: [apk/dev/4.21-dev.4](apk/dev/4.21-dev.4/README.md).
+
 ## MUVIXA Test 4.21-dev.3 – 2026-12-15 (separate app)
 
 - TV guide grid up to 7 days, every channel in the guide on small boxes (listings stored on the device). Files: [apk/dev/4.21-dev.3](apk/dev/4.21-dev.3/README.md).
