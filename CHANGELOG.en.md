@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.21-dev.7 – 2026-12-15 (separate app)
+
+- VLC player memory watched: channel restarted instead of the app closing after a long playback (R-CRU6J). Files: [apk/dev/4.21-dev.7](apk/dev/4.21-dev.7/README.md).
+
 ## MUVIXA Test 4.21-dev.6 – 2026-12-15 (separate app)
 
 - At equal quality, the channel version that starts fastest comes first. Files: [apk/dev/4.21-dev.6](apk/dev/4.21-dev.6/README.md).

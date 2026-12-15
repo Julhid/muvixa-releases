@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.21-dev.7 – 2026-12-15 (appli à part)
+
+- Mémoire du lecteur VLC surveillée : chaîne relancée au lieu d'une fermeture après une longue lecture (R-CRU6J). Fichiers : [apk/dev/4.21-dev.7](apk/dev/4.21-dev.7/README.md).
+
 ## MUVIXA Test 4.21-dev.6 – 2026-12-15 (appli à part)
 
 - À qualité égale, la version de la chaîne qui démarre le plus vite passe devant. Fichiers : [apk/dev/4.21-dev.6](apk/dev/4.21-dev.6/README.md).
