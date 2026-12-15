@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.21-dev.11 – 2026-12-15 (separate app)
+
+- Recordings to Google Drive and OneDrive (“Cloud recording” option); audio-description versions are no longer picked by default or as a fallback. Files: [apk/dev/4.21-dev.11](apk/dev/4.21-dev.11/README.md).
+
 ## MUVIXA Test 4.21-dev.10 – 2026-12-15 (separate app)
 
 - Xtream HLS live channels played as MPEG-TS by VLC: no more app closures on some servers (back to HLS if the server refuses MPEG-TS). Files: [apk/dev/4.21-dev.10](apk/dev/4.21-dev.10/README.md).

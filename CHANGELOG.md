@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.21-dev.11 – 2026-12-15 (appli à part)
+
+- Enregistrements dans Google Drive et OneDrive (option « Enregistrement cloud ») ; l'audiodescription n'est plus prise d'office ni en secours. Fichiers : [apk/dev/4.21-dev.11](apk/dev/4.21-dev.11/README.md).
+
 ## MUVIXA Test 4.21-dev.10 – 2026-12-15 (appli à part)
 
 - Directs Xtream en HLS lus en MPEG-TS par VLC : fin des fermetures de l'appli sur certains serveurs (retour au HLS si le serveur refuse le MPEG-TS). Fichiers : [apk/dev/4.21-dev.10](apk/dev/4.21-dev.10/README.md).
