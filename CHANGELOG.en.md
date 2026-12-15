@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.21-dev.5 – 2026-12-15 (separate app)
+
+- New icon (Android TV banner included), each version's start time taken into account, fix to per-version measures. Files: [apk/dev/4.21-dev.5](apk/dev/4.21-dev.5/README.md).
+
 ## MUVIXA Test 4.21-dev.4 – 2026-12-15 (separate app)
 
 - Each channel's offered version now takes its measured reliability on the device into account; free guide added in one tap from the diagnostics; new start screen. Files: [apk/dev/4.21-dev.4](apk/dev/4.21-dev.4/README.md).
