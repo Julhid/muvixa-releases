@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.21-dev.12 – 2026-12-15 (appli à part)
+
+- Compte refusé par le fournisseur : plus d'essais en boucle des autres qualités de la même source. Fichiers : [apk/dev/4.21-dev.12](apk/dev/4.21-dev.12/README.md).
+
 ## MUVIXA Test 4.21-dev.11 – 2026-12-15 (appli à part)
 
 - Enregistrements dans Google Drive et OneDrive (option « Enregistrement cloud ») ; l'audiodescription n'est plus prise d'office ni en secours. Fichiers : [apk/dev/4.21-dev.11](apk/dev/4.21-dev.11/README.md).

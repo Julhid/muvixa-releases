@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.21-dev.12 – 2026-12-15 (separate app)
+
+- Account refused by the provider: no more looping through the other qualities of the same source. Files: [apk/dev/4.21-dev.12](apk/dev/4.21-dev.12/README.md).
+
 ## MUVIXA Test 4.21-dev.11 – 2026-12-15 (separate app)
 
 - Recordings to Google Drive and OneDrive (“Cloud recording” option); audio-description versions are no longer picked by default or as a fallback. Files: [apk/dev/4.21-dev.11](apk/dev/4.21-dev.11/README.md).
