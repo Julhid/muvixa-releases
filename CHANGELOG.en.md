@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.21-dev.10 – 2026-12-15 (separate app)
+
+- Xtream HLS live channels played as MPEG-TS by VLC: no more app closures on some servers (back to HLS if the server refuses MPEG-TS). Files: [apk/dev/4.21-dev.10](apk/dev/4.21-dev.10/README.md).
+
 ## MUVIXA Test 4.21-dev.9 – 2026-12-15 (separate app)
 
 - Memory guard refined: back to MPEG-TS only after 2 HLS restarts, memory compared on the same channel, recurrence reported separately. Files: [apk/dev/4.21-dev.9](apk/dev/4.21-dev.9/README.md).
