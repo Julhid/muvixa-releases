@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.21-dev.6 – 2026-12-15 (appli à part)
+
+- À qualité égale, la version de la chaîne qui démarre le plus vite passe devant. Fichiers : [apk/dev/4.21-dev.6](apk/dev/4.21-dev.6/README.md).
+
 ## MUVIXA Test 4.21-dev.5 – 2026-12-15 (appli à part)
 
 - Nouvelle icône (bannière Android TV comprise), temps de démarrage de chaque version pris en compte, correction des mesures par version. Fichiers : [apk/dev/4.21-dev.5](apk/dev/4.21-dev.5/README.md).
