@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.21-dev.9 – 2026-12-15 (appli à part)
+
+- Garde-fou mémoire affiné : retour au MPEG-TS après 2 relances en HLS seulement, mémoire comparée sur la même chaîne, récidive signalée à part. Fichiers : [apk/dev/4.21-dev.9](apk/dev/4.21-dev.9/README.md).
+
 ## MUVIXA Test 4.21-dev.8 – 2026-12-15 (appli à part)
 
 - Mémoire notée après une relance ; deux relances en moins d'une heure en HLS : retour au MPEG-TS pour cette source. Fichiers : [apk/dev/4.21-dev.8](apk/dev/4.21-dev.8/README.md).

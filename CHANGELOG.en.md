@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.21-dev.9 – 2026-12-15 (separate app)
+
+- Memory guard refined: back to MPEG-TS only after 2 HLS restarts, memory compared on the same channel, recurrence reported separately. Files: [apk/dev/4.21-dev.9](apk/dev/4.21-dev.9/README.md).
+
 ## MUVIXA Test 4.21-dev.8 – 2026-12-15 (separate app)
 
 - Memory logged after a restart; two restarts within an hour on HLS: back to MPEG-TS for that source. Files: [apk/dev/4.21-dev.8](apk/dev/4.21-dev.8/README.md).
