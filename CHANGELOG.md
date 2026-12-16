@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22 – 2026-12-16 (appli à part)
+
+- 22 widgets pour l'écran d'accueil, écran Widgets (Plus › Widgets), chaîne relancée au réveil de la box, ouverture un peu plus rapide. Contient toute la 4.21. Fichiers : [apk/dev/4.22](apk/dev/4.22/README.md).
+
 ## MUVIXA Test 4.21-dev.14 – 2026-12-16 (appli à part)
 
 - Connexion pas encore libérée par le fournisseur : nouveaux essais automatiques espacés avec compte à rebours (5 minutes au plus), « Réessayer » limité à un essai toutes les 5 s. Fichiers : [apk/dev/4.21-dev.14](apk/dev/4.21-dev.14/README.md).

@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22 – 2026-12-16 (separate app)
+
+- 22 home screen widgets, Widgets screen (More › Widgets), channel restarted when the box wakes up, slightly faster opening. Includes all of 4.21. Files: [apk/dev/4.22](apk/dev/4.22/README.md).
+
 ## MUVIXA Test 4.21-dev.14 – 2026-12-16 (separate app)
 
 - Connection not yet released by the provider: spaced automatic retries with a countdown (5 minutes at most), “Retry” limited to one attempt every 5 s. Files: [apk/dev/4.21-dev.14](apk/dev/4.21-dev.14/README.md).
