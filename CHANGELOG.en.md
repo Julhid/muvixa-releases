@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.21-dev.13 – 2026-12-16 (separate app)
+
+- HLS live channels read as MPEG-TS (small boxes): back to HLS only on a real server refusal or 2 failures less than 10 minutes apart. Files: [apk/dev/4.21-dev.13](apk/dev/4.21-dev.13/README.md).
+
 ## MUVIXA Test 4.21-dev.12 – 2026-12-15 (separate app)
 
 - Account refused by the provider: no more looping through the other qualities of the same source. Files: [apk/dev/4.21-dev.12](apk/dev/4.21-dev.12/README.md).
