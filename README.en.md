@@ -77,6 +77,22 @@
 
 ## Features
 
+### 📱 Coming in MUVIXA 4.22: 22 home screen widgets
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/widgets/widgets-programmes.webp" width="400" alt="Now on, Sport live, Back from the ads, Source weather and Starting soon widgets"><br><sub>What's on</sub></td>
+    <td align="center"><img src="docs/widgets/widgets-pilotage.webp" width="400" alt="Remote, Zapper, Sleep timer, Tell your TV, Continue on TV and Start over widgets"><br><sub>The TV controlled from your phone</sub></td>
+  </tr>
+</table>
+
+- **What's on, at a glance**: Now on (your favourites and their progress), Tonight on TV, Starting soon (countdown), Sport live, Series to follow, Start over, Recordings, The right film for tonight (over before bedtime), the TV clock and My TV week.
+- **The TV controlled without opening the app**: the **remote** from My space, identical, a zapper, a **sleep timer** (15, 30, 60 min or end of programme, the sound fades out gently), Continue on TV, **Tell your TV** (voice commands, in French for now) and the **TV alarm**.
+- **For the family**: **tonight's duel** (each phone votes, the TV starts the winner on time), screen time for child profiles, the Watch together session, and **Back from the ads**, the ad break countdown while you zap elsewhere.
+- Widgets that control the TV use the encrypted “On the TV” link: same sync code on the phone and the TV.
+
+<sub>Mock-ups with made-up channels and programmes.</sub>
+
 ### 📺 Live TV, organised like a set-top box
 - **French national channels (TNT) first**, with their official numbering: type `1` on the remote for the first channel, `6` for the sixth…
 - **One entry per channel**: SD, HD, FHD, 4K and HEVC variants are merged. Pick your **preferred quality** (Automatic, 4K, Full HD, HD, SD or HEVC, handy on slow DSL), the others are kept as fallbacks; a stuttering channel switches to a lighter version by itself.

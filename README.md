@@ -74,6 +74,22 @@
 
 ## Fonctionnalités
 
+### 📱 Bientôt dans MUVIXA 4.22 : 22 widgets pour l'écran d'accueil
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/widgets/widgets-programmes.webp" width="400" alt="Widgets En ce moment, Sport live, Retour de pub, Météo des abonnements et Ça commence bientôt"><br><sub>Ce qui passe</sub></td>
+    <td align="center"><img src="docs/widgets/widgets-pilotage.webp" width="400" alt="Widgets Télécommande, Zappeur, Minuteur, Dis-le à ta TV, Continuer sur la TV et Reprendre au début"><br><sub>La TV pilotée depuis le téléphone</sub></td>
+  </tr>
+</table>
+
+- **Ce qui passe, d'un coup d'œil** : En ce moment (tes favoris et leur progression), Ce soir à la TV, Ça commence bientôt (compte à rebours), Sport live, Séries à suivre, Reprendre au début, Enregistrements, Le bon film pour ce soir (fini avant l'heure du coucher), l'horloge TV et Ma semaine TV.
+- **La TV pilotée sans ouvrir l'appli** : la **télécommande** de Mon espace à l'identique, un zappeur, un **minuteur de mise en veille** (15, 30, 60 min ou fin du programme, le son baisse en douceur), Continuer sur la TV, **Dis-le à ta TV** (« mets la chaîne 5 », « éteins dans 30 minutes ») et le **Réveil TV**.
+- **En famille** : **le duel de ce soir** (chaque téléphone vote, la TV lance le gagnant à son heure), le temps d'écran des profils enfants, la séance Regarder ensemble, et **Retour de pub**, le compte à rebours de la coupure pendant que tu zappes ailleurs.
+- Les widgets qui pilotent la TV passent par le lien chiffré de « Sur la TV » : même code de synchronisation sur le téléphone et la TV.
+
+<sub>Maquettes avec des chaînes et des programmes inventés.</sub>
+
 ### 📺 Le direct, rangé comme une box
 - **TNT en premier**, avec la numérotation officielle : tape `1` sur la télécommande pour la première chaîne, `6` pour la sixième…
 - **Une seule version par chaîne** : les variantes SD, HD, FHD, 4K ou HEVC sont regroupées. Tu choisis la **qualité préférée** (Automatique, 4K, Full HD, HD, SD ou HEVC, pratique en ADSL), les autres servent de secours ; une chaîne qui saccade passe d'elle-même à une version plus légère.
