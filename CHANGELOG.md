@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.21-dev.14 – 2026-12-16 (appli à part)
+
+- Connexion pas encore libérée par le fournisseur : nouveaux essais automatiques espacés avec compte à rebours (5 minutes au plus), « Réessayer » limité à un essai toutes les 5 s. Fichiers : [apk/dev/4.21-dev.14](apk/dev/4.21-dev.14/README.md).
+
 ## MUVIXA Test 4.21-dev.13 – 2026-12-16 (appli à part)
 
 - Directs HLS lus en MPEG-TS (petites box) : retour au HLS seulement sur un vrai refus du serveur ou 2 échecs à moins de 10 minutes d'écart. Fichiers : [apk/dev/4.21-dev.13](apk/dev/4.21-dev.13/README.md).
