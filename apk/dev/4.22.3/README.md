@@ -1,6 +1,6 @@
 # MUVIXA Test 4.22.3 — vidéos des partages FTP avec accents
 
-Aperçu de la 4.22, **uniquement sous forme de « MUVIXA Test »** : une appli à part, avec son nom, son icône « TEST » et ses propres données. Elle s'installe **à côté** de ta MUVIXA habituelle, sans jamais la remplacer ni la modifier, et remplace la MUVIXA Test que tu as peut-être déjà. La version stable est la 4.20.4.
+Aperçu de la 4.22, **uniquement sous forme de « MUVIXA Test »** : une appli à part, avec son nom, son icône « TEST » et ses propres données. Elle s'installe **à côté** de ta MUVIXA habituelle, sans jamais la remplacer ni la modifier, et remplace la MUVIXA Test que tu as peut-être déjà. La version stable est la 4.20.5.
 
 La 4.22.3 contient toute la [4.22.2](../4.22.2/README.md) (et donc toute la 4.22 et la 4.21), plus la correction ci-dessous.
 

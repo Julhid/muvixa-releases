@@ -94,6 +94,10 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 
 - 7-day guide (stored on the device beyond 36 h), free guides by country (open-epg.com) as a complement, “Where to record” chosen from My account. Files: [apk/dev/4.21-dev.2](apk/dev/4.21-dev.2/README.md).
 
+## 4.20.5 – 2026-12-18
+
+- FTP network shares: leaving a video now releases the NAS connection at once; the next video no longer fails with "server unreachable" (error 421) until the app is restarted, and a busy NAS is retried a few times
+
 ## 4.20.4 – 2026-12-18
 
 - Long playback with VLC: memory is watched, and the player is restarted before Android closes the app for lack of memory (small boxes like the Freebox Pop, after 30 to 80 minutes of live TV); a source that overuses it switches to the lighter MPEG-TS format

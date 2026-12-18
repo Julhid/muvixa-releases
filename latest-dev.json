@@ -1,13 +1,13 @@
 {
-  "versionCode": 4508,
-  "versionName": "4.20.4",
-  "notes": "- Lecture longue sur petite box (Freebox Pop…) : MUVIXA surveille la mémoire et relance le lecteur avant qu'Android ne ferme l'appli\n- Partages réseau FTP : les vidéos dont le dossier ou le nom a un accent se lancent, et on peut avancer dans la vidéo",
+  "versionCode": 4509,
+  "versionName": "4.20.5",
+  "notes": "- Partages réseau FTP : après une première vidéo, la suivante se lance sans avoir à relancer MUVIXA\n- Lecture longue sur petite box (Freebox Pop…) : MUVIXA surveille la mémoire et relance le lecteur avant qu'Android ne ferme l'appli",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.4-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.4-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.5-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.5-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "5bb93edc9190860a8c5257868a47d6ab1e67b2cff7f5a627f63737194e7a7c02",
-    "armeabi-v7a": "071391287661fcc866e980fcb24246d7663ea2f76cf45651695d7964369c5560"
+    "arm64-v8a": "3b01fe7ec813e9a86c0459637bfa3d37abd20be07b254fd96e8a8232e3938922",
+    "armeabi-v7a": "a63c768c608131435c41b1ba04215f7f51b2cb82d214c56dc3b00d34538d1d37"
   }
 }

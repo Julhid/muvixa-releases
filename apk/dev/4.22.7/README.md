@@ -1,6 +1,6 @@
 # MUVIXA Test 4.22.7 — vieux NAS en SMB1
 
-Aperçu de la 4.22, **uniquement sous forme de « MUVIXA Test »** : une appli à part, avec son nom, son icône « TEST » et ses propres données. Elle s'installe **à côté** de ta MUVIXA habituelle, sans jamais la remplacer ni la modifier, et remplace la MUVIXA Test que tu as peut-être déjà. La version stable est la 4.20.4.
+Aperçu de la 4.22, **uniquement sous forme de « MUVIXA Test »** : une appli à part, avec son nom, son icône « TEST » et ses propres données. Elle s'installe **à côté** de ta MUVIXA habituelle, sans jamais la remplacer ni la modifier, et remplace la MUVIXA Test que tu as peut-être déjà. La version stable est la 4.20.5.
 
 La 4.22.7 contient toute la [4.22.6](../4.22.6/README.md) (lecture FTP corrigée, guide plus riche, et toute la 4.22), plus la nouveauté ci-dessous.
 
