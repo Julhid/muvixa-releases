@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.4 – 2026-12-18 (separate app)
+
+- Network shares: "Add this folder to shares" from an open folder, which then opens directly (same server, same credentials). Files: [apk/dev/4.22.4](apk/dev/4.22.4/README.md).
+
 ## MUVIXA Test 4.22.3 – 2026-12-18 (separate app)
 
 - FTP shares: videos whose folder or name has an accent now play (read by MUVIXA, then passed to the player), seeking works, credentials no longer in the player's address. Files: [apk/dev/4.22.3](apk/dev/4.22.3/README.md).

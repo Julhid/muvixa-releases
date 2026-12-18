@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.4 – 2026-12-18 (appli à part)
+
+- Partages réseau : « Ajouter ce dossier aux partages » depuis un dossier ouvert, qui s'ouvre ensuite directement (même serveur, mêmes identifiants). Fichiers : [apk/dev/4.22.4](apk/dev/4.22.4/README.md).
+
 ## MUVIXA Test 4.22.3 – 2026-12-18 (appli à part)
 
 - Partages FTP : les vidéos dont le dossier ou le nom a un accent se lancent (lues par MUVIXA puis passées au lecteur), avance et retour possibles, identifiants plus dans l'adresse du lecteur. Fichiers : [apk/dev/4.22.3](apk/dev/4.22.3/README.md).
