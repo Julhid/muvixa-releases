@@ -1,13 +1,13 @@
 {
-  "versionCode": 4507,
-  "versionName": "4.20.3",
-  "notes": "- Profil protégé : son code est demandé à chaque lancement, même quand MUVIXA démarre avec la box, reprend la dernière chaîne ou s'ouvre depuis une notification\n- Téléphone et tablette : sur l'accueil, la touche Retour demande « Quitter MUVIXA ? » (réglage « Confirmer avant de quitter »)",
+  "versionCode": 4508,
+  "versionName": "4.20.4",
+  "notes": "- Lecture longue sur petite box (Freebox Pop…) : MUVIXA surveille la mémoire et relance le lecteur avant qu'Android ne ferme l'appli\n- Partages réseau FTP : les vidéos dont le dossier ou le nom a un accent se lancent, et on peut avancer dans la vidéo",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.3-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.3-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.4-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.4-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "a038813e99593b5081cc27320cd209b45e0bad6194bc7895a923742846c0eac2",
-    "armeabi-v7a": "d0daef48273fdc58af2de57f1a55c95428980ab21ae2e1d9fe2b06a5a0a3c940"
+    "arm64-v8a": "5bb93edc9190860a8c5257868a47d6ab1e67b2cff7f5a627f63737194e7a7c02",
+    "armeabi-v7a": "071391287661fcc866e980fcb24246d7663ea2f76cf45651695d7964369c5560"
   }
 }

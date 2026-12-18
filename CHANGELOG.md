@@ -82,6 +82,11 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 
 - Guide sur 7 jours (rangé sur le stockage au-delà de 36 h), guides gratuits par pays (open-epg.com) en complément, « Où enregistrer » choisi depuis Mon espace. Fichiers : [apk/dev/4.21-dev.2](apk/dev/4.21-dev.2/README.md).
 
+## 4.20.4 – 2026-12-18
+
+- Lecture longue avec VLC : la mémoire est surveillée, et le lecteur est relancé avant qu'Android ne ferme l'appli faute de mémoire (petites box comme la Freebox Pop, après 30 à 80 minutes de direct) ; une source qui en abuse passe au format MPEG-TS, plus économe
+- Partages réseau FTP : les vidéos sont lues par MUVIXA puis passées au lecteur, donc les dossiers et fichiers avec accents se lancent, et l'identifiant du NAS n'est plus dans l'adresse du lecteur
+
 ## 4.20.3 – 2026-12-18
 
 - Profils : un profil protégé par un code le demande à chaque lancement, même quand MUVIXA démarre avec la box, reprend la dernière chaîne, s'ouvre depuis une notification ou que « Qui regarde ? » est désactivé

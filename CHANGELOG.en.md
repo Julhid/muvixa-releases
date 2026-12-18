@@ -82,6 +82,11 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 
 - 7-day guide (stored on the device beyond 36 h), free guides by country (open-epg.com) as a complement, “Where to record” chosen from My account. Files: [apk/dev/4.21-dev.2](apk/dev/4.21-dev.2/README.md).
 
+## 4.20.4 – 2026-12-18
+
+- Long playback with VLC: memory is watched, and the player is restarted before Android closes the app for lack of memory (small boxes like the Freebox Pop, after 30 to 80 minutes of live TV); a source that overuses it switches to the lighter MPEG-TS format
+- FTP network shares: videos are read by MUVIXA and then passed to the player, so folders and files with accents play, and the NAS login is no longer in the player's address
+
 ## 4.20.3 – 2026-12-18
 
 - Profiles: a profile protected by a code asks for it at every launch, even when MUVIXA starts with the box, resumes the last channel, opens from a notification or "Who's watching?" is turned off
