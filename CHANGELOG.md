@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.3 – 2026-12-18 (appli à part)
+
+- Partages FTP : les vidéos dont le dossier ou le nom a un accent se lancent (lues par MUVIXA puis passées au lecteur), avance et retour possibles, identifiants plus dans l'adresse du lecteur. Fichiers : [apk/dev/4.22.3](apk/dev/4.22.3/README.md).
+
 ## MUVIXA Test 4.22.2 – 2026-12-18 (appli à part)
 
 - Code des profils verrouillés demandé quel que soit le chemin d'entrée, « Quitter MUVIXA ? » au toucher (réglage « Confirmer avant de quitter »), « Mes sources » repliable. Fichiers : [apk/dev/4.22.2](apk/dev/4.22.2/README.md).
