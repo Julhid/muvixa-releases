@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.2 – 2026-12-18 (appli à part)
+
+- Code des profils verrouillés demandé quel que soit le chemin d'entrée, « Quitter MUVIXA ? » au toucher (réglage « Confirmer avant de quitter »), « Mes sources » repliable. Fichiers : [apk/dev/4.22.2](apk/dev/4.22.2/README.md).
+
 ## MUVIXA Test 4.22.1 – 2026-12-18 (appli à part)
 
 - « Qui regarde ? » utilisable à la télécommande, code des profils verrouillés demandé à chaque ouverture, pays masqués appliqués dès l'ajout d'une source, source masquée sur l'appareil sans ses films et séries. Fichiers : [apk/dev/4.22.1](apk/dev/4.22.1/README.md).
