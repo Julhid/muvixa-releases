@@ -2,7 +2,7 @@
 
 Aperçu de la 4.22, **uniquement sous forme de « MUVIXA Test »** : une appli à part, avec son nom, son icône « TEST » et ses propres données. Elle s'installe **à côté** de ta MUVIXA habituelle, sans jamais la remplacer ni la modifier, et remplace la MUVIXA Test que tu as peut-être déjà. La version stable est la 4.20.4.
 
-La 4.22.9 contient toute la [4.22.7](../4.22.7/README.md) (vieux NAS en SMB1, et toute la 4.22), plus la correction ci-dessous.
+La 4.22.9 contient toute la [4.22.8](../4.22.8/README.md) (vidéos FTP à la suite, vieux NAS en SMB1, et toute la 4.22), plus la nouveauté ci-dessous.
 
 Construite depuis le commit [`70cbe59`](https://github.com/Julhid/muvixa-app/commit/70cbe59) (branche `feature/4.22`). Code de version 4555.
 
