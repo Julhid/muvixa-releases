@@ -66,6 +66,12 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 
 - 7-day guide (stored on the device beyond 36 h), free guides by country (open-epg.com) as a complement, “Where to record” chosen from My account. Files: [apk/dev/4.21-dev.2](apk/dev/4.21-dev.2/README.md).
 
+## 4.20.3 – 2026-12-18
+
+- Profiles: a profile protected by a code asks for it at every launch, even when MUVIXA starts with the box, resumes the last channel, opens from a notification or "Who's watching?" is turned off
+- Phone and tablet: on Home, the Back key asks "Quit MUVIXA?" instead of closing the app at once ("Confirm before exiting" setting, on by default)
+- Google Play version: Premium features say Premium is available on the website, without a link
+
 ## 4.20.2 – 2026-12-18
 
 - Profiles: the "Who's watching?" screen works with the remote (some TVs needed a mouse)

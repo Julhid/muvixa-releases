@@ -66,6 +66,12 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 
 - Guide sur 7 jours (rangé sur le stockage au-delà de 36 h), guides gratuits par pays (open-epg.com) en complément, « Où enregistrer » choisi depuis Mon espace. Fichiers : [apk/dev/4.21-dev.2](apk/dev/4.21-dev.2/README.md).
 
+## 4.20.3 – 2026-12-18
+
+- Profils : un profil protégé par un code le demande à chaque lancement, même quand MUVIXA démarre avec la box, reprend la dernière chaîne, s'ouvre depuis une notification ou que « Qui regarde ? » est désactivé
+- Téléphone et tablette : sur l'accueil, la touche Retour demande « Quitter MUVIXA ? » au lieu de fermer l'appli d'un coup (réglage « Confirmer avant de quitter », activé par défaut)
+- Version Google Play : les fonctions Premium indiquent que Premium se prend sur le site, sans lien
+
 ## 4.20.2 – 2026-12-18
 
 - Profils : l'écran « Qui regarde ? » se pilote à la télécommande (avant, il fallait une souris sur certaines TV)
