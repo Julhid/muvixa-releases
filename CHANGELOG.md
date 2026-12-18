@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.11 – 2026-12-18 (appli à part)
+
+- En quittant une vidéo, retour au dossier (ou à la fiche) au lieu de l'accueil ; cases des icônes du menu déplacées dans Apparence › Menu de gauche. Fichiers : [apk/dev/4.22.11](apk/dev/4.22.11/README.md).
+
 ## MUVIXA Test 4.22.10 – 2026-12-18 (appli à part)
 
 - Zapping : une chaîne en panne affiche un petit bandeau au lieu de la grande fenêtre, et CH+ / CH− continuent de changer de chaîne. Fichiers : [apk/dev/4.22.10](apk/dev/4.22.10/README.md).

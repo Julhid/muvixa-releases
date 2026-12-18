@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.11 – 2026-12-18 (separate app)
+
+- Leaving a video now returns to the folder (or details page) instead of Home; menu icon options moved to Appearance › Left menu. Files: [apk/dev/4.22.11](apk/dev/4.22.11/README.md).
+
 ## MUVIXA Test 4.22.10 – 2026-12-18 (separate app)
 
 - Zapping: a broken channel shows a small banner instead of the big window, and CH+ / CH− keep changing channels. Files: [apk/dev/4.22.10](apk/dev/4.22.10/README.md).
