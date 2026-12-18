@@ -41,4 +41,4 @@ Déjà installée ? Installe simplement par-dessus : tes sources, favoris, enreg
 - Direct : format choisi d'après la qualité réelle de ta source, secours automatique sur une autre version de la chaîne en cas de panne ou d'image figée, avertissement avant de dépasser les connexions de ton abonnement.
 - Les mises à jour n'interrompent plus jamais une lecture ou un enregistrement.
 
-Construite depuis le commit `448a9c6` de la branche PC, vérifiée automatiquement sur Windows (installation, mise à jour, démarrage, 105 tests).
+Construite depuis le commit `448a9c6` de la branche PC, vérifiée automatiquement sur Windows (installation, mise à jour, démarrage, 99 tests réussis).
