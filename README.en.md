@@ -232,7 +232,7 @@ Two channels to choose from (More › Updates):
 - **Stable** (default): tested versions, recommended for everyday use.
 - **Dev (preview)**: new features first, for testers. They may have bugs: please report them! Right now: 4.20.3, the same as the stable version (the next candidate will come later).
 
-For the curious: **MUVIXA Test 4.21**, a preview of the next version as a separate app that installs next to MUVIXA without touching it ([4.22.5](apk/dev/4.22.5/README.md)).
+For the curious: **MUVIXA Test 4.21**, a preview of the next version as a separate app that installs next to MUVIXA without touching it ([4.22.6](apk/dev/4.22.6/README.md)).
 
 Installed from the **Google Play Store**, MUVIXA is updated by Google: there is no channel choice (Google Play testers get some preview versions, not all of them). To see which version you have: More › About & support. For preview versions, use the APK from this page (uninstall the Play Store version first: sync keeps your sources and favourites).
 
