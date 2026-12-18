@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.13 – 2026-12-18 (separate app)
+
+- Network shares: when a video ends, the next one in the folder starts ("Auto-play next episode" setting). Files: [apk/dev/4.22.13](apk/dev/4.22.13/README.md).
+
 ## MUVIXA Test 4.22.12 – 2026-12-18 (separate app)
 
 - Network shares: search for NAS, boxes and PCs at home; sync codes and MUVX keys: dash added after every 4 characters. Files: [apk/dev/4.22.12](apk/dev/4.22.12/README.md).
