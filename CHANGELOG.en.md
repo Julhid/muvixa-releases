@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.12 – 2026-12-18 (separate app)
+
+- Network shares: search for NAS, boxes and PCs at home; sync codes and MUVX keys: dash added after every 4 characters. Files: [apk/dev/4.22.12](apk/dev/4.22.12/README.md).
+
 ## MUVIXA Test 4.22.11 – 2026-12-18 (separate app)
 
 - Leaving a video now returns to the folder (or details page) instead of Home; menu icon options moved to Appearance › Left menu. Files: [apk/dev/4.22.11](apk/dev/4.22.11/README.md).

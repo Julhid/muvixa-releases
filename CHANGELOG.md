@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.12 – 2026-12-18 (appli à part)
+
+- Partages réseau : recherche des NAS, box et PC de la maison ; codes de synchronisation et clés MUVX : tiret tout seul tous les 4 caractères. Fichiers : [apk/dev/4.22.12](apk/dev/4.22.12/README.md).
+
 ## MUVIXA Test 4.22.11 – 2026-12-18 (appli à part)
 
 - En quittant une vidéo, retour au dossier (ou à la fiche) au lieu de l'accueil ; cases des icônes du menu déplacées dans Apparence › Menu de gauche. Fichiers : [apk/dev/4.22.11](apk/dev/4.22.11/README.md).
