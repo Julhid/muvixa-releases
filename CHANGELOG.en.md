@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.7 – 2026-12-18 (separate app)
+
+- SMB shares: old NAS that only speak SMB1 accepted as a fallback, on the home network only, videos read by MUVIXA. Files: [apk/dev/4.22.7](apk/dev/4.22.7/README.md).
+
 ## MUVIXA Test 4.22.6 – 2026-12-18 (separate app)
 
 - FTP shares: videos play again (none did in 4.22.4 and 4.22.5), file size read on old servers. Files: [apk/dev/4.22.6](apk/dev/4.22.6/README.md).

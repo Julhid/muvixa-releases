@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.7 – 2026-12-18 (appli à part)
+
+- Partages SMB : vieux NAS qui ne parlent que SMB1 acceptés en secours, sur le réseau de la maison seulement, vidéos lues par MUVIXA. Fichiers : [apk/dev/4.22.7](apk/dev/4.22.7/README.md).
+
 ## MUVIXA Test 4.22.6 – 2026-12-18 (appli à part)
 
 - Partages FTP : les vidéos se lancent à nouveau (aucune ne passait en 4.22.4 et 4.22.5), taille des fichiers lue sur les vieux serveurs. Fichiers : [apk/dev/4.22.6](apk/dev/4.22.6/README.md).
