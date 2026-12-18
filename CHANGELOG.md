@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.1 – 2026-12-18 (appli à part)
+
+- « Qui regarde ? » utilisable à la télécommande, code des profils verrouillés demandé à chaque ouverture, pays masqués appliqués dès l'ajout d'une source, source masquée sur l'appareil sans ses films et séries. Fichiers : [apk/dev/4.22.1](apk/dev/4.22.1/README.md).
+
 ## MUVIXA Test 4.22 – 2026-12-16 (appli à part)
 
 - 22 widgets pour l'écran d'accueil, écran Widgets (Plus › Widgets), chaîne relancée au réveil de la box, ouverture un peu plus rapide. Contient toute la 4.21. Fichiers : [apk/dev/4.22](apk/dev/4.22/README.md).

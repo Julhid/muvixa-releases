@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.1 – 2026-12-18 (separate app)
+
+- "Who's watching?" works with the remote, locked profiles ask for their code at every launch, hidden countries applied as soon as a source is added, a source hidden on the device also hides its movies and series. Files: [apk/dev/4.22.1](apk/dev/4.22.1/README.md).
+
 ## MUVIXA Test 4.22 – 2026-12-16 (separate app)
 
 - 22 home screen widgets, Widgets screen (More › Widgets), channel restarted when the box wakes up, slightly faster opening. Includes all of 4.21. Files: [apk/dev/4.22](apk/dev/4.22/README.md).
