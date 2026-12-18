@@ -62,6 +62,12 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 
 - Guide sur 7 jours (rangé sur le stockage au-delà de 36 h), guides gratuits par pays (open-epg.com) en complément, « Où enregistrer » choisi depuis Mon espace. Fichiers : [apk/dev/4.21-dev.2](apk/dev/4.21-dev.2/README.md).
 
+## 4.20.2 – 2026-12-18
+
+- Profils : l'écran « Qui regarde ? » se pilote à la télécommande (avant, il fallait une souris sur certaines TV)
+- Profils : un profil protégé par un code le demande à chaque ouverture, même s'il était déjà le profil en cours
+- Pays masqués : ils restent masqués dans une source qu'on vient d'ajouter, sans attendre sa première actualisation
+
 ## 4.20.1 – 2026-12-14
 
 - Direct : une chaîne dont le serveur renvoie en boucle les mêmes images est abandonnée au bout de 20 s et rouverte

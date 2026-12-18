@@ -1,13 +1,13 @@
 {
-  "versionCode": 4505,
-  "versionName": "4.20.1",
-  "notes": "- Direct : une chaîne qui repasse en boucle les mêmes images est reconnectée, un fournisseur qui refuse sans arrêt est laissé tranquille\n- Zapping plus rapide, beaucoup moins de gels sur le direct\n- Son décalé recalé, plus de blocage sur les petites box (Freebox Pop, Fire TV)\n- Image figée rattrapée toute seule, abonnement refusé jamais pris en secours\n- Mises à jour : ton navigateur ou Downloader (muvixa.app/maj) les télécharge",
+  "versionCode": 4506,
+  "versionName": "4.20.2",
+  "notes": "- Profils : « Qui regarde ? » se choisit à la télécommande, plus besoin de souris\n- Profil protégé : son code est demandé à chaque ouverture de l'appli\n- Pays masqués : ils restent masqués quand tu ajoutes une nouvelle source",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.1-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.1-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.2-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.2-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "d05b852bae2bcbe5ee9e139e4d44536609fecc1d828b5b34d3e815c6e58e7ed7",
-    "armeabi-v7a": "57b4db182750863677e2ffe637038750a5f7c6d7bd6387beceefea60b5b2f475"
+    "arm64-v8a": "393e2c7c9c18e3347411b13ff486ef0cdae817c3dd22a1a6b5efe1400a26bebf",
+    "armeabi-v7a": "99687174960e2ba4c96ad1496fdab41614051fe96c0cd039508c437a588788ff"
   }
 }

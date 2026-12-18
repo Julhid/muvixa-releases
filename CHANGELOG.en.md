@@ -62,6 +62,12 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 
 - 7-day guide (stored on the device beyond 36 h), free guides by country (open-epg.com) as a complement, “Where to record” chosen from My account. Files: [apk/dev/4.21-dev.2](apk/dev/4.21-dev.2/README.md).
 
+## 4.20.2 – 2026-12-18
+
+- Profiles: the "Who's watching?" screen works with the remote (some TVs needed a mouse)
+- Profiles: a profile protected by a code asks for it at every launch, even if it was already the current profile
+- Hidden countries: they stay hidden in a newly added source, without waiting for its first refresh
+
 ## 4.20.1 – 2026-12-14
 
 - Live: a channel whose server keeps sending the same pictures in a loop is dropped after 20 s and reopened
