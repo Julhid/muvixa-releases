@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.8 – 2026-12-18 (separate app)
+
+- FTP shares: the next video starts after a first one, without restarting MUVIXA (NAS connection released at once). Files: [apk/dev/4.22.8](apk/dev/4.22.8/README.md).
+
 ## MUVIXA Test 4.22.7 – 2026-12-18 (separate app)
 
 - SMB shares: old NAS that only speak SMB1 accepted as a fallback, on the home network only, videos read by MUVIXA. Files: [apk/dev/4.22.7](apk/dev/4.22.7/README.md).
