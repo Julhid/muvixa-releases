@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.9 – 2026-12-18 (separate app)
+
+- Left menu (TV and tablet): Network shares and Favourites icons you can add in the settings, off by default. Files: [apk/dev/4.22.9](apk/dev/4.22.9/README.md).
+
 ## MUVIXA Test 4.22.8 – 2026-12-18 (separate app)
 
 - FTP shares: the next video starts after a first one, without restarting MUVIXA (NAS connection released at once). Files: [apk/dev/4.22.8](apk/dev/4.22.8/README.md).

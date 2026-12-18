@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.9 – 2026-12-18 (appli à part)
+
+- Menu de gauche (TV et tablette) : icônes Partages réseau et Favoris à ajouter dans les réglages, absentes par défaut. Fichiers : [apk/dev/4.22.9](apk/dev/4.22.9/README.md).
+
 ## MUVIXA Test 4.22.8 – 2026-12-18 (appli à part)
 
 - Partages FTP : la vidéo suivante se lance après une première vidéo, sans avoir à relancer MUVIXA (connexion au NAS libérée tout de suite). Fichiers : [apk/dev/4.22.8](apk/dev/4.22.8/README.md).
