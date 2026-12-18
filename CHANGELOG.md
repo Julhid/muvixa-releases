@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.5 – 2026-12-18 (appli à part)
+
+- Guide : badges Direct, Inédit, 1re diffusion et Rediffusion, titre de l'épisode et genre, titres nettoyés (ᴸᶦᵛᵉ, « Live: », « Série - S02E05 »), « Aperçu du guide » avant de l'enregistrer. Fichiers : [apk/dev/4.22.5](apk/dev/4.22.5/README.md).
+
 ## MUVIXA Test 4.22.4 – 2026-12-18 (appli à part)
 
 - Partages réseau : « Ajouter ce dossier aux partages » depuis un dossier ouvert, qui s'ouvre ensuite directement (même serveur, mêmes identifiants). Fichiers : [apk/dev/4.22.4](apk/dev/4.22.4/README.md).

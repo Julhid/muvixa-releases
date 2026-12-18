@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.5 – 2026-12-18 (separate app)
+
+- Guide: Live, New, Premiere and Rerun badges, episode title and genre, tidied titles (ᴸᶦᵛᵉ, "Live:", "Show - S02E05"), "Preview the guide" before saving it. Files: [apk/dev/4.22.5](apk/dev/4.22.5/README.md).
+
 ## MUVIXA Test 4.22.4 – 2026-12-18 (separate app)
 
 - Network shares: "Add this folder to shares" from an open folder, which then opens directly (same server, same credentials). Files: [apk/dev/4.22.4](apk/dev/4.22.4/README.md).
