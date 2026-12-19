@@ -1,13 +1,13 @@
 {
-  "versionCode": 4563,
-  "versionName": "Test 4.22.17",
-  "notes": "- Médiathèque du NAS : « Corriger la fiche » quand une affiche ne correspond pas (appui long sur l'affiche)\n- Le choix est gardé, même après « Actualiser »",
+  "versionCode": 4564,
+  "versionName": "Test 4.22.18",
+  "notes": "- Profils masqués : un profil protégé par un code peut disparaître de « Qui regarde ? » ; « Saisir un code » pour y entrer\n- Médiathèque du NAS : « Corriger la fiche » (appui long sur l'affiche)",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.17/test/MUVIXA-Test-4.22.17-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.17/test/MUVIXA-Test-4.22.17-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.18/test/MUVIXA-Test-4.22.18-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.18/test/MUVIXA-Test-4.22.18-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "35137f352a6c3795711a9e70b06f5680a7b719b9b68f47a3b15ee3cdfe7c883c",
-    "armeabi-v7a": "2e660028bfeb2405a3163e6604c2f2b80c23182fdf05b491397c04a3fde2daa1"
+    "arm64-v8a": "168e0916f20e6318dc9e9858a9d3a8a3503c5c1eb6dbe23c214a05ae704ef7a2",
+    "armeabi-v7a": "2b3c086d9c3bdbce821064bd25af12719958fe3e328afd5c223dca9b295f914d"
   }
 }

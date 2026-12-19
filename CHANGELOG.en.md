@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.18 – 2026-12-19 (separate app)
+
+- Hidden profiles: a code-protected profile can disappear from "Who's watching?"; "Enter a code" to open it. Files: [apk/dev/4.22.18](apk/dev/4.22.18/README.md).
+
 ## MUVIXA Test 4.22.17 – 2026-12-19 (separate app)
 
 - NAS media library: "Fix the details" when a poster is wrong (long-press the poster, or a button on a series page). Files: [apk/dev/4.22.17](apk/dev/4.22.17/README.md).
