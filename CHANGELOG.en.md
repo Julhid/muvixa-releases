@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.16 – 2026-12-19 (separate app)
+
+- MUVIXA Test offers its updates in the app again, as before. Files: [apk/dev/4.22.16](apk/dev/4.22.16/README.md).
+
 ## MUVIXA Test 4.22.15 – 2026-12-19 (separate app)
 
 - No more Dev channel: new features are tried only in MUVIXA Test. Automatic problem reports stay on by default in MUVIXA Test (off by default in MUVIXA). Files: [apk/dev/4.22.15](apk/dev/4.22.15/README.md).

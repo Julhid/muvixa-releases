@@ -1,0 +1,13 @@
+{
+  "versionCode": 4562,
+  "versionName": "Test 4.22.16",
+  "notes": "- MUVIXA Test te propose de nouveau ses mises à jour dans l'appli\n- Plus de canal Dev : deux applis, MUVIXA et MUVIXA Test\n- Médiathèque du NAS : films et séries reconnus, avec affiches",
+  "apk": {
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.16/test/MUVIXA-Test-4.22.16-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.16/test/MUVIXA-Test-4.22.16-armeabi-v7a.apk"
+  },
+  "sha256": {
+    "arm64-v8a": "b0b75e233e456cdefdd2dc0c6483496694eeee7ac4f403d7893de0332be153d0",
+    "armeabi-v7a": "376c91dea0a6ff4808d22fe045d762de137ed958926c25b2520f669b8d55199e"
+  }
+}
