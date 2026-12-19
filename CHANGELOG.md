@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.14 – 2026-12-19 (appli à part)
+
+- Médiathèque du NAS : films et séries d'un partage réseau reconnus d'après leurs noms, avec affiches, résumés et saisons. Fichiers : [apk/dev/4.22.14](apk/dev/4.22.14/README.md).
+
 ## MUVIXA Test 4.22.13 – 2026-12-18 (appli à part)
 
 - Partages réseau : à la fin d'une vidéo, la suivante du dossier s'enchaîne (réglage « Épisode suivant automatique »). Fichiers : [apk/dev/4.22.13](apk/dev/4.22.13/README.md).

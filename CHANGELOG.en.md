@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.14 – 2026-12-19 (separate app)
+
+- NAS media library: movies and series on a network share recognised from their names, with posters, synopses and seasons. Files: [apk/dev/4.22.14](apk/dev/4.22.14/README.md).
+
 ## MUVIXA Test 4.22.13 – 2026-12-18 (separate app)
 
 - Network shares: when a video ends, the next one in the folder starts ("Auto-play next episode" setting). Files: [apk/dev/4.22.13](apk/dev/4.22.13/README.md).
