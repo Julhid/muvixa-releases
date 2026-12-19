@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.20 – 2026-12-19 (separate app)
+
+- Profiles hidden by default on all devices, including new ones, with per-device exceptions. Files: [apk/dev/4.22.20](apk/dev/4.22.20/README.md).
+
 ## MUVIXA Test 4.22.19 – 2026-12-19 (separate app)
 
 - Hidden profiles per device, also from your account on muvixa.app. Files: [apk/dev/4.22.19](apk/dev/4.22.19/README.md).
