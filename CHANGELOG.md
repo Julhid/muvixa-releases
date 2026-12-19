@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.15 – 2026-12-19 (appli à part)
+
+- Plus de canal Dev : les nouveautés s'essaient uniquement dans MUVIXA Test. Les rapports de problèmes automatiques restent activés par défaut dans MUVIXA Test (désactivés par défaut dans MUVIXA). Fichiers : [apk/dev/4.22.15](apk/dev/4.22.15/README.md).
+
 ## MUVIXA Test 4.22.14 – 2026-12-19 (appli à part)
 
 - Médiathèque du NAS : films et séries d'un partage réseau reconnus d'après leurs noms, avec affiches, résumés et saisons. Fichiers : [apk/dev/4.22.14](apk/dev/4.22.14/README.md).

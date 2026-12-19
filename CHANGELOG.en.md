@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.15 – 2026-12-19 (separate app)
+
+- No more Dev channel: new features are tried only in MUVIXA Test. Automatic problem reports stay on by default in MUVIXA Test (off by default in MUVIXA). Files: [apk/dev/4.22.15](apk/dev/4.22.15/README.md).
+
 ## MUVIXA Test 4.22.14 – 2026-12-19 (separate app)
 
 - NAS media library: movies and series on a network share recognised from their names, with posters, synopses and seasons. Files: [apk/dev/4.22.14](apk/dev/4.22.14/README.md).
