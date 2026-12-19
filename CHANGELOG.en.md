@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.22 – 2026-12-19 (separate app)
+
+- SMB shares on old boxes: connection accepted when the server doesn't support NTLMv2. Files: [apk/dev/4.22.22](apk/dev/4.22.22/README.md).
+
 ## MUVIXA Test 4.22.21 – 2026-12-19 (separate app)
 
 - "Quit" honours "Confirm before quitting"; SMB shares on old servers via port 139; scrollable add-share window. Files: [apk/dev/4.22.21](apk/dev/4.22.21/README.md).

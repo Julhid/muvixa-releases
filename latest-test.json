@@ -1,13 +1,13 @@
 {
-  "versionCode": 4567,
-  "versionName": "Test 4.22.21",
-  "notes": "- « Quitter » du menu : demande « Quitter MUVIXA ? » quand « Confirmer avant de quitter » est coché\n- Partages SMB : les vieux serveurs (box, anciens NAS) joignables aussi par le port 139\n- Ajout d'un partage : la fenêtre défile, « Tester et enregistrer » toujours accessible",
+  "versionCode": 4568,
+  "versionName": "Test 4.22.22",
+  "notes": "- Partages SMB des vieux serveurs (box, anciens NAS) : connexion acceptée quand le serveur ne connaît pas NTLMv2\n- « Quitter » du menu : demande « Quitter MUVIXA ? » quand « Confirmer avant de quitter » est coché",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.21/test/MUVIXA-Test-4.22.21-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.21/test/MUVIXA-Test-4.22.21-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.22/test/MUVIXA-Test-4.22.22-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.22/test/MUVIXA-Test-4.22.22-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "80f32cd1fb54e66dc41846cb3c7414d277adddd63de8eee9de2943d18128db6b",
-    "armeabi-v7a": "17b2aa767696167504cf5089589d98032529ca34c8b8ca9794c6b25291ff885c"
+    "arm64-v8a": "ed281529d3585703e10c404a270668571138f1ff489d3b652269a1ffe3c8b504",
+    "armeabi-v7a": "550dc90c7cd8b0e6991d24eef11115db8f78bd53423774ffa7ae9709bb3a5879"
   }
 }

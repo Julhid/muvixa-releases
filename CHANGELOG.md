@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.22 – 2026-12-19 (appli à part)
+
+- Partages SMB des vieilles box : connexion acceptée quand le serveur ne connaît pas NTLMv2. Fichiers : [apk/dev/4.22.22](apk/dev/4.22.22/README.md).
+
 ## MUVIXA Test 4.22.21 – 2026-12-19 (appli à part)
 
 - « Quitter » respecte « Confirmer avant de quitter » ; partages SMB des vieux serveurs par le port 139 ; fenêtre d'ajout de partage défilante. Fichiers : [apk/dev/4.22.21](apk/dev/4.22.21/README.md).
