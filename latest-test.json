@@ -1,13 +1,13 @@
 {
-  "versionCode": 4564,
-  "versionName": "Test 4.22.18",
-  "notes": "- Profils masqués : un profil protégé par un code peut disparaître de « Qui regarde ? » ; « Saisir un code » pour y entrer\n- Médiathèque du NAS : « Corriger la fiche » (appui long sur l'affiche)",
+  "versionCode": 4565,
+  "versionName": "Test 4.22.19",
+  "notes": "- Profils masqués appareil par appareil : dans l'appli (Plus › Profils) ou depuis l'espace client sur muvixa.app\n- Médiathèque du NAS : « Corriger la fiche » (appui long sur l'affiche)",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.18/test/MUVIXA-Test-4.22.18-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.18/test/MUVIXA-Test-4.22.18-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.19/test/MUVIXA-Test-4.22.19-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.19/test/MUVIXA-Test-4.22.19-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "168e0916f20e6318dc9e9858a9d3a8a3503c5c1eb6dbe23c214a05ae704ef7a2",
-    "armeabi-v7a": "2b3c086d9c3bdbce821064bd25af12719958fe3e328afd5c223dca9b295f914d"
+    "arm64-v8a": "4c738afe46f022d3044a93d7c80376e0ee845f7769977077cc47c249488b042c",
+    "armeabi-v7a": "2701283260231d6385e588af57e7c72b46664dab7d600ef1e7ac5c482b648c0c"
   }
 }

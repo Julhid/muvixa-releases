@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.19 – 2026-12-19 (appli à part)
+
+- Profils masqués appareil par appareil, aussi depuis l'espace client sur muvixa.app. Fichiers : [apk/dev/4.22.19](apk/dev/4.22.19/README.md).
+
 ## MUVIXA Test 4.22.18 – 2026-12-19 (appli à part)
 
 - Profils masqués : un profil protégé par un code peut disparaître de « Qui regarde ? » ; « Saisir un code » pour y entrer. Fichiers : [apk/dev/4.22.18](apk/dev/4.22.18/README.md).
