@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.17 – 2026-12-19 (appli à part)
+
+- Médiathèque du NAS : « Corriger la fiche » quand une affiche ne correspond pas (appui long sur l'affiche, ou bouton sur la page d'une série). Fichiers : [apk/dev/4.22.17](apk/dev/4.22.17/README.md).
+
 ## MUVIXA Test 4.22.16 – 2026-12-19 (appli à part)
 
 - MUVIXA Test propose de nouveau ses mises à jour dans l'appli, comme avant. Fichiers : [apk/dev/4.22.16](apk/dev/4.22.16/README.md).
