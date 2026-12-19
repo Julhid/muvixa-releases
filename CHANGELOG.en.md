@@ -110,6 +110,15 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 
 - 7-day guide (stored on the device beyond 36 h), free guides by country (open-epg.com) as a complement, “Where to record” chosen from My account. Files: [apk/dev/4.21-dev.2](apk/dev/4.21-dev.2/README.md).
 
+## 4.20.7 – 2026-12-19
+
+- Network shares: when a video ends, the next one in the folder starts on its own ("Auto-play next episode" setting)
+
+## 4.20.6 – 2026-12-18
+
+- Zapping: an unavailable channel shows a small banner instead of the big window, and CH+ / CH− keep changing channels (also from the "Playback failed" window)
+- Leaving a video returns to the folder or details page instead of Home, even when Android recreated the screen during playback
+
 ## 4.20.5 – 2026-12-18
 
 - FTP network shares: leaving a video now releases the NAS connection at once; the next video no longer fails with "server unreachable" (error 421) until the app is restarted, and a busy NAS is retried a few times

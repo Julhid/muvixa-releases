@@ -1,6 +1,6 @@
 # MUVIXA Test 4.22.6 — vidéos des partages FTP à nouveau lues
 
-Aperçu de la 4.22, **uniquement sous forme de « MUVIXA Test »** : une appli à part, avec son nom, son icône « TEST » et ses propres données. Elle s'installe **à côté** de ta MUVIXA habituelle, sans jamais la remplacer ni la modifier, et remplace la MUVIXA Test que tu as peut-être déjà. La version stable est la 4.20.5.
+Aperçu de la 4.22, **uniquement sous forme de « MUVIXA Test »** : une appli à part, avec son nom, son icône « TEST » et ses propres données. Elle s'installe **à côté** de ta MUVIXA habituelle, sans jamais la remplacer ni la modifier, et remplace la MUVIXA Test que tu as peut-être déjà. La version stable est la 4.20.7.
 
 La 4.22.6 contient toute la [4.22.5](../4.22.5/README.md) (guide plus riche, partages réseau, et toute la 4.22), plus la correction ci-dessous.
 

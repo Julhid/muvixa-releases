@@ -1,15 +1,15 @@
 {
-  "versionCode": 4509,
-  "versionName": "4.20.5",
-  "notes": "- Partages réseau FTP : après une première vidéo, la suivante se lance sans avoir à relancer MUVIXA\n- Lecture longue sur petite box (Freebox Pop…) : MUVIXA surveille la mémoire et relance le lecteur avant qu'Android ne ferme l'appli",
+  "versionCode": 4511,
+  "versionName": "4.20.7",
+  "notes": "- Zapping : une chaîne indisponible n'arrête plus le zapping, CH+ / CH− continuent de changer de chaîne\n- En quittant une vidéo, retour au dossier ou à la fiche au lieu de l'accueil\n- Partages réseau : la vidéo suivante du dossier s'enchaîne toute seule",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.5-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.5-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.7-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.7-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": [],
   "sha256": {
-    "arm64-v8a": "3b01fe7ec813e9a86c0459637bfa3d37abd20be07b254fd96e8a8232e3938922",
-    "armeabi-v7a": "a63c768c608131435c41b1ba04215f7f51b2cb82d214c56dc3b00d34538d1d37"
+    "arm64-v8a": "6a1341e9687a00b2f8e9aba112a6c486027e23d6546457f4466d171d9d6cffa1",
+    "armeabi-v7a": "fa0cba04b1ec2cfe2f79a0d6c8fd5e3ee448a1a02a98f1371e37024301148cb5"
   }
 }

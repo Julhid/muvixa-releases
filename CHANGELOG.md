@@ -110,6 +110,15 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 
 - Guide sur 7 jours (rangé sur le stockage au-delà de 36 h), guides gratuits par pays (open-epg.com) en complément, « Où enregistrer » choisi depuis Mon espace. Fichiers : [apk/dev/4.21-dev.2](apk/dev/4.21-dev.2/README.md).
 
+## 4.20.7 – 2026-12-19
+
+- Partages réseau : à la fin d'une vidéo, la suivante du dossier se lance toute seule (réglage « Épisode suivant automatique »)
+
+## 4.20.6 – 2026-12-18
+
+- Zapping : une chaîne indisponible affiche un petit bandeau au lieu de la grande fenêtre, et CH+ / CH− continuent de changer de chaîne (aussi depuis la fenêtre « Lecture impossible »)
+- En quittant une vidéo, retour au dossier ou à la fiche au lieu de l'accueil, même quand Android a recréé l'écran pendant la lecture
+
 ## 4.20.5 – 2026-12-18
 
 - Partages réseau FTP : en quittant une vidéo, la connexion au NAS est libérée tout de suite ; la vidéo suivante ne tombe plus sur « serveur injoignable » (erreur 421) jusqu'à relancer l'appli, et un NAS encore occupé est réessayé quelques fois
