@@ -29,7 +29,7 @@ Résultat sur les 2 APK : signature vérifiée (même certificat que toutes les 
 
 | Changement | Ce qui change |
 |---|---|
-| **Plus de canal Dev** | Il n'y a plus que deux applis : MUVIXA (Google Play, ou l'APK du site) et MUVIXA Test. Le choix « Canal » disparaît des réglages de mise à jour ; MUVIXA Test continue de se mettre à jour vers les nouvelles versions de test. |
+| **Plus de canal Dev** | Il n'y a plus que deux applis : MUVIXA (Google Play, ou l'APK du site) et MUVIXA Test. Le choix « Canal » disparaît des réglages de mise à jour. Comme avant, chaque nouvelle MUVIXA Test se télécharge sur cette page et s'installe par-dessus la précédente. |
 | **Rapports automatiques** | Dans MUVIXA Test, l'envoi automatique d'un rapport anonyme après un plantage ou une appli figée reste activé par défaut (il se coupe dans Réglages › Diagnostic). Dans MUVIXA, il est désormais désactivé par défaut. Si tu avais déjà choisi, ton choix est gardé. |
 | **À propos** | Le texte sur les mises à jour ne parle plus du canal Dev. |
 
