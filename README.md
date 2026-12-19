@@ -225,13 +225,11 @@ Sur [muvixa.app](https://muvixa.app/go/github-site), Mon compte › Réglages de
 ### Mises à jour
 MUVIXA vérifie toute seule s'il existe une nouvelle version et te prévient. Le fichier s'ouvre dans ton navigateur ; sur une box sans navigateur, ouvre l'appli **Downloader** et tape `muvixa.app/maj`. La nouvelle version s'installe par-dessus l'ancienne, sans perdre tes réglages. Depuis la 4.20, MUVIXA n'installe plus les mises à jour elle-même : Play Protect ne la bloque plus.
 
-Deux canaux au choix (Plus › Mises à jour) :
-- **Stable** (par défaut) : les versions testées, conseillées au quotidien.
-- **Dev (essais)** : les nouveautés en avant-première, pour les testeurs. Elles peuvent avoir des défauts : merci de les signaler ! En ce moment : la 4.20.7, comme la version stable (la prochaine candidate viendra plus tard).
+Deux applis, pas plus :
+- **MUVIXA**, l'appli officielle : celle de tous les jours. Bientôt sur le **Google Play Store** (validation de Google en cours), où elle se mettra à jour toute seule ; en attendant, et pour les appareils sans Play Store (box et TV sans Google, Fire TV…), son APK est sur cette page.
+- **MUVIXA Test**, pour les curieux : les nouveautés en avant-première, dans une appli à part qui s'installe à côté de MUVIXA sans la toucher, avec son icône « TEST » et ses propres réglages. Elle peut avoir des défauts : merci de les signaler ! En ce moment : [4.22.14](apk/dev/4.22.14/README.md).
 
-Pour les curieux : **MUVIXA Test 4.21**, un aperçu de la prochaine version sous forme d'une appli à part, qui s'installe à côté de MUVIXA sans la toucher ([4.22.14](apk/dev/4.22.14/README.md)).
-
-Installée depuis le **Google Play Store**, MUVIXA est mise à jour par Google : pas de choix de canal (les testeurs Google Play reçoivent certaines versions d'essai, pas toutes). Pour savoir quelle version tu as : Plus › À propos & soutien. Pour les versions d'essai, il faut l'APK de cette page (désinstalle d'abord la version Play Store : la synchronisation garde tes sources et favoris).
+Pour savoir quelle version tu as : Plus › À propos & soutien.
 
 ## Premiers pas
 

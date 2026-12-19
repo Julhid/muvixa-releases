@@ -228,13 +228,11 @@ On [muvixa.app](https://muvixa.app/go/github-site-en), My account › My devices
 ### Updates
 MUVIXA checks for new versions on its own and lets you know. The file opens in your browser; on a box without a browser, open the **Downloader** app and type `muvixa.app/maj`. The new version installs over the old one without losing your settings. Since 4.20, MUVIXA no longer installs updates itself, so Play Protect no longer blocks it.
 
-Two channels to choose from (More › Updates):
-- **Stable** (default): tested versions, recommended for everyday use.
-- **Dev (preview)**: new features first, for testers. They may have bugs: please report them! Right now: 4.20.7, the same as the stable version (the next candidate will come later).
+Just two apps:
+- **MUVIXA**, the official app, for every day. Coming soon to the **Google Play Store** (Google's review in progress), where it will update itself; until then, and for devices without the Play Store (boxes and TVs without Google, Fire TV…), its APK is on this page.
+- **MUVIXA Test**, for the curious: new features first, in a separate app that installs next to MUVIXA without touching it, with its own "TEST" icon and settings. It may have bugs: please report them! Right now: [4.22.14](apk/dev/4.22.14/README.md).
 
-For the curious: **MUVIXA Test 4.21**, a preview of the next version as a separate app that installs next to MUVIXA without touching it ([4.22.14](apk/dev/4.22.14/README.md)).
-
-Installed from the **Google Play Store**, MUVIXA is updated by Google: there is no channel choice (Google Play testers get some preview versions, not all of them). To see which version you have: More › About & support. For preview versions, use the APK from this page (uninstall the Play Store version first: sync keeps your sources and favourites).
+To see which version you have: More › About & support.
 
 ## Getting started
 
