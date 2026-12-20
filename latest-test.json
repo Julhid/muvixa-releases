@@ -1,13 +1,13 @@
 {
-  "versionCode": 4570,
-  "versionName": "Test 4.22.24",
-  "notes": "- Vieux serveurs SMB1 : utilisés seulement après ton accord (« Oui, c'est mon appareil »)\n- Premier lancement : choix entre l'accueil complet et l'accueil simple, en grand\n- Ouvertures et plantages mieux comptés pour suivre la stabilité",
+  "versionCode": 4571,
+  "versionName": "Test 4.22.25",
+  "notes": "- Serveurs multimédias DLNA de la maison (box, NAS, PC) dans les partages réseau\n- Chaîne 4K trop lourde pour l'appareil : une autre qualité est ouverte tout de suite\n- Image absente avec ExoPlayer : VLC relit la chaîne autrement au lieu d'attendre 20 s",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.24/test/MUVIXA-Test-4.22.24-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.24/test/MUVIXA-Test-4.22.24-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.25/test/MUVIXA-Test-4.22.25-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.25/test/MUVIXA-Test-4.22.25-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "93792d09b79ac8b3bad466646404bcd548a41231fd226517a1a5f72c882a8ff1",
-    "armeabi-v7a": "14f2254d05934428cc9f59b500843e0ca5c7df555582fabc7a63a67499425815"
+    "arm64-v8a": "d08aa1f12cc5f2e5f5851e5cf1b41de36b350f246d4a4fff85c2f53d691dcb3c",
+    "armeabi-v7a": "421ace18f594a84bea125e7ff1f8988d514f926dcdd0c28dfe513790c777e1cf"
   }
 }
