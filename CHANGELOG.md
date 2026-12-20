@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.26 – 2026-12-20 (appli à part)
+
+- Guide TV dans Mon compte sur muvixa.app, « Regarder » sur la TV choisie (seule elle ouvre la chaîne) ; chaîne retrouvée par son nom si la TV ne l'a pas sous le même identifiant. Fichiers : [apk/dev/4.22.26](apk/dev/4.22.26/README.md).
+
 ## MUVIXA Test 4.22.25 – 2026-12-20 (appli à part)
 
 - Serveurs multimédias DLNA dans les partages réseau ; chaîne 4K trop lourde pour l'appareil : autre qualité tout de suite ; image absente avec ExoPlayer : VLC relit la chaîne autrement après 10 s. Fichiers : [apk/dev/4.22.25](apk/dev/4.22.25/README.md).

@@ -1,13 +1,13 @@
 {
-  "versionCode": 4571,
-  "versionName": "Test 4.22.25",
-  "notes": "- Serveurs multimédias DLNA de la maison (box, NAS, PC) dans les partages réseau\n- Chaîne 4K trop lourde pour l'appareil : une autre qualité est ouverte tout de suite\n- Image absente avec ExoPlayer : VLC relit la chaîne autrement au lieu d'attendre 20 s",
+  "versionCode": 4572,
+  "versionName": "Test 4.22.26",
+  "notes": "- Guide TV dans Mon compte sur muvixa.app : « Regarder » ouvre la chaîne sur la TV choisie\n- Serveurs multimédias DLNA dans les partages réseau\n- Chaînes 4K trop lourdes et image absente : passage plus rapide à ce qui marche",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.25/test/MUVIXA-Test-4.22.25-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.25/test/MUVIXA-Test-4.22.25-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.26/test/MUVIXA-Test-4.22.26-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.26/test/MUVIXA-Test-4.22.26-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "d08aa1f12cc5f2e5f5851e5cf1b41de36b350f246d4a4fff85c2f53d691dcb3c",
-    "armeabi-v7a": "421ace18f594a84bea125e7ff1f8988d514f926dcdd0c28dfe513790c777e1cf"
+    "arm64-v8a": "c26190c6908f8641f202cd9c5931a404214ed38152fa47eaaa1d73f7ad7fc71e",
+    "armeabi-v7a": "37e093b4cf6555a868927d4de16203273f085247196c07f53ae8ec9ce883224b"
   }
 }

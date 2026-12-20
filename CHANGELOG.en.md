@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.26 – 2026-12-20 (separate app)
+
+- TV guide in My account on muvixa.app, “Watch” on the chosen TV (only that one opens the channel); channel found by its name if the TV doesn't have it under the same id. Files: [apk/dev/4.22.26](apk/dev/4.22.26/README.md).
+
 ## MUVIXA Test 4.22.25 – 2026-12-20 (separate app)
 
 - DLNA media servers in network shares; 4K channel too heavy for the device: another quality right away; no picture with ExoPlayer: VLC reopens the channel differently after 10 s. Files: [apk/dev/4.22.25](apk/dev/4.22.25/README.md).
