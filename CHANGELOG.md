@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.27 – 2026-12-20 (appli à part)
+
+- Rapidité : accueil sans attendre une liste lente, adresse retenue adaptée au fournisseur, lecteur neuf là où le gardé est plus lent, chaîne suivante prête plus tôt, moins de blocages à l'image, tri des films non refait pour un simple changement d'ordre, actualisation qui continue en quittant Sources. Fichiers : [apk/dev/4.22.27](apk/dev/4.22.27/README.md).
+
 ## MUVIXA Test 4.22.26 – 2026-12-20 (appli à part)
 
 - Guide TV dans Mon compte sur muvixa.app, « Regarder » sur la TV choisie (seule elle ouvre la chaîne) ; chaîne retrouvée par son nom si la TV ne l'a pas sous le même identifiant. Fichiers : [apk/dev/4.22.26](apk/dev/4.22.26/README.md).

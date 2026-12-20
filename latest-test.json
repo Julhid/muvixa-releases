@@ -1,13 +1,13 @@
 {
-  "versionCode": 4572,
-  "versionName": "Test 4.22.26",
-  "notes": "- Guide TV dans Mon compte sur muvixa.app : « Regarder » ouvre la chaîne sur la TV choisie\n- Serveurs multimédias DLNA dans les partages réseau\n- Chaînes 4K trop lourdes et image absente : passage plus rapide à ce qui marche",
+  "versionCode": 4573,
+  "versionName": "Test 4.22.27",
+  "notes": "- Accueil plus tôt quand une liste est lente à lire\n- Zapping : chaîne suivante prête plus tôt, adresse retenue mieux utilisée\n- Une liste qu'on actualise continue même en quittant l'écran Sources",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.26/test/MUVIXA-Test-4.22.26-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.26/test/MUVIXA-Test-4.22.26-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.27/test/MUVIXA-Test-4.22.27-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.27/test/MUVIXA-Test-4.22.27-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "c26190c6908f8641f202cd9c5931a404214ed38152fa47eaaa1d73f7ad7fc71e",
-    "armeabi-v7a": "37e093b4cf6555a868927d4de16203273f085247196c07f53ae8ec9ce883224b"
+    "arm64-v8a": "b0fae00c10edd65a2b5e791941e4e49fd5e117cde62d97d656d0a677023448f6",
+    "armeabi-v7a": "ed2a873568026493a0146477303f62dc710c2c29c3cee18e4fa4d816502982e8"
   }
 }
