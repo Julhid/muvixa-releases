@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.24 – 2026-12-20 (separate app)
+
+- Old SMB1 servers only after consent; home screen choice (full or simple) at first launch; opens and crashes counted properly. Files: [apk/dev/4.22.24](apk/dev/4.22.24/README.md).
+
 ## MUVIXA Test 4.22.23 – 2026-12-20 (separate app)
 
 - Live programme names shown right at startup, and for every channel on small boxes. Files: [apk/dev/4.22.23](apk/dev/4.22.23/README.md).

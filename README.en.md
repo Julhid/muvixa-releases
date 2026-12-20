@@ -230,7 +230,7 @@ MUVIXA checks for new versions on its own and lets you know. The file opens in y
 
 Just two apps:
 - **MUVIXA**, the official app, for every day. Coming soon to the **Google Play Store** (Google's review in progress), where it will update itself; until then, and for devices without the Play Store (boxes and TVs without Google, Fire TV…), its APK is on this page.
-- **MUVIXA Test**, for the curious: new features first, in a separate app that installs next to MUVIXA without touching it, with its own "TEST" icon and settings. It may have bugs: please report them! Right now: [4.22.23](apk/dev/4.22.23/README.md).
+- **MUVIXA Test**, for the curious: new features first, in a separate app that installs next to MUVIXA without touching it, with its own "TEST" icon and settings. It may have bugs: please report them! Right now: [4.22.24](apk/dev/4.22.24/README.md).
 
 To see which version you have: More › About & support.
 

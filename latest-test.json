@@ -1,13 +1,13 @@
 {
-  "versionCode": 4569,
-  "versionName": "Test 4.22.23",
-  "notes": "- Émissions du direct affichées tout de suite à l'ouverture, sans attendre le chargement du guide\n- Petites box : les émissions s'affichent aussi pour les chaînes hors du guide réduit",
+  "versionCode": 4570,
+  "versionName": "Test 4.22.24",
+  "notes": "- Vieux serveurs SMB1 : utilisés seulement après ton accord (« Oui, c'est mon appareil »)\n- Premier lancement : choix entre l'accueil complet et l'accueil simple, en grand\n- Ouvertures et plantages mieux comptés pour suivre la stabilité",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.23/test/MUVIXA-Test-4.22.23-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.23/test/MUVIXA-Test-4.22.23-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.24/test/MUVIXA-Test-4.22.24-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.24/test/MUVIXA-Test-4.22.24-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "7de0e5d43941dbbbbb533b6929b369823b6956aa940a209511a39519baf3cb16",
-    "armeabi-v7a": "589550f7de31d950e0509c82398bfdf720e13b6661d87a37ad230347e2f277b4"
+    "arm64-v8a": "93792d09b79ac8b3bad466646404bcd548a41231fd226517a1a5f72c882a8ff1",
+    "armeabi-v7a": "14f2254d05934428cc9f59b500843e0ca5c7df555582fabc7a63a67499425815"
   }
 }

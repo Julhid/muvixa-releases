@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.24 – 2026-12-20 (appli à part)
+
+- Vieux serveurs SMB1 seulement après accord ; choix de l'accueil (complet ou simple) au premier lancement ; ouvertures et plantages mieux comptés. Fichiers : [apk/dev/4.22.24](apk/dev/4.22.24/README.md).
+
 ## MUVIXA Test 4.22.23 – 2026-12-20 (appli à part)
 
 - Émissions du direct affichées dès l'ouverture, et pour toutes les chaînes sur les petites box. Fichiers : [apk/dev/4.22.23](apk/dev/4.22.23/README.md).
