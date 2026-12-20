@@ -34,7 +34,7 @@ Résultat sur les 2 APK : signature vérifiée (même certificat que toutes les 
 | **Lecteur gardé ou neuf** | Le lecteur de la chaîne précédente est gardé pour aller plus vite, mais sur certains appareils il est plus lent qu'un neuf (Galaxy A14 : 1,3 s contre 1,1 s). Quand les mesures le montrent (8 zappings de chaque, 150 ms d'écart), MUVIXA prend un lecteur neuf à chaque chaîne. Le rapport détaille maintenant l'écart. |
 | **Chaîne suivante prête plus tôt** | Quand l'abonnement permet plusieurs connexions, la chaîne suivante se prépare 1,5 s après l'image, au lieu de 4 à 6 s après l'appui. En zappant vite, elle est enfin prête à temps. |
 | **Moins de blocages** | Les mesures du zapping ne sont plus lues ni écrites sur le disque au moment où l'image apparaît (affichage figé relevé 12 fois dans les rapports). |
-| **Films et séries** | Deux listes qui changent simplement de place ne relancent plus le tri de tous les films au démarrage, sauf si « un seul titre par film » est activé (Galaxy A14 : 5,7 s). |
+| **Films et séries** | Deux listes qui changent simplement de place ne relancent plus le tri de tous les films au démarrage, sauf si « Masquer les doublons » est activé (Galaxy A14 : 5,7 s). |
 | **Actualisation** | Une liste qu'on actualise depuis Sources continue si on quitte l'écran. Avant, elle s'arrêtait (65 s de téléchargement perdues sur une liste de 215 000 titres). |
 
 Tests automatiques : lecteur, base des films, mesures, envoi vers la TV et écrans principaux réussis.
