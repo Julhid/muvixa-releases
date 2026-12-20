@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.23 – 2026-12-20 (separate app)
+
+- Live programme names shown right at startup, and for every channel on small boxes. Files: [apk/dev/4.22.23](apk/dev/4.22.23/README.md).
+
 ## MUVIXA Test 4.22.22 – 2026-12-19 (separate app)
 
 - SMB shares on old boxes: connection accepted when the server doesn't support NTLMv2. Files: [apk/dev/4.22.22](apk/dev/4.22.22/README.md).

@@ -1,13 +1,13 @@
 {
-  "versionCode": 4568,
-  "versionName": "Test 4.22.22",
-  "notes": "- Partages SMB des vieux serveurs (box, anciens NAS) : connexion acceptée quand le serveur ne connaît pas NTLMv2\n- « Quitter » du menu : demande « Quitter MUVIXA ? » quand « Confirmer avant de quitter » est coché",
+  "versionCode": 4569,
+  "versionName": "Test 4.22.23",
+  "notes": "- Émissions du direct affichées tout de suite à l'ouverture, sans attendre le chargement du guide\n- Petites box : les émissions s'affichent aussi pour les chaînes hors du guide réduit",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.22/test/MUVIXA-Test-4.22.22-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.22/test/MUVIXA-Test-4.22.22-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.23/test/MUVIXA-Test-4.22.23-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.23/test/MUVIXA-Test-4.22.23-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "ed281529d3585703e10c404a270668571138f1ff489d3b652269a1ffe3c8b504",
-    "armeabi-v7a": "550dc90c7cd8b0e6991d24eef11115db8f78bd53423774ffa7ae9709bb3a5879"
+    "arm64-v8a": "7de0e5d43941dbbbbb533b6929b369823b6956aa940a209511a39519baf3cb16",
+    "armeabi-v7a": "589550f7de31d950e0509c82398bfdf720e13b6661d87a37ad230347e2f277b4"
   }
 }
