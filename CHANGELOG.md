@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.36 – 2026-12-21 (appli à part)
+
+- Refus du fournisseur (HTTP 410, 450 à 499) : plus d'essai inutile avec VLC, version suivante tout de suite ; message qui donne le code. Fichiers : [apk/dev/4.22.36](apk/dev/4.22.36/README.md).
+
 ## MUVIXA Test 4.22.35 – 2026-12-21 (appli à part)
 
 - Mémoire réservée à l'ouverture d'une chaîne en direct ramenée de 2 Mo à 128 Ko (zapping plus léger sur les petites box) ; essai de résistance simulé de 1 000 zappings. Fichiers : [apk/dev/4.22.35](apk/dev/4.22.35/README.md).

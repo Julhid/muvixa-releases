@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.36 – 2026-12-21 (separate app)
+
+- Provider refusals (HTTP 410, 450 to 499): no more pointless VLC attempt, next version at once; the message shows the code. Files: [apk/dev/4.22.36](apk/dev/4.22.36/README.md).
+
 ## MUVIXA Test 4.22.35 – 2026-12-21 (separate app)
 
 - Memory reserved when a live channel opens cut from 2 MB to 128 KB (lighter zapping on small boxes); simulated 1,000-zap endurance test. Files: [apk/dev/4.22.35](apk/dev/4.22.35/README.md).

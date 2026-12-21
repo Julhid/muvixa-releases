@@ -1,13 +1,13 @@
 {
-  "versionCode": 4581,
-  "versionName": "Test 4.22.35",
-  "notes": "- Zapping plus léger en mémoire sur les petites box\n- Et tout de la 4.22.34 : assistant de diagnostic, rapports plus complets, vieux NAS",
+  "versionCode": 4582,
+  "versionName": "Test 4.22.36",
+  "notes": "- Chaîne refusée par le fournisseur : version suivante tout de suite, sans essai inutile\n- Zapping plus léger en mémoire sur les petites box\n- Assistant de diagnostic après l'envoi d'un rapport",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.35/test/MUVIXA-Test-4.22.35-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.35/test/MUVIXA-Test-4.22.35-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.36/test/MUVIXA-Test-4.22.36-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.36/test/MUVIXA-Test-4.22.36-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "a4c522339fbe5b53be11e745761bc1d8cc061525238f238ae59b1934d5b4fc78",
-    "armeabi-v7a": "a4fe5252813b7127352a6b89020fb58908b60b4f43b339fac97ea01e858917c8"
+    "arm64-v8a": "a2dea3cff2b4fc0c9ce229d594fccc87f9afdeecc2e1500a7384206926bebae6",
+    "armeabi-v7a": "f1bb6a7c7d7ee299e8997e0fbbfc28e9d65887a909e54abdc562bffb702b8bb6"
   }
 }
