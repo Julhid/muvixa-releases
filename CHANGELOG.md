@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.34 – 2026-12-21 (appli à part)
+
+- Assistant de diagnostic après l'envoi d'un rapport ; rapports plus complets (zappings les plus lents détaillés, 90e centile, processeur, tâches de fond). Fichiers : [apk/dev/4.22.34](apk/dev/4.22.34/README.md).
+
 ## MUVIXA Test 4.22.33 – 2026-12-21 (appli à part)
 
 - Test d'écriture du NAS fidèle à un vrai enregistrement, noms simples pour les vieux serveurs SMB1 ; écran principal et lecteur plus recréés quand l'affichage change ; « Tout retirer » dans Continuer ; place manquante chiffrée pour les téléchargements. Fichiers : [apk/dev/4.22.33](apk/dev/4.22.33/README.md).

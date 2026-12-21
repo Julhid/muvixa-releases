@@ -1,13 +1,13 @@
 {
-  "versionCode": 4579,
-  "versionName": "Test 4.22.33",
-  "notes": "- Enregistrements sur les vieux NAS (test fidèle, noms simples si besoin)\n- Retour du lecteur plus fiable\n- « Tout retirer » dans Continuer\n- Place manquante chiffrée pour les téléchargements",
+  "versionCode": 4580,
+  "versionName": "Test 4.22.34",
+  "notes": "- Après l'envoi d'un rapport, MUVIXA dit ce qu'il a déjà repéré\n- Rapports plus complets (zappings lents, processeur)\n- Et tout de la 4.22.33 : vieux NAS, retour du lecteur, « Tout retirer »",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.33/test/MUVIXA-Test-4.22.33-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.33/test/MUVIXA-Test-4.22.33-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.34/test/MUVIXA-Test-4.22.34-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.34/test/MUVIXA-Test-4.22.34-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "3cd03a91eedaf01050ab0ef025a285b1526ef9fd6501016d05aafb41cf21468b",
-    "armeabi-v7a": "7203110f55470f751d5ae2ffc2de2bd063f5596ab095eb5b1bd00911eb854248"
+    "arm64-v8a": "f1f8aa3923f8560c462bf84b64cf80c05f0ea591daf7954883f57758a1110845",
+    "armeabi-v7a": "d41ba2c520b0b4cd2f73d883ee03c0c02711a73633b54d86f36239d50a968621"
   }
 }

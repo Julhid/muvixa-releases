@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.34 – 2026-12-21 (separate app)
+
+- Diagnostic assistant after sending a report; richer reports (slowest zaps detailed, 90th percentile, CPU, background tasks). Files: [apk/dev/4.22.34](apk/dev/4.22.34/README.md).
+
 ## MUVIXA Test 4.22.33 – 2026-12-21 (separate app)
 
 - NAS write test now matches a real recording, plain file names for old SMB1 servers; main screen and player no longer recreated when the display changes; “Remove all” in Continue; missing space shown in figures for downloads. Files: [apk/dev/4.22.33](apk/dev/4.22.33/README.md).
