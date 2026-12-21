@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.30 – 2026-12-21 (separate app)
+
+- Saved catalogues read twice as fast at startup; smoother Home (missing history titles no longer looked up every time); warning before deleting a synced source, with “Hide here only”; player crashes better described in the report. Files: [apk/dev/4.22.30](apk/dev/4.22.30/README.md).
+
 ## MUVIXA Test 4.22.29 – 2026-12-21 (separate app)
 
 - Turning the phone keeps the chosen category and search; Channels, Films, Series and TV guide filters in search; “Resume” can be removed and hidden on Home; the player's channel list no longer freezes on big catalogues; smart categories and channel versions faster at each refresh. Files: [apk/dev/4.22.29](apk/dev/4.22.29/README.md).

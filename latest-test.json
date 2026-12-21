@@ -1,13 +1,13 @@
 {
-  "versionCode": 4575,
-  "versionName": "Test 4.22.29",
-  "notes": "- Le téléphone tourné garde la catégorie choisie\n- Filtres dans la recherche\n- « Reprendre » retirable et masquable à l'accueil",
+  "versionCode": 4576,
+  "versionName": "Test 4.22.30",
+  "notes": "- Démarrage plus rapide sur les gros catalogues\n- Accueil plus fluide\n- Avertissement avant de supprimer une source synchronisée",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.29/test/MUVIXA-Test-4.22.29-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.29/test/MUVIXA-Test-4.22.29-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.30/test/MUVIXA-Test-4.22.30-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.30/test/MUVIXA-Test-4.22.30-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "90d896604059c11ef20cc8ae2d652ed647770c5a2294e78e56ebb6bb53fb238e",
-    "armeabi-v7a": "c936cb6ff19ddee0e03d4652b4b7895f7191932dd42f4793974ecaf1b4f0ab1f"
+    "arm64-v8a": "7055a581ac0b826a4ada5dd678858a20b7538286f99fa98036b4607a4a491024",
+    "armeabi-v7a": "fead75351cbb860a961de3abe0751bf8c0ac48d1c7e3a944fce0d73f64c188ad"
   }
 }
