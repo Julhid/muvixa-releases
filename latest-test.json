@@ -1,13 +1,13 @@
 {
-  "versionCode": 4573,
-  "versionName": "Test 4.22.27",
-  "notes": "- Accueil plus tôt quand une liste est lente à lire\n- Zapping : chaîne suivante prête plus tôt, adresse retenue mieux utilisée\n- Une liste qu'on actualise continue même en quittant l'écran Sources",
+  "versionCode": 4574,
+  "versionName": "Test 4.22.28",
+  "notes": "- Guide TV : plus de blocage sur les grosses listes\n- Démarrage plus léger sur les petites box\n- Vidéos des partages réseau : la suivante du dossier enchaîne",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.27/test/MUVIXA-Test-4.22.27-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.27/test/MUVIXA-Test-4.22.27-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.28/test/MUVIXA-Test-4.22.28-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.28/test/MUVIXA-Test-4.22.28-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "b0fae00c10edd65a2b5e791941e4e49fd5e117cde62d97d656d0a677023448f6",
-    "armeabi-v7a": "ed2a873568026493a0146477303f62dc710c2c29c3cee18e4fa4d816502982e8"
+    "arm64-v8a": "36ec9649206c1dcdc04c078bf39625ea11405da83e0b62a542b0b3db47b21b2f",
+    "armeabi-v7a": "5e7801b40e93117efb2162be38524d0677b7d89f62e95d2240b47834ece7d0e0"
   }
 }

@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.28 – 2026-12-21 (separate app)
+
+- Audit: TV guide no longer freezes on big lists, lighter startup (logo shown at once on small boxes), channels the device can't decode no longer counted against the provider, DLNA limited to the home network, next video of a network share found by re-reading the folder. Files: [apk/dev/4.22.28](apk/dev/4.22.28/README.md).
+
 ## MUVIXA Test 4.22.27 – 2026-12-20 (separate app)
 
 - Speed: home without waiting for a slow list, remembered stream address adapted to each provider, new player where the kept one is slower, next channel ready sooner, fewer freezes when the picture appears, films not re-sorted for a mere reorder, refresh keeps going after leaving Sources. Files: [apk/dev/4.22.27](apk/dev/4.22.27/README.md).
