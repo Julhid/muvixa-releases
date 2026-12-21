@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.33 – 2026-12-21 (separate app)
+
+- NAS write test now matches a real recording, plain file names for old SMB1 servers; main screen and player no longer recreated when the display changes; “Remove all” in Continue; missing space shown in figures for downloads. Files: [apk/dev/4.22.33](apk/dev/4.22.33/README.md).
+
 ## MUVIXA Test 4.22.32 – 2026-12-21 (separate app)
 
 - Server that only returns an error page during live TV: another attempt from the second time, instead of about ten seconds of frozen picture; the report no longer mistakes “Quit” or memory freed in the background for a crash. Files: [apk/dev/4.22.32](apk/dev/4.22.32/README.md).
