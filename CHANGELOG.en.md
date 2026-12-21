@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.32 – 2026-12-21 (separate app)
+
+- Server that only returns an error page during live TV: another attempt from the second time, instead of about ten seconds of frozen picture; the report no longer mistakes “Quit” or memory freed in the background for a crash. Files: [apk/dev/4.22.32](apk/dev/4.22.32/README.md).
+
 ## MUVIXA Test 4.22.31 – 2026-12-21 (separate app)
 
 - No more black screen at each channel start with automatic frame rate; recordings scheduled by hand (channel, day, start, end); sources sortable A to Z; recordings to a network share already added, nothing to retype. Files: [apk/dev/4.22.31](apk/dev/4.22.31/README.md).

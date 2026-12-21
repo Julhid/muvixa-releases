@@ -1,13 +1,13 @@
 {
-  "versionCode": 4577,
-  "versionName": "Test 4.22.31",
-  "notes": "- Plus d'écran noir à chaque lancement de chaîne (fréquence d'image automatique)\n- Enregistrement programmé à la main : chaîne, jour, début, fin\n- Sources triables de A à Z\n- Enregistrements sur un partage réseau déjà ajouté",
+  "versionCode": 4578,
+  "versionName": "Test 4.22.32",
+  "notes": "- Changement de source plus rapide quand le serveur refuse en plein direct\n- Rapport de diagnostic plus juste\n- Et tout de la 4.22.31 : plus d'écran noir à chaque chaîne, enregistrement à la main, tri des sources",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.31/test/MUVIXA-Test-4.22.31-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.31/test/MUVIXA-Test-4.22.31-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.32/test/MUVIXA-Test-4.22.32-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.32/test/MUVIXA-Test-4.22.32-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "20fbe446c5768eacbd0459bc1ad6a022e43c7e4f0abd3614be3beb7195a3f163",
-    "armeabi-v7a": "46b7ffc505deec0e4a02b7a0153b057e24102119b507b0abf48683c6635b3c97"
+    "arm64-v8a": "8a2b22cceaef0ab2e640d8df7eb5a59aec292b4aa15140a61c4350dcc9b0d9c9",
+    "armeabi-v7a": "9a49234595c9b2061013a4f955d563120a19e692ce6de238c5a52ada531f225c"
   }
 }

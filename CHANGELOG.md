@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.32 – 2026-12-21 (appli à part)
+
+- Serveur qui ne renvoie plus qu'une page d'erreur en plein direct : autre essai dès la deuxième fois, au lieu d'une dizaine de secondes d'image figée ; rapport qui ne confond plus « Quitter » ou la mémoire libérée en arrière-plan avec un plantage. Fichiers : [apk/dev/4.22.32](apk/dev/4.22.32/README.md).
+
 ## MUVIXA Test 4.22.31 – 2026-12-21 (appli à part)
 
 - Plus d'écran noir à chaque lancement de chaîne avec la fréquence d'image automatique ; enregistrement programmé à la main (chaîne, jour, début, fin) ; sources triables de A à Z ; enregistrements sur un partage réseau déjà ajouté, sans rien retaper. Fichiers : [apk/dev/4.22.31](apk/dev/4.22.31/README.md).
