@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.35 – 2026-12-21 (appli à part)
+
+- Mémoire réservée à l'ouverture d'une chaîne en direct ramenée de 2 Mo à 128 Ko (zapping plus léger sur les petites box) ; essai de résistance simulé de 1 000 zappings. Fichiers : [apk/dev/4.22.35](apk/dev/4.22.35/README.md).
+
 ## MUVIXA Test 4.22.34 – 2026-12-21 (appli à part)
 
 - Assistant de diagnostic après l'envoi d'un rapport ; rapports plus complets (zappings les plus lents détaillés, 90e centile, processeur, tâches de fond). Fichiers : [apk/dev/4.22.34](apk/dev/4.22.34/README.md).
