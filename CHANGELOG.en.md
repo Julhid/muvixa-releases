@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.31 – 2026-12-21 (separate app)
+
+- No more black screen at each channel start with automatic frame rate; recordings scheduled by hand (channel, day, start, end); sources sortable A to Z; recordings to a network share already added, nothing to retype. Files: [apk/dev/4.22.31](apk/dev/4.22.31/README.md).
+
 ## MUVIXA Test 4.22.30 – 2026-12-21 (separate app)
 
 - Saved catalogues read twice as fast at startup; smoother Home (missing history titles no longer looked up every time); warning before deleting a synced source, with “Hide here only”; player crashes better described in the report. Files: [apk/dev/4.22.30](apk/dev/4.22.30/README.md).
