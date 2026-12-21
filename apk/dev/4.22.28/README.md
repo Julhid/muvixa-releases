@@ -37,4 +37,4 @@ Cette version vient d'un audit complet : rapports de diagnostic des derniers jou
 | **Serveurs DLNA** | Seules les adresses du réseau de la maison sont suivies. Un serveur qui renverrait vers une adresse extérieure est ignoré. |
 | **Vidéos des partages réseau** | Une vidéo ouverte seule (une reprise, par exemple) enchaîne quand même sur la suivante du dossier, que MUVIXA relit à la fin. |
 
-Tests automatiques : les 919 tests de la suite (données, lecteur, écrans, captures) réussis, avec un test ajouté pour chaque correction.
+Tests automatiques : les 914 tests de la suite (données, lecteur, écrans, captures) réussis, avec un test ajouté pour chaque correction.

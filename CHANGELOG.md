@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.29 – 2026-12-21 (appli à part)
+
+- Téléphone tourné : la catégorie choisie et la recherche restent ; filtres Chaînes, Films, Séries et Guide TV dans la recherche ; « Reprendre » retirable et masquable à l'accueil ; liste des chaînes du lecteur sans blocage sur les gros catalogues ; catégories intelligentes et versions des chaînes plus rapides à chaque actualisation. Fichiers : [apk/dev/4.22.29](apk/dev/4.22.29/README.md).
+
 ## MUVIXA Test 4.22.28 – 2026-12-21 (appli à part)
 
 - Audit : guide TV sans blocage sur les grosses listes, démarrage plus léger (logo posé d'emblée sur les petites box), chaînes que l'appareil ne sait pas décoder qui ne comptent plus contre le fournisseur, DLNA limité au réseau de la maison, vidéo suivante d'un partage réseau retrouvée en relisant le dossier. Fichiers : [apk/dev/4.22.28](apk/dev/4.22.28/README.md).

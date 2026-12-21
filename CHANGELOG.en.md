@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.29 – 2026-12-21 (separate app)
+
+- Turning the phone keeps the chosen category and search; Channels, Films, Series and TV guide filters in search; “Resume” can be removed and hidden on Home; the player's channel list no longer freezes on big catalogues; smart categories and channel versions faster at each refresh. Files: [apk/dev/4.22.29](apk/dev/4.22.29/README.md).
+
 ## MUVIXA Test 4.22.28 – 2026-12-21 (separate app)
 
 - Audit: TV guide no longer freezes on big lists, lighter startup (logo shown at once on small boxes), channels the device can't decode no longer counted against the provider, DLNA limited to the home network, next video of a network share found by re-reading the folder. Files: [apk/dev/4.22.28](apk/dev/4.22.28/README.md).

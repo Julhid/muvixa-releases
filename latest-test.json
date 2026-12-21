@@ -1,13 +1,13 @@
 {
-  "versionCode": 4574,
-  "versionName": "Test 4.22.28",
-  "notes": "- Guide TV : plus de blocage sur les grosses listes\n- Démarrage plus léger sur les petites box\n- Vidéos des partages réseau : la suivante du dossier enchaîne",
+  "versionCode": 4575,
+  "versionName": "Test 4.22.29",
+  "notes": "- Le téléphone tourné garde la catégorie choisie\n- Filtres dans la recherche\n- « Reprendre » retirable et masquable à l'accueil",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.28/test/MUVIXA-Test-4.22.28-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.28/test/MUVIXA-Test-4.22.28-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.29/test/MUVIXA-Test-4.22.29-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.29/test/MUVIXA-Test-4.22.29-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "36ec9649206c1dcdc04c078bf39625ea11405da83e0b62a542b0b3db47b21b2f",
-    "armeabi-v7a": "5e7801b40e93117efb2162be38524d0677b7d89f62e95d2240b47834ece7d0e0"
+    "arm64-v8a": "90d896604059c11ef20cc8ae2d652ed647770c5a2294e78e56ebb6bb53fb238e",
+    "armeabi-v7a": "c936cb6ff19ddee0e03d4652b4b7895f7191932dd42f4793974ecaf1b4f0ab1f"
   }
 }
