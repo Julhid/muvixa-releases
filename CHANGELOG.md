@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.37 – 2026-12-22 (appli à part)
+
+- Plantage au test d'une source en rtsp:// ou udp:// corrigé ; appli figée à l'ouverture d'un épisode corrigée ; enregistrements : espace libre du NAS, chaîne non HTTP refusée clairement, déroulement noté dans le rapport. Fichiers : [apk/dev/4.22.37](apk/dev/4.22.37/README.md).
+
 ## MUVIXA Test 4.22.36 – 2026-12-21 (appli à part)
 
 - Refus du fournisseur (HTTP 410, 450 à 499) : plus d'essai inutile avec VLC, version suivante tout de suite ; message qui donne le code. Fichiers : [apk/dev/4.22.36](apk/dev/4.22.36/README.md).

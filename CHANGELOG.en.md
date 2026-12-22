@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.37 – 2026-12-22 (separate app)
+
+- Crash when testing a source with rtsp:// or udp:// channels fixed; freeze when opening an episode fixed; recordings: NAS free space, non-HTTP channel refused clearly, progress logged in the report. Files: [apk/dev/4.22.37](apk/dev/4.22.37/README.md).
+
 ## MUVIXA Test 4.22.36 – 2026-12-21 (separate app)
 
 - Provider refusals (HTTP 410, 450 to 499): no more pointless VLC attempt, next version at once; the message shows the code. Files: [apk/dev/4.22.36](apk/dev/4.22.36/README.md).
