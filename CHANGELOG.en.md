@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.39 – 2026-12-22 (separate app)
+
+- Sound lost on live TV with VLC while the stream keeps coming: the channel is reopened after 20 seconds, as for a frozen picture. Files: [apk/dev/4.22.39](apk/dev/4.22.39/README.md).
+
 ## MUVIXA Test 4.22.38 – 2026-12-22 (separate app)
 
 - New “High contrast” setting: brighter help texts, secondary texts and dividers across the app; off by default. Files: [apk/dev/4.22.38](apk/dev/4.22.38/README.md).

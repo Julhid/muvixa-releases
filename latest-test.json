@@ -1,13 +1,13 @@
 {
-  "versionCode": 4584,
-  "versionName": "Test 4.22.38",
-  "notes": "- Nouveau réglage « Contraste renforcé » : textes d'aide et séparations plus lisibles\n- Contient toute la 4.22.37",
+  "versionCode": 4585,
+  "versionName": "Test 4.22.39",
+  "notes": "- Son coupé en direct (lecture par VLC) : la chaîne est rouverte toute seule\n- Contient toute la 4.22.38",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.38/test/MUVIXA-Test-4.22.38-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.38/test/MUVIXA-Test-4.22.38-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.39/test/MUVIXA-Test-4.22.39-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.39/test/MUVIXA-Test-4.22.39-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "72a81e43b954739c46de72d8fdc83e7225991ce43d4dbcca842848f4e4789b66",
-    "armeabi-v7a": "9bf2b278224c130405a1bc1464fab3c6fa565fa89dd5d663afedbee185a1dbbe"
+    "arm64-v8a": "21c434ae480f8594ceec50e491e12e6a5df9936ff33ba9cb6f3c5c9afd8df109",
+    "armeabi-v7a": "8a7d6d95511263174ba7bfa6ee0a064dab36ed2fb9779fad1dc9bd87cde81702"
   }
 }

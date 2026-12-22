@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.39 – 2026-12-22 (appli à part)
+
+- Son coupé en direct avec VLC alors que le flux arrive : la chaîne est rouverte après 20 secondes, comme pour une image figée. Fichiers : [apk/dev/4.22.39](apk/dev/4.22.39/README.md).
+
 ## MUVIXA Test 4.22.38 – 2026-12-22 (appli à part)
 
 - Nouveau réglage « Contraste renforcé » : textes d'aide, textes secondaires et séparations plus clairs dans toute l'appli ; éteint par défaut. Fichiers : [apk/dev/4.22.38](apk/dev/4.22.38/README.md).
