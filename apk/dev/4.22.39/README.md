@@ -37,4 +37,4 @@ Ce qui n'est pas encore connu : pourquoi le son s'arrête. La relance est un fil
 
 Vérifié pour Google Play : bibliothèques natives 64 bits alignées pour les appareils à pages mémoire de 16 Ko.
 
-Tests automatiques : les 970 tests de la suite (données, lecteur, écrans, captures) réussis, dont 7 nouveaux.
+Tests automatiques : les 979 tests de la suite (données, lecteur, écrans, captures) réussis, dont 6 nouveaux. Aucun essai sur appareil de notre côté.

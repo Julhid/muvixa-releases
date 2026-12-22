@@ -35,4 +35,4 @@ Résultat sur les 2 APK : signature vérifiée (même certificat que toutes les 
 
 Vérifié pour Google Play : bibliothèques natives 64 bits alignées pour les appareils à pages mémoire de 16 Ko.
 
-Tests automatiques : les 970 tests de la suite (données, lecteur, écrans, captures) réussis, dont 7 nouveaux.
+Tests automatiques : les 973 tests de la suite (données, lecteur, écrans, captures) réussis, dont 3 nouveaux.
