@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.42 – 2026-12-23 (appli à part)
+
+- Un fichier de données abîmé (réglages, sources, profils, associations du guide) n'est plus écrasé : il est mis de côté et la dernière version valide est relue. Plus de plantage si le stockage refuse un enregistrement. Lecteur VLC : mémoire mieux rendue. À confirmer sur appareil. Fichiers : [apk/dev/4.22.42](apk/dev/4.22.42/README.md).
+
 ## MUVIXA Test 4.22.41 – 2026-12-22 (appli à part)
 
 - Deux mesures internes ne retiennent plus l'écran au lancement d'une lecture (petites box surtout). À confirmer sur appareil. Fichiers : [apk/dev/4.22.41](apk/dev/4.22.41/README.md).

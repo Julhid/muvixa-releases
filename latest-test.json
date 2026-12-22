@@ -1,13 +1,13 @@
 {
-  "versionCode": 4587,
-  "versionName": "Test 4.22.41",
-  "notes": "- Écran plus réactif au lancement d'une lecture sur les petites box (à confirmer sur appareil)\n- Contient toute la 4.22.40 : son coupé rattrapé, accueil qui ne reste plus à 24 Hz après un film",
+  "versionCode": 4588,
+  "versionName": "Test 4.22.42",
+  "notes": "- Réglages, sources, favoris et historique mieux protégés : un fichier abîmé n'est plus écrasé, la dernière version valide est relue\n- Plus de plantage si le stockage refuse un enregistrement\n- Lecteur VLC : mémoire mieux rendue pendant la lecture",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.41/test/MUVIXA-Test-4.22.41-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.41/test/MUVIXA-Test-4.22.41-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.42/test/MUVIXA-Test-4.22.42-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.42/test/MUVIXA-Test-4.22.42-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "80c54e28c8a46d1d396ec4ca07c37cdbf9e7f60314ca252122983edce65a56f4",
-    "armeabi-v7a": "2d617b3194dfd8742fd9b53a3748573aaf137d38fe71809ae697c6b330f00169"
+    "arm64-v8a": "92b32bf6816a98a4ee31bbed5bd463bc6fbd541eb03591e71489b7f97c3b710d",
+    "armeabi-v7a": "904bdf3aa1844b1d00afa9555b6c6f24353c758cb39cc5765cc654a627039901"
   }
 }

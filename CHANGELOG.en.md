@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.42 – 2026-12-23 (separate app)
+
+- A damaged data file (settings, sources, profiles, guide mappings) is no longer overwritten: it is set aside and the last valid version is read back. No more crash when storage refuses a save. VLC player: memory released properly. To be confirmed on a device. Files: [apk/dev/4.22.42](apk/dev/4.22.42/README.md).
+
 ## MUVIXA Test 4.22.41 – 2026-12-22 (separate app)
 
 - Two internal measurements no longer hold the screen when playback starts (small boxes mostly). To be confirmed on a device. Files: [apk/dev/4.22.41](apk/dev/4.22.41/README.md).
