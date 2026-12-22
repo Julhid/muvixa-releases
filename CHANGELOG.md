@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.41 – 2026-12-22 (appli à part)
+
+- Deux mesures internes ne retiennent plus l'écran au lancement d'une lecture (petites box surtout). À confirmer sur appareil. Fichiers : [apk/dev/4.22.41](apk/dev/4.22.41/README.md).
+
 ## MUVIXA Test 4.22.40 – 2026-12-22 (appli à part)
 
 - Son coupé en direct avec VLC : piste de son re-sélectionnée après 12 secondes, chaîne rouverte ensuite si besoin, une fois par dix minutes ; rapport enrichi pour en trouver la cause. Relevé de mémoire qui ne retient plus l'écran au lancement d'une lecture. Accueil qui ne reste plus à 24 Hz après un film ; mosaïque sans changement de fréquence. Tout reste à confirmer sur appareil. Fichiers : [apk/dev/4.22.40](apk/dev/4.22.40/README.md).
