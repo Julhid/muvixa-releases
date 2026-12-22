@@ -1,13 +1,13 @@
 {
-  "versionCode": 4583,
-  "versionName": "Test 4.22.37",
-  "notes": "- Plantage corrigé au test d'une source en rtsp://\n- Appli figée à l'ouverture d'un épisode : corrigé\n- Enregistrements : espace libre du NAS, suivi dans le rapport",
+  "versionCode": 4584,
+  "versionName": "Test 4.22.38",
+  "notes": "- Nouveau réglage « Contraste renforcé » : textes d'aide et séparations plus lisibles\n- Contient toute la 4.22.37",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.37/test/MUVIXA-Test-4.22.37-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.37/test/MUVIXA-Test-4.22.37-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.38/test/MUVIXA-Test-4.22.38-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.38/test/MUVIXA-Test-4.22.38-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "ce9439280f3a67540af474efd61422733cf7b24c4c0c0633ef2ce1a81abc7397",
-    "armeabi-v7a": "daf294e74845d86e0f5943edebb7a0c1c23c03cd595caeb2eb58fc742e65e455"
+    "arm64-v8a": "72a81e43b954739c46de72d8fdc83e7225991ce43d4dbcca842848f4e4789b66",
+    "armeabi-v7a": "9bf2b278224c130405a1bc1464fab3c6fa565fa89dd5d663afedbee185a1dbbe"
   }
 }

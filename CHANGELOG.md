@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.38 – 2026-12-22 (appli à part)
+
+- Nouveau réglage « Contraste renforcé » : textes d'aide, textes secondaires et séparations plus clairs dans toute l'appli ; éteint par défaut. Fichiers : [apk/dev/4.22.38](apk/dev/4.22.38/README.md).
+
 ## MUVIXA Test 4.22.37 – 2026-12-22 (appli à part)
 
 - Plantage au test d'une source en rtsp:// ou udp:// corrigé ; appli figée à l'ouverture d'un épisode corrigée ; enregistrements : espace libre du NAS, chaîne non HTTP refusée clairement, déroulement noté dans le rapport. Fichiers : [apk/dev/4.22.37](apk/dev/4.22.37/README.md).

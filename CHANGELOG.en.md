@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.38 – 2026-12-22 (separate app)
+
+- New “High contrast” setting: brighter help texts, secondary texts and dividers across the app; off by default. Files: [apk/dev/4.22.38](apk/dev/4.22.38/README.md).
+
 ## MUVIXA Test 4.22.37 – 2026-12-22 (separate app)
 
 - Crash when testing a source with rtsp:// or udp:// channels fixed; freeze when opening an episode fixed; recordings: NAS free space, non-HTTP channel refused clearly, progress logged in the report. Files: [apk/dev/4.22.37](apk/dev/4.22.37/README.md).
