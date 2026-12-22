@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.40 – 2026-12-22 (separate app)
+
+- Sound lost on live TV with VLC: the audio track is reselected after 12 seconds, then the channel is reopened if needed, once per ten minutes; richer report to find the cause. Memory sampling no longer holds the screen when playback starts. Home no longer stays at 24 Hz after a film; multiview keeps the home refresh rate. All still to be confirmed on a device. Files: [apk/dev/4.22.40](apk/dev/4.22.40/README.md).
+
 ## MUVIXA Test 4.22.39 – 2026-12-22 (separate app)
 
 - Sound lost on live TV with VLC while the stream keeps coming: the channel is reopened after 20 seconds, as for a frozen picture. Files: [apk/dev/4.22.39](apk/dev/4.22.39/README.md).

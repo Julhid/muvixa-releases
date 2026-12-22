@@ -1,13 +1,13 @@
 {
-  "versionCode": 4585,
-  "versionName": "Test 4.22.39",
-  "notes": "- Son coupé en direct (lecture par VLC) : la chaîne est rouverte toute seule\n- Contient toute la 4.22.38",
+  "versionCode": 4586,
+  "versionName": "Test 4.22.40",
+  "notes": "- Son coupé en direct : piste de son relancée, puis chaîne rouverte si besoin (à confirmer sur appareil)\n- Accueil qui ne reste plus à 24 Hz après un film\n- Lancement d'une lecture plus réactif sur les petites TV",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.39/test/MUVIXA-Test-4.22.39-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.39/test/MUVIXA-Test-4.22.39-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.40/test/MUVIXA-Test-4.22.40-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.40/test/MUVIXA-Test-4.22.40-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "21c434ae480f8594ceec50e491e12e6a5df9936ff33ba9cb6f3c5c9afd8df109",
-    "armeabi-v7a": "8a7d6d95511263174ba7bfa6ee0a064dab36ed2fb9779fad1dc9bd87cde81702"
+    "arm64-v8a": "460a87a638e4d36ee0fa12003ceca77298c4aa7ed7a04b348319a66ef5c215e2",
+    "armeabi-v7a": "c3019bc89a40c9f1f8323dafc1034fbce78a4100a07b00ea92816d2d929e1b62"
   }
 }
