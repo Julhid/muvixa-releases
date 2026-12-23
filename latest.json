@@ -1,15 +1,15 @@
 {
-  "versionCode": 4511,
-  "versionName": "4.20.7",
-  "notes": "- Zapping : une chaîne indisponible n'arrête plus le zapping, CH+ / CH− continuent de changer de chaîne\n- En quittant une vidéo, retour au dossier ou à la fiche au lieu de l'accueil\n- Partages réseau : la vidéo suivante du dossier s'enchaîne toute seule",
+  "versionCode": 4513,
+  "versionName": "4.20.9",
+  "notes": "- Trakt : le compte reste relié, et les épisodes vus arrivent de nouveau dans l'historique\n- L'appli ne se fige plus à l'ouverture d'un épisode sur certaines box\n- L'écran ne bascule plus entre deux fréquences à chaque changement de chaîne ou retour à l'accueil",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.7-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.7-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.9-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/MUVIXA-4.20.9-armeabi-v7a.apk"
   },
   "revoked": [],
   "banned": [],
   "sha256": {
-    "arm64-v8a": "6a1341e9687a00b2f8e9aba112a6c486027e23d6546457f4466d171d9d6cffa1",
-    "armeabi-v7a": "fa0cba04b1ec2cfe2f79a0d6c8fd5e3ee448a1a02a98f1371e37024301148cb5"
+    "arm64-v8a": "7663ed27c9b3ceeb000e4994e9f403b6478944e0e82fe4836374821aa25597a9",
+    "armeabi-v7a": "e84b31ef92b95346cd70113e08253f12d95753b347748eee8644d2451eaee42b"
   }
 }

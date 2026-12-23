@@ -242,6 +242,14 @@ Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHAN
 
 - 7-day guide (stored on the device beyond 36 h), free guides by country (open-epg.com) as a complement, “Where to record” chosen from My account. Files: [apk/dev/4.21-dev.2](apk/dev/4.21-dev.2/README.md).
 
+## 4.20.9 – 2026-12-23
+
+- Trakt: the account no longer unlinks by itself (the token was renewed on every call), and watched episodes reach the history again, in full. Sign-in now uses Trakt's new address, ahead of the old one being retired on 1 February 2027. Favourites and lists sync comes with 4.22
+- The app no longer freezes when opening an episode on some boxes (the series was looked up while the screen waited)
+- Refresh rate: the channel's rate is kept between channels and on the home screen, instead of going back to 60 Hz every time the player closes
+- Frozen picture with the VLC player: the watchdog keeps working after 2 GB received on the same channel
+- Includes 4.20.8, which was never released on its own
+
 ## 4.20.7 – 2026-12-19
 
 - Network shares: when a video ends, the next one in the folder starts on its own ("Auto-play next episode" setting)

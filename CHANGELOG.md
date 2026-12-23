@@ -242,6 +242,14 @@ Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog]
 
 - Guide sur 7 jours (rangé sur le stockage au-delà de 36 h), guides gratuits par pays (open-epg.com) en complément, « Où enregistrer » choisi depuis Mon espace. Fichiers : [apk/dev/4.21-dev.2](apk/dev/4.21-dev.2/README.md).
 
+## 4.20.9 – 2026-12-23
+
+- Trakt : le compte ne se délie plus tout seul (le jeton était renouvelé à chaque appel), et les épisodes vus arrivent de nouveau dans l'historique, en entier. Connexion sur la nouvelle adresse de Trakt, avant le retrait de l'ancienne le 1er février 2027. La synchronisation des favoris et des listes arrive avec la 4.22
+- L'appli ne se fige plus à l'ouverture d'un épisode sur certaines box (la série était cherchée pendant que l'écran attendait)
+- Fréquence d'écran : celle de la chaîne est gardée entre deux chaînes et sur l'accueil, au lieu de revenir à 60 Hz à chaque sortie du lecteur
+- Image figée avec le lecteur VLC : la surveillance reste efficace après 2 Go reçus sur la même chaîne
+- Contient la 4.20.8, qui n'a pas été publiée seule
+
 ## 4.20.7 – 2026-12-19
 
 - Partages réseau : à la fin d'une vidéo, la suivante du dossier se lance toute seule (réglage « Épisode suivant automatique »)
