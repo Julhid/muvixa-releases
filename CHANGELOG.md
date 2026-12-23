@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.44 – 2026-12-23 (appli à part)
+
+- Favoris et « à regarder plus tard » réunis titre par titre entre appareils à jour, au lieu d'une liste qui remplace l'autre ; un favori retiré exprès ne revient plus, un favori remis reste. Copie de secours purgée seulement pour un retrait voulu ; fichiers abîmés mis de côté gardés 30 jours, 20 Mo au plus. Rapports techniques anonymisés avant tout envoi : ni nom de chaîne, ni adresse de fournisseur. À confirmer sur appareil. Fichiers : [apk/dev/4.22.44](apk/dev/4.22.44/README.md).
+
 ## MUVIXA Test 4.22.43 – 2026-12-23 (appli à part)
 
 - Le rangement des listes après une actualisation laisse la priorité à la lecture : petits lots, repos pendant une lecture, pause pendant un zapping. « Tout retirer » de la rangée Continuer tient : une synchronisation n'écrase plus un changement fait pendant son aller-retour, et un titre retiré de l'historique ne revient plus depuis un autre appareil à jour. La copie de secours ne garde rien de retiré. À confirmer sur appareil. Fichiers : [apk/dev/4.22.43](apk/dev/4.22.43/README.md).

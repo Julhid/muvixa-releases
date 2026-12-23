@@ -1,13 +1,13 @@
 {
-  "versionCode": 4589,
-  "versionName": "Test 4.22.43",
-  "notes": "- La lecture passe avant le rangement des listes : il avance par petits lots et se met en pause pendant un zapping (petites box surtout)\n- « Tout retirer » de la rangée Continuer tient : une synchronisation ne ramène plus ce que vous venez de retirer\n- La copie de secours de vos données ne garde plus ce que vous avez retiré",
+  "versionCode": 4590,
+  "versionName": "Test 4.22.44",
+  "notes": "- Favoris et « à regarder plus tard » : deux appareils qui modifient chacun leur liste ne s'écrasent plus, les listes sont réunies titre par titre\n- La copie de secours de vos données ne s'efface que pour ce que vous retirez vous-même\n- Rapports techniques : plus aucun nom de chaîne ni adresse de fournisseur dans ce qui est envoyé",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.43/test/MUVIXA-Test-4.22.43-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.43/test/MUVIXA-Test-4.22.43-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.44/test/MUVIXA-Test-4.22.44-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.44/test/MUVIXA-Test-4.22.44-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "83252e393c915746c4f400a022d8ae5af54ea0bd201fd66f53216fae800a3e2a",
-    "armeabi-v7a": "9f5c06b1e11758512eb9556284a3aae8990a8ead2a4642cfd7d8542fd943401b"
+    "arm64-v8a": "bb37242578f4074c42b5b34268011d3a679690b3dd9e2e91c88bae45008e81e3",
+    "armeabi-v7a": "103d4704c7300c9beb3207fb0e50ade84d1b912e2890ff049c8f94fd4da25bb3"
   }
 }

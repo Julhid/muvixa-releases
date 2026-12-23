@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.44 – 2026-12-23 (separate app)
+
+- Favourites and "watch later" are now merged title by title between up-to-date devices instead of one list replacing the other; a favourite removed on purpose no longer comes back, one you add again stays. The backup copy is purged only for a deliberate removal; damaged files set aside are kept 30 days, 20 MB at most. Technical reports are anonymised before any upload: no channel name, no provider address. To be confirmed on a device. Files: [apk/dev/4.22.44](apk/dev/4.22.44/README.md).
+
 ## MUVIXA Test 4.22.43 – 2026-12-23 (separate app)
 
 - Sorting the lists after a refresh now gives way to playback: small batches, rests while something is playing, pauses while you change channels. "Remove all" in the Continue row sticks: a sync no longer overwrites a change made while it was in flight, and a title removed from history no longer comes back from another up-to-date device. The backup copy keeps nothing you removed. To be confirmed on a device. Files: [apk/dev/4.22.43](apk/dev/4.22.43/README.md).
