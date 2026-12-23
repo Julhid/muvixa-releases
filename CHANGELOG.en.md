@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.46 – 2026-12-23 (separate app)
+
+- Trakt rebuilt: favourites, watchlist, personal lists, watched state, resume points and ratings now sync both ways (until now only the history was read, so a favourite added on Trakt never arrived). The account stays linked, the full history comes through including episodes, one account per profile. The first sync never removes anything; a removal coming from Trakt can be undone for 30 days. Actors and directors with photos, a person page, a filmography matched against your sources, search by name (Trakt account linked). Includes 4.22.45, which was never released on its own. To be confirmed with a real account and on a device. Files: [apk/dev/4.22.46](apk/dev/4.22.46/README.md).
+
 ## MUVIXA Test 4.22.44 – 2026-12-23 (separate app)
 
 - Favourites and "watch later" are now merged title by title between up-to-date devices instead of one list replacing the other; a favourite removed on purpose no longer comes back, one you add again stays. The backup copy is purged only for a deliberate removal; damaged files set aside are kept 30 days, 20 MB at most. Technical reports are anonymised before any upload: no channel name, no provider address. To be confirmed on a device. Files: [apk/dev/4.22.44](apk/dev/4.22.44/README.md).

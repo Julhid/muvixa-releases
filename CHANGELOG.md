@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.46 – 2026-12-23 (appli à part)
+
+- Trakt refait : favoris, « à regarder », listes personnelles, vus, reprises et notes synchronisés dans les deux sens (jusqu'ici, seul l'historique était lu, et un favori ajouté sur Trakt n'arrivait jamais). Compte qui reste relié, historique complet avec les épisodes, un compte par profil. Première synchronisation sans aucun retrait ; retrait venu de Trakt annulable 30 jours. Acteurs et réalisateurs avec photos, page de personne, filmographie rapprochée de vos sources, recherche par nom (compte Trakt relié). Contient la 4.22.45, jamais publiée seule. À confirmer avec un vrai compte et sur appareil. Fichiers : [apk/dev/4.22.46](apk/dev/4.22.46/README.md).
+
 ## MUVIXA Test 4.22.44 – 2026-12-23 (appli à part)
 
 - Favoris et « à regarder plus tard » réunis titre par titre entre appareils à jour, au lieu d'une liste qui remplace l'autre ; un favori retiré exprès ne revient plus, un favori remis reste. Copie de secours purgée seulement pour un retrait voulu ; fichiers abîmés mis de côté gardés 30 jours, 20 Mo au plus. Rapports techniques anonymisés avant tout envoi : ni nom de chaîne, ni adresse de fournisseur. À confirmer sur appareil. Fichiers : [apk/dev/4.22.44](apk/dev/4.22.44/README.md).
