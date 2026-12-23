@@ -1,0 +1,36 @@
+# Empêche qu'un README vidé reste en ligne (cause : le numéro de version Test y était réécrit à chaque publication).
+# Sur main : si une page est vidée ou coupée, la dernière version complète est remise. Dépôt public : ces minutes sont gratuites.
+name: Pages publiques
+on:
+  push: { branches: [main], paths: ['README*.md', 'CHANGELOG*.md', 'latest*.json', '.github/**'] }
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: pages-publiques, cancel-in-progress: false }
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with: { fetch-depth: 40, filter: 'blob:none', sparse-checkout: "docs\n.github", sparse-checkout-cone-mode: true }
+      - name: Tests du contrôle
+        if: github.event_name == 'pull_request'
+        run: python3 .github/scripts/test_verifier_pages.py
+      - id: controle
+        continue-on-error: true
+        run: python3 .github/scripts/verifier_pages.py
+      - name: Remettre la dernière page complète
+        if: steps.controle.outcome == 'failure' && github.event_name == 'push'
+        run: |
+          for f in README.md:20000 README.en.md:18000; do n=${f%%:*}; mini=${f##*:}
+            [ "$(wc -c < "$n")" -ge "$mini" ] && continue
+            for c in $(git log --format=%h -- "$n"); do
+              if [ "$(git show "$c:$n" | wc -c)" -ge "$mini" ]; then git show "$c:$n" > "$n.tmp" && mv "$n.tmp" "$n"; echo "$n remis depuis $c"; break; fi
+            done
+          done
+          git diff --quiet -- README.md README.en.md || { git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+            git commit -m "Page publique remise : elle avait été vidée par erreur" -- README.md README.en.md; git push; }
+      - name: Signaler
+        if: steps.controle.outcome == 'failure'
+        run: python3 .github/scripts/verifier_pages.py

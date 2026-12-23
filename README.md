@@ -65,7 +65,7 @@
 | Téléphone et tablette Android 7.0 ou plus | ✅ 4.20.7 | [`MUVIXA-4.20.7-arm64-v8a.apk`](https://github.com/Julhid/muvixa-releases/raw/main/apk/MUVIXA-4.20.7-arm64-v8a.apk) · 31 Mo |
 | Windows 10 et 11 | 🧪 version d’essai | [Page de la version PC](pc/dev/README.md) |
 | Mon compte, dans un navigateur | ✅ | [muvixa.app](https://muvixa.app/go/github-site) |
-| MUVIXA Test, à côté de l’appli officielle | 🧪 4.22.47 | [apk/dev/4.22.47](apk/dev/4.22.47) |
+| MUVIXA Test, à côté de l’appli officielle | 🧪 ![version Test](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FJulhid%2Fmuvixa-releases%2Fmain%2Flatest-test.json&query=%24.versionName&label=&color=F472B6) | [apk/dev](apk/dev) (la plus récente) |
 
 ## Films
 
@@ -360,7 +360,7 @@ MUVIXA vérifie toute seule s'il existe une nouvelle version et te prévient. Le
 
 Deux applis, pas plus :
 - **MUVIXA**, l'appli officielle : celle de tous les jours. Bientôt sur le **Google Play Store** (validation de Google en cours), où elle se mettra à jour toute seule ; en attendant, et pour les appareils sans Play Store (box et TV sans Google, Fire TV…), son APK est sur cette page.
-- **MUVIXA Test**, pour les curieux : les nouveautés en avant-première, dans une appli à part qui s'installe à côté de MUVIXA sans la toucher, avec son icône « TEST » et ses propres réglages. Elle peut avoir des défauts : merci de les signaler ! En ce moment : [4.22.47](apk/dev/4.22.47).
+- **MUVIXA Test**, pour les curieux : les nouveautés en avant-première, dans une appli à part qui s'installe à côté de MUVIXA sans la toucher, avec son icône « TEST » et ses propres réglages. Elle peut avoir des défauts : merci de les signaler ! En ce moment : [la dernière version Test](apk/dev).
 
 Pour savoir quelle version tu as : Plus › À propos & soutien.
 
