@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.47 – 2026-12-23 (appli à part)
+
+- Petites box (TV en mode léger) : le lecteur VLC est créé hors du fil de l'écran, l'ancienne chaîne coupée et arrêtée avant ; essayé sur une Freebox Pop, plus d'ouverture lente à l'écran, zapping un peu plus lent (334 ms contre 281 en médiane). Chaîne muette alors que le son est décodé : piste de son re-sélectionnée, puis chaîne rouverte, trois réouvertures par heure au plus. Rapports plus détaillés sur le lecteur et le son. À confirmer sur appareil, surtout Fire TV Stick et Chromecast. Fichiers : [apk/dev/4.22.47](apk/dev/4.22.47/README.md).
+
 ## MUVIXA Test 4.22.46 – 2026-12-23 (appli à part)
 
 - Trakt refait : favoris, « à regarder », listes personnelles, vus, reprises et notes synchronisés dans les deux sens (jusqu'ici, seul l'historique était lu, et un favori ajouté sur Trakt n'arrivait jamais). Compte qui reste relié, historique complet avec les épisodes, un compte par profil. Première synchronisation sans aucun retrait ; retrait venu de Trakt annulable 30 jours. Acteurs et réalisateurs avec photos, page de personne, filmographie rapprochée de vos sources, recherche par nom (compte Trakt relié). Contient la 4.22.45, jamais publiée seule. À confirmer avec un vrai compte et sur appareil. Fichiers : [apk/dev/4.22.46](apk/dev/4.22.46/README.md).

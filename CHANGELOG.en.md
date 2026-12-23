@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.47 – 2026-12-23 (separate app)
+
+- Small boxes (TVs in light mode): the VLC player is now created off the UI thread, with the previous channel muted and stopped first; tried on a Freebox Pop, no more slow on-screen opening, channel switching slightly slower (334 ms vs 281 ms median). Silent channel while the sound is being decoded: the audio track is re-selected, then the channel is reopened, at most three reopenings per hour. More detailed reports about the player and the sound. To be confirmed on devices, especially Fire TV Stick and Chromecast. Files: [apk/dev/4.22.47](apk/dev/4.22.47/README.md).
+
 ## MUVIXA Test 4.22.46 – 2026-12-23 (separate app)
 
 - Trakt rebuilt: favourites, watchlist, personal lists, watched state, resume points and ratings now sync both ways (until now only the history was read, so a favourite added on Trakt never arrived). The account stays linked, the full history comes through including episodes, one account per profile. The first sync never removes anything; a removal coming from Trakt can be undone for 30 days. Actors and directors with photos, a person page, a filmography matched against your sources, search by name (Trakt account linked). Includes 4.22.45, which was never released on its own. To be confirmed with a real account and on a device. Files: [apk/dev/4.22.46](apk/dev/4.22.46/README.md).

@@ -1,13 +1,13 @@
 {
-  "versionCode": 4592,
-  "versionName": "Test 4.22.46",
-  "notes": "- Trakt refait : favoris, « à regarder », listes, vus, reprises et notes synchronisés dans les deux sens\n- Le compte Trakt reste relié, l'historique arrive en entier, épisodes compris ; un compte par profil\n- Acteurs et réalisateurs avec photos, page de personne et filmographie (compte Trakt relié)",
+  "versionCode": 4593,
+  "versionName": "Test 4.22.47",
+  "notes": "- Petites box : le lecteur ne fige plus l'écran au changement de chaîne (création à part)\n- Chaîne muette alors que l'image tourne : piste de son re-sélectionnée, puis chaîne rouverte\n- Rapports : création du lecteur et réparation du son détaillées",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.46/test/MUVIXA-Test-4.22.46-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.46/test/MUVIXA-Test-4.22.46-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.47/test/MUVIXA-Test-4.22.47-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.47/test/MUVIXA-Test-4.22.47-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "4a96af8c0eb2efb0292edb2a408fac2aa9e312c01a8cc4baead02c8c1fcf5f5b",
-    "armeabi-v7a": "2f071e0c90e0534dcf29b80fc1b3cae868d2398d8a5ef31b58af6282404d06ac"
+    "arm64-v8a": "db4b23a9c79d9bf70b550feb5e5b8a508a7be718580a915a6149b42dcc6fe507",
+    "armeabi-v7a": "e2a98c053166a01a7784e0721eaac262434c34c4da12b1cd5521b7a6afdbc5ff"
   }
 }
