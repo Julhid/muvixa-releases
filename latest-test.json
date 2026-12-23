@@ -1,13 +1,13 @@
 {
-  "versionCode": 4588,
-  "versionName": "Test 4.22.42",
-  "notes": "- Réglages, sources, favoris et historique mieux protégés : un fichier abîmé n'est plus écrasé, la dernière version valide est relue\n- Plus de plantage si le stockage refuse un enregistrement\n- Lecteur VLC : mémoire mieux rendue pendant la lecture",
+  "versionCode": 4589,
+  "versionName": "Test 4.22.43",
+  "notes": "- La lecture passe avant le rangement des listes : il avance par petits lots et se met en pause pendant un zapping (petites box surtout)\n- « Tout retirer » de la rangée Continuer tient : une synchronisation ne ramène plus ce que vous venez de retirer\n- La copie de secours de vos données ne garde plus ce que vous avez retiré",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.42/test/MUVIXA-Test-4.22.42-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.42/test/MUVIXA-Test-4.22.42-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.43/test/MUVIXA-Test-4.22.43-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.43/test/MUVIXA-Test-4.22.43-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "92b32bf6816a98a4ee31bbed5bd463bc6fbd541eb03591e71489b7f97c3b710d",
-    "armeabi-v7a": "904bdf3aa1844b1d00afa9555b6c6f24353c758cb39cc5765cc654a627039901"
+    "arm64-v8a": "83252e393c915746c4f400a022d8ae5af54ea0bd201fd66f53216fae800a3e2a",
+    "armeabi-v7a": "9f5c06b1e11758512eb9556284a3aae8990a8ead2a4642cfd7d8542fd943401b"
   }
 }

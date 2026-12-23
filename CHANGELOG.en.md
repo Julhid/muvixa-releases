@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.43 – 2026-12-23 (separate app)
+
+- Sorting the lists after a refresh now gives way to playback: small batches, rests while something is playing, pauses while you change channels. "Remove all" in the Continue row sticks: a sync no longer overwrites a change made while it was in flight, and a title removed from history no longer comes back from another up-to-date device. The backup copy keeps nothing you removed. To be confirmed on a device. Files: [apk/dev/4.22.43](apk/dev/4.22.43/README.md).
+
 ## MUVIXA Test 4.22.42 – 2026-12-23 (separate app)
 
 - A damaged data file (settings, sources, profiles, guide mappings) is no longer overwritten: it is set aside and the last valid version is read back. No more crash when storage refuses a save. VLC player: memory released properly. To be confirmed on a device. Files: [apk/dev/4.22.42](apk/dev/4.22.42/README.md).

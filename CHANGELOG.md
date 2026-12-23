@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.43 – 2026-12-23 (appli à part)
+
+- Le rangement des listes après une actualisation laisse la priorité à la lecture : petits lots, repos pendant une lecture, pause pendant un zapping. « Tout retirer » de la rangée Continuer tient : une synchronisation n'écrase plus un changement fait pendant son aller-retour, et un titre retiré de l'historique ne revient plus depuis un autre appareil à jour. La copie de secours ne garde rien de retiré. À confirmer sur appareil. Fichiers : [apk/dev/4.22.43](apk/dev/4.22.43/README.md).
+
 ## MUVIXA Test 4.22.42 – 2026-12-23 (appli à part)
 
 - Un fichier de données abîmé (réglages, sources, profils, associations du guide) n'est plus écrasé : il est mis de côté et la dernière version valide est relue. Plus de plantage si le stockage refuse un enregistrement. Lecteur VLC : mémoire mieux rendue. À confirmer sur appareil. Fichiers : [apk/dev/4.22.42](apk/dev/4.22.42/README.md).
