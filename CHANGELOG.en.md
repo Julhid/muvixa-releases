@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.48 – 2026-12-24 (separate app)
+
+- Home: on large screens the Live, Movies and Series counters each fit on one line instead of three large, nearly empty tiles. Offline: "Delete" is now the first button in a download's dialog and is focused when it opens. Channel refused by the provider while the account reports a free connection: an old refusal no longer prevents a new attempt, no retry fires while you are switching channels, and MUVIXA moves to another source after a single short retry when one has the channel; no extra requests to the provider. Reports describe the refusal as observed. None of this has run on a device yet. Files: [apk/dev/4.22.48](apk/dev/4.22.48/README.md).
+
 ## MUVIXA Test 4.22.47 – 2026-12-23 (separate app)
 
 - Small boxes (TVs in light mode): the VLC player is now created off the UI thread, with the previous channel muted and stopped first; tried on a Freebox Pop, no more slow on-screen opening, channel switching slightly slower (334 ms vs 281 ms median). Silent channel while the sound is being decoded: the audio track is re-selected, then the channel is reopened, at most three reopenings per hour. More detailed reports about the player and the sound. To be confirmed on devices, especially Fire TV Stick and Chromecast. Files: [apk/dev/4.22.47](apk/dev/4.22.47/README.md).

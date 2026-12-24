@@ -1,13 +1,13 @@
 {
-  "versionCode": 4593,
-  "versionName": "Test 4.22.47",
-  "notes": "- Petites box : le lecteur ne fige plus l'écran au changement de chaîne (création à part)\n- Chaîne muette alors que l'image tourne : piste de son re-sélectionnée, puis chaîne rouverte\n- Rapports : création du lecteur et réparation du son détaillées",
+  "versionCode": 4594,
+  "versionName": "Test 4.22.48",
+  "notes": "- Accueil : compteurs Direct, Films et Séries sur une ligne sur grand écran\n- Hors ligne : « Supprimer » en premier dans la fenêtre d'un téléchargement\n- Chaîne refusée par le fournisseur : nouveaux essais plus justes, passage sur une autre source quand il y en a une",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.47/test/MUVIXA-Test-4.22.47-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.47/test/MUVIXA-Test-4.22.47-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.48/test/MUVIXA-Test-4.22.48-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.48/test/MUVIXA-Test-4.22.48-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "db4b23a9c79d9bf70b550feb5e5b8a508a7be718580a915a6149b42dcc6fe507",
-    "armeabi-v7a": "e2a98c053166a01a7784e0721eaac262434c34c4da12b1cd5521b7a6afdbc5ff"
+    "arm64-v8a": "c0cf43c008066f68a922ff4f93c14cfdd6c2f0d5571cd86791d7c734c7dd32d6",
+    "armeabi-v7a": "22ca78472102c1a190f59e3ee9946b8a9a8b3c508d8352d9597d544ca89bcfab"
   }
 }

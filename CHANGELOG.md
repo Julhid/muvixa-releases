@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.48 – 2026-12-24 (appli à part)
+
+- Accueil : sur grand écran, les compteurs Direct, Films et Séries tiennent chacun sur une ligne au lieu de trois grands blocs presque vides. Hors ligne : « Supprimer » est le premier bouton de la fenêtre d'un téléchargement, sélectionné à l'ouverture. Chaîne refusée par le fournisseur alors que le compte se dit libre : un refus ancien n'empêche plus de réessayer, aucun nouvel essai pendant un zapping, passage sur une autre source après un seul essai court quand il y en a une ; pas plus de demandes chez le fournisseur. Rapports : le refus est décrit tel qu'observé. Rien de tout cela n'a encore tourné sur un appareil. Fichiers : [apk/dev/4.22.48](apk/dev/4.22.48/README.md).
+
 ## MUVIXA Test 4.22.47 – 2026-12-23 (appli à part)
 
 - Petites box (TV en mode léger) : le lecteur VLC est créé hors du fil de l'écran, l'ancienne chaîne coupée et arrêtée avant ; essayé sur une Freebox Pop, plus d'ouverture lente à l'écran, zapping un peu plus lent (334 ms contre 281 en médiane). Chaîne muette alors que le son est décodé : piste de son re-sélectionnée, puis chaîne rouverte, trois réouvertures par heure au plus. Rapports plus détaillés sur le lecteur et le son. À confirmer sur appareil, surtout Fire TV Stick et Chromecast. Fichiers : [apk/dev/4.22.47](apk/dev/4.22.47/README.md).
