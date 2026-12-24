@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.49 – 2026-12-24 (separate app)
+
+- Remote: CH+ now goes to the higher channel number and CH− to the lower one (the two keys were swapped), in the player and in the guide. Large portals: the movie and series import is kept category by category and resumes where it stopped, automatically at the next launch; a page the portal fails to return is no longer silently dropped; the import status is shown under the source's counters; a portal outage no longer makes channels disappear. None of this has run on a device yet. Files: [apk/dev/4.22.49](apk/dev/4.22.49/README.md).
+
 ## MUVIXA Test 4.22.48 – 2026-12-24 (separate app)
 
 - Home: on large screens the Live, Movies and Series counters each fit on one line instead of three large, nearly empty tiles. Offline: "Delete" is now the first button in a download's dialog and is focused when it opens. Channel refused by the provider while the account reports a free connection: an old refusal no longer prevents a new attempt, no retry fires while you are switching channels, and MUVIXA moves to another source after a single short retry when one has the channel; no extra requests to the provider. Reports describe the refusal as observed. None of this has run on a device yet. Files: [apk/dev/4.22.48](apk/dev/4.22.48/README.md).

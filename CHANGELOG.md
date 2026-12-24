@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.49 – 2026-12-24 (appli à part)
+
+- Télécommande : CH+ va au numéro de chaîne supérieur et CH− au numéro inférieur (les deux touches étaient inversées), dans le lecteur et dans le guide. Gros portails : l'import des films et séries est gardé catégorie par catégorie et reprend là où il s'est arrêté, tout seul au lancement suivant ; une page que le portail ne renvoie pas n'est plus ignorée en silence ; l'état de l'import s'affiche sous les compteurs de la source ; un portail en panne ne fait plus disparaître les chaînes. Rien de tout cela n'a encore tourné sur un appareil. Fichiers : [apk/dev/4.22.49](apk/dev/4.22.49/README.md).
+
 ## MUVIXA Test 4.22.48 – 2026-12-24 (appli à part)
 
 - Accueil : sur grand écran, les compteurs Direct, Films et Séries tiennent chacun sur une ligne au lieu de trois grands blocs presque vides. Hors ligne : « Supprimer » est le premier bouton de la fenêtre d'un téléchargement, sélectionné à l'ouverture. Chaîne refusée par le fournisseur alors que le compte se dit libre : un refus ancien n'empêche plus de réessayer, aucun nouvel essai pendant un zapping, passage sur une autre source après un seul essai court quand il y en a une ; pas plus de demandes chez le fournisseur. Rapports : le refus est décrit tel qu'observé. Rien de tout cela n'a encore tourné sur un appareil. Fichiers : [apk/dev/4.22.48](apk/dev/4.22.48/README.md).

@@ -1,13 +1,13 @@
 {
-  "versionCode": 4594,
-  "versionName": "Test 4.22.48",
-  "notes": "- Accueil : compteurs Direct, Films et Séries sur une ligne sur grand écran\n- Hors ligne : « Supprimer » en premier dans la fenêtre d'un téléchargement\n- Chaîne refusée par le fournisseur : nouveaux essais plus justes, passage sur une autre source quand il y en a une",
+  "versionCode": 4595,
+  "versionName": "Test 4.22.49",
+  "notes": "- Télécommande : CH+ monte dans les numéros de chaîne, CH− descend (ils étaient inversés)\n- Gros portails : l'import des films et séries reprend là où il s'est arrêté\n- Sources : état de l'import affiché, pages perdues redemandées plus tard",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.48/test/MUVIXA-Test-4.22.48-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.48/test/MUVIXA-Test-4.22.48-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.49/test/MUVIXA-Test-4.22.49-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.49/test/MUVIXA-Test-4.22.49-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "c0cf43c008066f68a922ff4f93c14cfdd6c2f0d5571cd86791d7c734c7dd32d6",
-    "armeabi-v7a": "22ca78472102c1a190f59e3ee9946b8a9a8b3c508d8352d9597d544ca89bcfab"
+    "arm64-v8a": "00f332eda91250b5195c983206014904f7e4cec142cf5ddda4263dfffaa41fc6",
+    "armeabi-v7a": "fa673f8d3efb68532ed907954b00175169cd2ef55fda52ffee6bcddfbac088a6"
   }
 }
