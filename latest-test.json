@@ -1,13 +1,13 @@
 {
-  "versionCode": 4595,
-  "versionName": "Test 4.22.49",
-  "notes": "- Télécommande : CH+ monte dans les numéros de chaîne, CH− descend (ils étaient inversés)\n- Gros portails : l'import des films et séries reprend là où il s'est arrêté\n- Sources : état de l'import affiché, pages perdues redemandées plus tard",
+  "versionCode": 4596,
+  "versionName": "Test 4.22.50",
+  "notes": "- Petites box : les programmes déjà enregistrés s'affichent dès l'ouverture\n- Lecteur : heure à l'écran pendant la lecture (Plus › Sources & réglages › Lecture)\n- Télécommande : le rapport note le signal reçu pour P+ et P−",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.49/test/MUVIXA-Test-4.22.49-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.49/test/MUVIXA-Test-4.22.49-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.50/test/MUVIXA-Test-4.22.50-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.50/test/MUVIXA-Test-4.22.50-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "00f332eda91250b5195c983206014904f7e4cec142cf5ddda4263dfffaa41fc6",
-    "armeabi-v7a": "fa673f8d3efb68532ed907954b00175169cd2ef55fda52ffee6bcddfbac088a6"
+    "arm64-v8a": "3dbd5857cae38e2bc934c8ab4f22ff63c12edb8840bdb2e4f7e4083b38d67e4f",
+    "armeabi-v7a": "39866877c119bc625bab885cb5f170c0d7436889349dfba1fb790e95bc81e6f1"
   }
 }

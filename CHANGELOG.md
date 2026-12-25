@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.50 – 2026-12-25 (appli à part)
+
+- Petites box : les programmes déjà enregistrés des favoris, de la TNT et des chaînes récentes sont lus dès que l'accueil est affiché, sans attendre le rangement du catalogue ni le fournisseur. Lecteur : heure à l'écran pendant la lecture, à allumer dans Plus › Sources & réglages › Lecture (coin, taille, opacité, 12 ou 24 h, secondes, date, fond, léger déplacement). Télécommande : le rapport note le signal reçu pour P+ et P−. Rien de tout cela n'a encore tourné sur un appareil. Fichiers : [apk/dev/4.22.50](apk/dev/4.22.50/README.md).
+
 ## MUVIXA Test 4.22.49 – 2026-12-24 (appli à part)
 
 - Télécommande : CH+ va au numéro de chaîne supérieur et CH− au numéro inférieur (les deux touches étaient inversées), dans le lecteur et dans le guide. Gros portails : l'import des films et séries est gardé catégorie par catégorie et reprend là où il s'est arrêté, tout seul au lancement suivant ; une page que le portail ne renvoie pas n'est plus ignorée en silence ; l'état de l'import s'affiche sous les compteurs de la source ; un portail en panne ne fait plus disparaître les chaînes. Rien de tout cela n'a encore tourné sur un appareil. Fichiers : [apk/dev/4.22.49](apk/dev/4.22.49/README.md).
