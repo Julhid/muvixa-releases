@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.51 – 2026-12-26 (appli à part)
+
+- Réglages à distance plus fiables : l'appareil répond aux réglages et aux commandes envoyés depuis Mon compte, et une version dépassée des réglages est refusée au lieu d'écraser la plus récente. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.51](apk/dev/4.22.51/README.md).
+
 ## MUVIXA Test 4.22.50 – 2026-12-25 (appli à part)
 
 - Petites box : les programmes déjà enregistrés des favoris, de la TNT et des chaînes récentes sont lus dès que l'accueil est affiché, sans attendre le rangement du catalogue ni le fournisseur. Lecteur : heure à l'écran pendant la lecture, à allumer dans Plus › Sources & réglages › Lecture (coin, taille, opacité, 12 ou 24 h, secondes, date, fond, léger déplacement). Télécommande : le rapport note le signal reçu pour P+ et P−. Rien de tout cela n'a encore tourné sur un appareil. Fichiers : [apk/dev/4.22.50](apk/dev/4.22.50/README.md).

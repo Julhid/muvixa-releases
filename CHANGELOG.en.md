@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.51 – 2026-12-26 (separate app)
+
+- More reliable remote settings: the device now answers the settings and commands sent from My account, and an outdated version of the settings is refused instead of overwriting the newer one. Not yet tried on a device. Files: [apk/dev/4.22.51](apk/dev/4.22.51/README.md).
+
 ## MUVIXA Test 4.22.50 – 2026-12-25 (separate app)
 
 - Small boxes: the saved programmes of favourites, main national channels and recent channels are read as soon as the home screen is shown, without waiting for the catalogue to be sorted or for the provider. Player: on-screen clock during playback, to be turned on in More › Sources & settings › Playback (corner, size, opacity, 12 or 24 h, seconds, date, background, slight shift). Remote: the report notes the signal received for P+ and P−. None of this has run on a device yet. Files: [apk/dev/4.22.50](apk/dev/4.22.50/README.md).
