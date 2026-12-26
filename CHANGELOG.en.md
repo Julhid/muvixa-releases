@@ -2,7 +2,7 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
-## MUVIXA Test 4.22.53 – 2026-12-27 (separate app)
+## MUVIXA Test 4.22.53 – 2026-12-26 (separate app)
 
 - The app no longer closes the first time VLC starts while it has too many open files: VLC is loaded ahead of time, otherwise playback goes through ExoPlayer or a message is shown.
 - Reports: number and kind of files the app keeps open, library names kept after a crash, a stopped built-in browser process no longer logged as an app closure. Not yet tried on a device. Files: [apk/dev/4.22.53](apk/dev/4.22.53/README.md).

@@ -2,7 +2,7 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
-## MUVIXA Test 4.22.53 – 2026-12-27 (appli à part)
+## MUVIXA Test 4.22.53 – 2026-12-26 (appli à part)
 
 - L'appli ne se ferme plus au premier lancement de VLC quand elle a trop de fichiers ouverts : VLC est chargé en avance, sinon la lecture passe par ExoPlayer ou un message s'affiche.
 - Rapports : nombre et sorte des fichiers ouverts par l'appli, noms des bibliothèques gardés après un plantage, arrêt d'un processus du navigateur intégré plus noté comme une fermeture. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.53](apk/dev/4.22.53/README.md).
