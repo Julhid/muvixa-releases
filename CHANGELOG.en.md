@@ -2,6 +2,13 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.52 – 2026-12-26 (separate app)
+
+- Trakt: an account that has just been linked is no longer unlinked (a refusal arriving late could unlink it).
+- Guide: the app no longer closes when several channels are matched to the guide in a row; the guide is read once at a time.
+- Sound: a brief loss of the audio output (AC3, E-AC3 sent as is) no longer reopens the channel or switches for good to sound decoded by the app.
+- Reports: an app put to sleep by Android is no longer logged as a frozen display. Not yet tried on a device. Files: [apk/dev/4.22.52](apk/dev/4.22.52/README.md).
+
 ## MUVIXA Test 4.22.51 – 2026-12-26 (separate app)
 
 - More reliable remote settings: the device now answers the settings and commands sent from My account, and an outdated version of the settings is refused instead of overwriting the newer one. Not yet tried on a device. Files: [apk/dev/4.22.51](apk/dev/4.22.51/README.md).

@@ -2,6 +2,13 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.52 – 2026-12-26 (appli à part)
+
+- Trakt : un compte tout juste relié ne se délie plus (un refus arrivé en retard pouvait le délier).
+- Guide : l'appli ne se ferme plus quand on associe plusieurs chaînes au guide à la suite ; le guide n'est lu qu'une fois à la fois.
+- Son : une coupure passagère de la sortie son (AC3, E-AC3 envoyés tels quels) ne fait plus rouvrir la chaîne ni passer pour de bon au son décodé par l'appli.
+- Rapports : une appli mise en veille par Android n'est plus notée « affichage bloqué ». Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.52](apk/dev/4.22.52/README.md).
+
 ## MUVIXA Test 4.22.51 – 2026-12-26 (appli à part)
 
 - Réglages à distance plus fiables : l'appareil répond aux réglages et aux commandes envoyés depuis Mon compte, et une version dépassée des réglages est refusée au lieu d'écraser la plus récente. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.51](apk/dev/4.22.51/README.md).

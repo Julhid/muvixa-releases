@@ -1,13 +1,13 @@
 {
-  "versionCode": 4597,
-  "versionName": "Test 4.22.51",
-  "notes": "- Mon compte : l'appareil répond aux réglages et commandes envoyés depuis le site\n- Synchronisation : un réglage plus ancien n'écrase plus un plus récent",
+  "versionCode": 4598,
+  "versionName": "Test 4.22.52",
+  "notes": "- Trakt : un compte tout juste relié ne se délie plus\n- Guide : l'appli ne se ferme plus après plusieurs associations de chaînes à la suite\n- Son : une coupure passagère de la sortie son ne fait plus rouvrir la chaîne",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.51/test/MUVIXA-Test-4.22.51-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.51/test/MUVIXA-Test-4.22.51-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.52/test/MUVIXA-Test-4.22.52-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.52/test/MUVIXA-Test-4.22.52-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "7b135ea83e338531892ce197d4313abbc1e246ecb77d493fca11b5e045109f51",
-    "armeabi-v7a": "95edabff9a9312a9e3573f1e09d0f033b9af40ad6f09edb0561a5825bd9ed18e"
+    "arm64-v8a": "0ccc5b15a14fb31a1d538b717900565f28ae2b1ef42bef48692f180e239a709e",
+    "armeabi-v7a": "42eb5111bfffb32595ad40ce1e790a016b0ee2b079ffde7dcba1759c288835b0"
   }
 }
