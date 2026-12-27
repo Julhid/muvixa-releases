@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.60 – 2026-12-27 (separate app)
+
+- Review of 4.22.58 and 4.22.59: the player memory watch now acts only while memory is still rising (a stable playback, even a high one, is left alone); free memory sets an attempt aside only on devices with 2 GB or less; what was remembered as too heavy is re-evaluated when the VLC player or the device system changes. Small boxes: emoji in channel names are checked off the display thread (channel screen frozen for several seconds). Not yet tried on a device. Files: [apk/dev/4.22.60](apk/dev/4.22.60/README.md).
+
 ## MUVIXA Test 4.22.59 – 2026-12-27 (separate app)
 
 - Picture too large for the device's decoders: before handing it to VLC, which decodes it without their help, MUVIXA checks what it knows. A kind of picture that has already run away on the device is remembered for 30 days and no longer attempted; without proof the attempt always takes place, under closer watch (automated tests: stopped at 535 MB instead of 3,040 MB on a 7.6 GB device). The user's path after a runaway is replayed on the player screen. Not yet tried on a device. Files: [apk/dev/4.22.59](apk/dev/4.22.59/README.md).

@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.60 – 2026-12-27 (appli à part)
+
+- Relecture des 4.22.58 et 4.22.59 : la surveillance de la mémoire du lecteur n'intervient plus que si la mémoire monte encore (une lecture stable, même haute, est laissée tranquille) ; la mémoire libre n'écarte un essai que sur les appareils de 2 Go et moins ; ce qui était retenu comme trop lourd est réévalué quand le lecteur VLC ou le système change. Petites box : les émojis des noms de chaînes sont vérifiés hors de l'affichage (écran des chaînes figé plusieurs secondes). Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.60](apk/dev/4.22.60/README.md).
+
 ## MUVIXA Test 4.22.59 – 2026-12-27 (appli à part)
 
 - Image trop grande pour les décodeurs de l'appareil : avant de la confier à VLC, qui la décode sans leur aide, MUVIXA vérifie ce qu'elle sait. Un genre d'image qui s'est déjà emballé sur l'appareil est retenu 30 jours et n'est plus tenté ; sans preuve, l'essai a toujours lieu, sous surveillance resserrée (essais automatiques : arrêt à 535 Mo au lieu de 3 040 Mo sur un appareil à 7,6 Go). Parcours de l'utilisateur après un emballement rejoué sur l'écran de lecture. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.59](apk/dev/4.22.59/README.md).
