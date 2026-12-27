@@ -1,13 +1,13 @@
 {
-  "versionCode": 4600,
-  "versionName": "Test 4.22.54",
-  "notes": "- Fichiers ouverts : la cause est trouvée (une image gardée en mémoire ouvrait un fichier) et plafonnée\n- Rapports : nouvelle section Ressources (fichiers ouverts, connexions, fils, mémoire)\n- Son sans image : journal plus précis",
+  "versionCode": 4601,
+  "versionName": "Test 4.22.55",
+  "notes": "- Son : le son envoyé tel quel (Dolby vers la TV ou l'ampli) est réessayé une fois là où il avait été abandonné après une simple coupure\n- Contient la 4.22.54 : fichiers ouverts plafonnés, section Ressources des rapports",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.54/test/MUVIXA-Test-4.22.54-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.54/test/MUVIXA-Test-4.22.54-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.55/test/MUVIXA-Test-4.22.55-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.55/test/MUVIXA-Test-4.22.55-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "281a4ee956dbecb7362ea98f052bfc2c64651233eead186e4cc8fcd95a3bf91a",
-    "armeabi-v7a": "68c4117b4dcf34b726e22c2ba324bb6b582743d47b15e7f7cc718df3ae5f05aa"
+    "arm64-v8a": "b8c5719a0762593b9fa9e2ea6b63494aa213098a364e5a62878832457fe05eff",
+    "armeabi-v7a": "81e909d55c8818405b50951c143506dd322430970166e80a7e0eb9f0ff0b6fd4"
   }
 }

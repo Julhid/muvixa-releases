@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.55 – 2026-12-27 (separate app)
+
+- Sound: where MUVIXA had switched for good to decoding the sound itself after a brief loss of the audio output, sound sent as is (Dolby to the TV or the amplifier) is tried again once, only if the device's log proves it. Not yet tried on a device. Files: [apk/dev/4.22.55](apk/dev/4.22.55/README.md).
+
 ## MUVIXA Test 4.22.54 – 2026-12-27 (separate app)
 
 - Open files: the cause is found and capped. Every logo or poster kept in memory opened a file, with no limit on their number; above 600 open files, new images no longer open one.

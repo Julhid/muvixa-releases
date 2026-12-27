@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.55 – 2026-12-27 (appli à part)
+
+- Son : là où MUVIXA était passé pour toujours au son décodé après une simple coupure de la sortie son, le son envoyé tel quel (Dolby vers la TV ou l'ampli) est réessayé une fois, seulement si le journal de l'appareil le prouve. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.55](apk/dev/4.22.55/README.md).
+
 ## MUVIXA Test 4.22.54 – 2026-12-27 (appli à part)
 
 - Fichiers ouverts : la cause est trouvée et plafonnée. Chaque logo ou affiche gardé en mémoire ouvrait un fichier, sans limite en nombre ; au-delà de 600 fichiers ouverts, les nouvelles images n'en ouvrent plus.
