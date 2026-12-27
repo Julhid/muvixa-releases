@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.58 – 2026-12-27 (appli à part)
+
+- Mémoire : une version dont la mémoire du lecteur s'emballe (très haute définition décodée sans l'aide de l'appareil) n'est plus relancée en boucle ; autre qualité s'il y en a une, sinon message clair. Seuil adapté à la mémoire libre de l'appareil, mémoire des bases de données rendue quand Android en réclame, mesures coûteuses espacées sous pression. Essais automatiques : arrêt à 535 Mo au lieu de 1 480 Mo et plus. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.58](apk/dev/4.22.58/README.md).
+
 ## MUVIXA Test 4.22.57 – 2026-12-27 (appli à part)
 
 - Films et séries : l'écran ne se fige plus quand le catalogue change. L'ancienne et la nouvelle liste étaient comparées titre par titre, en relisant toute la base ; elles le sont maintenant sans lire un seul titre (essais automatiques, 20 000 films : 351 ms puis 0,03 ms). Une connexion lente au zapping note ses étapes dans le journal, sans nom de serveur. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.57](apk/dev/4.22.57/README.md).

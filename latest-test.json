@@ -1,13 +1,13 @@
 {
-  "versionCode": 4603,
-  "versionName": "Test 4.22.57",
-  "notes": "- Films et séries : l'écran ne se fige plus quand le catalogue change (la liste n'est plus relue titre par titre)\n- Une connexion lente au zapping note ses étapes dans le journal\n- Contient la 4.22.56 : un refus du fournisseur n'est plus demandé deux fois avec VLC",
+  "versionCode": 4604,
+  "versionName": "Test 4.22.58",
+  "notes": "- Une chaîne trop lourde pour l'appareil n'est plus relancée en boucle : autre qualité, ou message clair\n- Mémoire mieux gérée sur les petits appareils (seuil selon la mémoire libre, moins de mesures sous pression)\n- Contient la 4.22.57 : l'écran Films et Séries ne se fige plus quand le catalogue change",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.57/test/MUVIXA-Test-4.22.57-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.57/test/MUVIXA-Test-4.22.57-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.58/test/MUVIXA-Test-4.22.58-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.58/test/MUVIXA-Test-4.22.58-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "b22dde8eaedc9d9f89bd9c7f725d4e0d1b70ed76d8275dba5f1d2ff2ae70d6b7",
-    "armeabi-v7a": "489501e2b6a9293281daf182fe79a731ea178410cbc650e37160f82abb0b41f7"
+    "arm64-v8a": "34697851072b4807f6c1cc9c723106ac5a7e18310837d32c6348a0d1bbc43fb4",
+    "armeabi-v7a": "feb9a50e6ec86cb8ada7315c22480d9711367799d94b117dd70425e3c2c9650e"
   }
 }

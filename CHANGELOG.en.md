@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.58 – 2026-12-27 (separate app)
+
+- Memory: a version whose player memory runs away (very high definition decoded without the device's help) is no longer restarted in a loop; another quality is tried if there is one, otherwise a clear message. Threshold adapted to the device's free memory, database memory released when Android asks for memory, costly measurements spaced out under pressure. Automated tests: stopped at 535 MB instead of 1,480 MB and more. Not yet tried on a device. Files: [apk/dev/4.22.58](apk/dev/4.22.58/README.md).
+
 ## MUVIXA Test 4.22.57 – 2026-12-27 (separate app)
 
 - Movies and series: the screen no longer freezes when the catalogue changes. The old and new lists were compared title by title, reading the whole database again; they are now compared without reading a single title (automated tests, 20,000 movies: 351 ms, then 0.03 ms). A slow connection when changing channel now logs its steps, with no server name. Not yet tried on a device. Files: [apk/dev/4.22.57](apk/dev/4.22.57/README.md).
