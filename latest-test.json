@@ -1,13 +1,13 @@
 {
-  "versionCode": 4601,
-  "versionName": "Test 4.22.55",
-  "notes": "- Son : le son envoyé tel quel (Dolby vers la TV ou l'ampli) est réessayé une fois là où il avait été abandonné après une simple coupure\n- Contient la 4.22.54 : fichiers ouverts plafonnés, section Ressources des rapports",
+  "versionCode": 4602,
+  "versionName": "Test 4.22.56",
+  "notes": "- Un refus du fournisseur n'est plus demandé deux fois avec VLC : une demande au lieu de deux\n- Contient les 4.22.54 et 4.22.55 : fichiers ouverts plafonnés, son envoyé tel quel réessayé",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.55/test/MUVIXA-Test-4.22.55-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.55/test/MUVIXA-Test-4.22.55-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.56/test/MUVIXA-Test-4.22.56-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.56/test/MUVIXA-Test-4.22.56-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "b8c5719a0762593b9fa9e2ea6b63494aa213098a364e5a62878832457fe05eff",
-    "armeabi-v7a": "81e909d55c8818405b50951c143506dd322430970166e80a7e0eb9f0ff0b6fd4"
+    "arm64-v8a": "8e8cda037053b5e2042ab84ed65f6ea6deeb29ee0e26191c961a1b8f5af0d0a4",
+    "armeabi-v7a": "17c4e69db1b82b1bebee15d58dc0a750fb64c70a67b722862b25d8e532370614"
   }
 }

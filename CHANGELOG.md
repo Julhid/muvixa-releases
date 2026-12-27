@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.56 – 2026-12-27 (appli à part)
+
+- Un refus du fournisseur n'est plus demandé deux fois quand la chaîne est lue avec VLC : une demande au lieu de deux. Une connexion locale muette est fermée au bout de 10 secondes. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.56](apk/dev/4.22.56/README.md).
+
 ## MUVIXA Test 4.22.55 – 2026-12-27 (appli à part)
 
 - Son : là où MUVIXA était passé pour toujours au son décodé après une simple coupure de la sortie son, le son envoyé tel quel (Dolby vers la TV ou l'ampli) est réessayé une fois, seulement si le journal de l'appareil le prouve. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.55](apk/dev/4.22.55/README.md).
