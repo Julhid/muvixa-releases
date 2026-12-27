@@ -118,7 +118,7 @@ Ces liens donnent toujours la dernière version stable. **Google Play** : valida
 
 <sub>Maquettes des widgets, avec des chaînes et des programmes inventés.</sub>
 
-MUVIXA Test s'installe à côté de MUVIXA, sans y toucher. C'est une version d'essai : elle peut avoir des défauts. **[Les fichiers de MUVIXA Test](apk/dev/4.22.59/README.md)** · [Tout le journal des versions](CHANGELOG.md)
+MUVIXA Test s'installe à côté de MUVIXA, sans y toucher. C'est une version d'essai : elle peut avoir des défauts. **[Télécharger MUVIXA Test](https://muvixa.app/go/github-test)** · [Tout le journal des versions](CHANGELOG.md)
 
 ## MUVIXA TV
 

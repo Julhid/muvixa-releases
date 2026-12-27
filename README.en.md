@@ -118,7 +118,7 @@ These links always give the latest stable version. **Google Play**: Google's rev
 
 <sub>Widget mock-ups, with made-up channels and programmes.</sub>
 
-MUVIXA Test installs next to MUVIXA without touching it. It is a test version and may have bugs. **[MUVIXA Test files](apk/dev/4.22.59/README.md)** · [Full changelog](CHANGELOG.en.md)
+MUVIXA Test installs next to MUVIXA without touching it. It is a test version and may have bugs. **[Download MUVIXA Test](https://muvixa.app/go/github-test-en)** · [Full changelog](CHANGELOG.en.md)
 
 ## MUVIXA TV
 
