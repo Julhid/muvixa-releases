@@ -1,4 +1,4 @@
-# MUVIXA pour Windows — préversion 1.10.15
+# MUVIXA pour Windows — préversion 1.10.16
 
 La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les fonctions de l'appli Android, avec une ergonomie pensée pour la souris et le clavier. Elle peut encore avoir des défauts : tes retours sur le forum sont les bienvenus.
 
@@ -9,14 +9,14 @@ La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les
 
 | Fichier | Taille | SHA-256 |
 |---|---|---|
-| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 115 Mo | `a86743382d73da961e3205b87010d1921b74a4fac1bcf6c4b6d014fa9c61e413` |
-| [MUVIXA-PC-1.10.15-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.15-installation.exe) (l'installeur seul) | 115 Mo | `d026276e5dda92dbb5f6c5b96db9ee0c0fae4409ee9633ffc9f78bdc768fc515` |
+| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 115 Mo | `f2cc200160dda52126496d8691fb8a045c805f491b8f97e47f9af00b0f47c715` |
+| [MUVIXA-PC-1.10.16-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.16-installation.exe) (l'installeur seul) | 115 Mo | `108b6ac0bfdc2a165018b701826512a3481fd16230cc8510d3791262b88de77e` |
 
 Windows 10 ou 11, 64 bits. Le lecteur vidéo (moteur VLC) est inclus : rien d'autre à installer.
 
 ## Installer
 
-1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.15-installation.exe`.
+1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.16-installation.exe`.
 2. Windows peut afficher « Windows a protégé votre ordinateur » (l'installeur n'est pas encore signé) : clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 3. Suis l'assistant. Pas besoin de droits d'administrateur si tu choisis l'installation pour toi seul.
 
@@ -31,6 +31,13 @@ Déjà installée ? Installe simplement par-dessus : tes sources, favoris, enreg
 - Enregistrements programmés (« Toutes les diffusions » d'une émission), sur le PC, un disque externe ou un NAS.
 - Mosaïque, Hub Sport et pronostics, vidéos du PC et du NAS, profils, synchronisation avec tes autres écrans.
 - Raccourcis clavier : Espace (pause), F (plein écran), ← → (±10 s), ↑ ↓ (chaînes), chiffres (numéro de chaîne).
+
+## Nouveautés de la 1.10.16
+
+- **Catalogue affiché plus vite** : chaînes, films et séries de la dernière ouverture sont relus 3 à 5 fois plus vite (nouveau format de fichier) et, sur un PC récent, pendant l'ouverture de la fenêtre.
+- **Plus de long rangement après une mise à jour** : ton catalogue rangé est gardé d'une version à l'autre (avant, il fallait environ 8 s pour tout ranger de nouveau après chaque mise à jour).
+- **Ordre des chaînes à ta main** : clic droit sur une chaîne › Monter, Descendre, Mettre en haut, Mettre en bas, ou Ordre d'origine de la catégorie. Le zapping suit cet ordre, et il est synchronisé avec ton téléphone dans les deux sens.
+- **Synchro plus réactive** : ce que tu changes sur ton téléphone arrive dès que tu reviens sur la fenêtre de MUVIXA, sans attendre l'échange suivant (10 min au plus avant).
 
 ## Nouveautés des 1.10.11 à 1.10.15
 
@@ -75,4 +82,4 @@ Déjà installée ? Installe simplement par-dessus : tes sources, favoris, enreg
 - Direct : format choisi d'après la qualité réelle de ta source, secours automatique sur une autre version de la chaîne en cas de panne ou d'image figée, avertissement avant de dépasser les connexions de ton abonnement.
 - Les mises à jour n'interrompent plus jamais une lecture ou un enregistrement.
 
-Construite depuis le commit `d5ced06` de la branche PC, vérifiée automatiquement sur Windows (installation, mise à jour, démarrage, 122 tests réussis).
+Construite depuis le commit `7c59541` de la branche PC, vérifiée automatiquement sur Windows (installation, mise à jour, démarrage, 130 tests réussis).
