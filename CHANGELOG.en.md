@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.62 – 2026-12-27 (separate app)
+
+- Release focused on the player's error message. The "Can't play" message is now drawn inside the player screen and the remote is read directly: the selection no longer jumps back to "Try again" on every second of the countdown, Back always closes the message, CH+ and CH− change channel. A refused channel is no longer sent automatically to a portal that does not answer (set aside for two minutes), and the reason shown is the one of the channel you were watching. A playback-link request to a portal waits 20 seconds at most and is never duplicated. More complete freeze log. Not yet confirmed on a device. Files: [apk/dev/4.22.62](apk/dev/4.22.62/README.md).
+
 ## MUVIXA Test 4.22.61 – 2026-12-27 (separate app)
 
 - Player memory: an emergency protection independent of the three 5-second readings. During the first 30 seconds of a playback, one reading per second; immediate stop if memory has been rising fast for three seconds and the device's free memory is about to run out (automated tests, 1 GB device: stopped at 248 MB after 4 s instead of 15 s). Never on a stable playback. Emoji in names are checked in small batches, outside startup and playback. Not yet tried on a device. Files: [apk/dev/4.22.61](apk/dev/4.22.61/README.md).

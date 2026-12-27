@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.62 – 2026-12-27 (appli à part)
+
+- Version ciblée sur le message d'erreur du lecteur. Le message « Lecture impossible » est dessiné dans l'écran de lecture et la télécommande est lue directement : le choix ne revient plus sur « Réessayer » à chaque seconde du compte à rebours, Retour ferme toujours le message, P+ et P− changent de chaîne. Une chaîne refusée n'est plus renvoyée d'office vers un portail qui ne répond pas (écarté deux minutes), et c'est le motif de la chaîne regardée qui s'affiche. La demande d'un lien de lecture à un portail est attendue 20 secondes au plus et n'est jamais doublée. Journal des blocages plus complet. Pas encore confirmé sur un appareil. Fichiers : [apk/dev/4.22.62](apk/dev/4.22.62/README.md).
+
 ## MUVIXA Test 4.22.61 – 2026-12-27 (appli à part)
 
 - Mémoire du lecteur : protection d'urgence indépendante des trois relevés de 5 s. Pendant les 30 premières secondes d'une lecture, un relevé par seconde ; arrêt immédiat si la mémoire monte vite depuis trois secondes et que la mémoire libre de l'appareil va manquer (essais automatiques, appareil à 1 Go : arrêt à 248 Mo après 4 s au lieu de 15 s). Jamais sur une lecture stable. Émojis des noms vérifiés par petits lots, hors démarrage et hors lecture. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.61](apk/dev/4.22.61/README.md).
