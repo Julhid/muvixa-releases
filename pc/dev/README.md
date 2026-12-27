@@ -1,4 +1,4 @@
-# MUVIXA pour Windows — préversion 1.10.14
+# MUVIXA pour Windows — préversion 1.10.15
 
 La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les fonctions de l'appli Android, avec une ergonomie pensée pour la souris et le clavier. Elle peut encore avoir des défauts : tes retours sur le forum sont les bienvenus.
 
@@ -9,14 +9,14 @@ La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les
 
 | Fichier | Taille | SHA-256 |
 |---|---|---|
-| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 115 Mo | `49ffb743bb712abbca64da5a9a6cbc5ea4727027d128fe71727a6875a7f348bd` |
-| [MUVIXA-PC-1.10.14-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.14-installation.exe) (l'installeur seul) | 115 Mo | `fbecaadeb333d88acedb0be65ff34d6d228cab0afe2b3c83a335ed85d57f908e` |
+| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 115 Mo | `a86743382d73da961e3205b87010d1921b74a4fac1bcf6c4b6d014fa9c61e413` |
+| [MUVIXA-PC-1.10.15-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.15-installation.exe) (l'installeur seul) | 115 Mo | `d026276e5dda92dbb5f6c5b96db9ee0c0fae4409ee9633ffc9f78bdc768fc515` |
 
 Windows 10 ou 11, 64 bits. Le lecteur vidéo (moteur VLC) est inclus : rien d'autre à installer.
 
 ## Installer
 
-1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.14-installation.exe`.
+1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.15-installation.exe`.
 2. Windows peut afficher « Windows a protégé votre ordinateur » (l'installeur n'est pas encore signé) : clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 3. Suis l'assistant. Pas besoin de droits d'administrateur si tu choisis l'installation pour toi seul.
 
@@ -32,7 +32,18 @@ Déjà installée ? Installe simplement par-dessus : tes sources, favoris, enreg
 - Mosaïque, Hub Sport et pronostics, vidéos du PC et du NAS, profils, synchronisation avec tes autres écrans.
 - Raccourcis clavier : Espace (pause), F (plein écran), ← → (±10 s), ↑ ↓ (chaînes), chiffres (numéro de chaîne).
 
-## Nouveautés de la 1.10.14
+## Nouveautés des 1.10.11 à 1.10.15
+
+- **Démarrage beaucoup plus rapide** : la fenêtre s'ouvre en moins d'une seconde sur un PC récent (environ 3 s quand le PC sort de veille), sans attendre tes listes. Les chaînes, films et séries de la dernière ouverture s'affichent aussitôt ; rien n'est rangé de nouveau si rien n'a changé. L'installeur prépare MUVIXA pour ton PC (démarrage de Java accéléré).
+- **Mises à jour visibles** : le numéro de version, en bas du menu, signale une nouvelle version prête (clic : installer et redémarrer) ou la télécharge (pourcentage) ; sinon, un clic cherche tout de suite.
+- **Synchronisation complète avec ton téléphone** : les sources ajoutées d'un côté arrivent de l'autre (celles masquées sur le téléphone arrivent masquées), tes réglages se reprennent d'un clic (langues, filtres, qualité, sous-titres…), ainsi que « À regarder plus tard », les chaînes et catégories masquées, épinglées ou renommées. Une source supprimée sur un autre appareil est seulement masquée ici : rien n'est effacé.
+- **Remplacer un abonnement** (Sources) : tes favoris, reprises et derniers regardés passent sur le nouveau fournisseur, avec un aperçu avant de valider ; annulable pendant 30 jours.
+- **Trakt** : les épisodes et films vus sont bien repris et cochés « Vu » ; bouton « Vérifier le compte » pour voir quel compte est relié et ce qu'il contient.
+- **Photo de profil** : celle de ton téléphone s'affiche, et tu peux en choisir une sur le PC.
+- **Personnalisation** (Réglages › Apparence) : 13 couleurs, 6 fonds (dont Noir pur), halos du fond réglables, taille des affiches, menu réduit aux icônes.
+- Rapports envoyés depuis le PC enfin reçus (ils étaient refusés).
+
+## Nouveautés de la 1.10.10
 
 - Tu as Premium sur ton téléphone ou ta box mais le PC te dit le contraire ? Le message explique maintenant quoi faire : entrer ta clé (MUVX-…) dans Compte › Forfait, ou relier le PC avec ton code de synchronisation.
 
@@ -64,4 +75,4 @@ Déjà installée ? Installe simplement par-dessus : tes sources, favoris, enreg
 - Direct : format choisi d'après la qualité réelle de ta source, secours automatique sur une autre version de la chaîne en cas de panne ou d'image figée, avertissement avant de dépasser les connexions de ton abonnement.
 - Les mises à jour n'interrompent plus jamais une lecture ou un enregistrement.
 
-Construite depuis le commit `f3c46f3` de la branche PC, vérifiée automatiquement sur Windows (installation, mise à jour, démarrage, 122 tests réussis).
+Construite depuis le commit `d5ced06` de la branche PC, vérifiée automatiquement sur Windows (installation, mise à jour, démarrage, 122 tests réussis).
