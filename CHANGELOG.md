@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.59 – 2026-12-27 (appli à part)
+
+- Image trop grande pour les décodeurs de l'appareil : avant de la confier à VLC, qui la décode sans leur aide, MUVIXA vérifie ce qu'elle sait. Un genre d'image qui s'est déjà emballé sur l'appareil est retenu 30 jours et n'est plus tenté ; sans preuve, l'essai a toujours lieu, sous surveillance resserrée (essais automatiques : arrêt à 535 Mo au lieu de 3 040 Mo sur un appareil à 7,6 Go). Parcours de l'utilisateur après un emballement rejoué sur l'écran de lecture. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.59](apk/dev/4.22.59/README.md).
+
 ## MUVIXA Test 4.22.58 – 2026-12-27 (appli à part)
 
 - Mémoire : une version dont la mémoire du lecteur s'emballe (très haute définition décodée sans l'aide de l'appareil) n'est plus relancée en boucle ; autre qualité s'il y en a une, sinon message clair. Seuil adapté à la mémoire libre de l'appareil, mémoire des bases de données rendue quand Android en réclame, mesures coûteuses espacées sous pression. Essais automatiques : arrêt à 535 Mo au lieu de 1 480 Mo et plus. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.58](apk/dev/4.22.58/README.md).

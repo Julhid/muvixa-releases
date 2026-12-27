@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.59 – 2026-12-27 (separate app)
+
+- Picture too large for the device's decoders: before handing it to VLC, which decodes it without their help, MUVIXA checks what it knows. A kind of picture that has already run away on the device is remembered for 30 days and no longer attempted; without proof the attempt always takes place, under closer watch (automated tests: stopped at 535 MB instead of 3,040 MB on a 7.6 GB device). The user's path after a runaway is replayed on the player screen. Not yet tried on a device. Files: [apk/dev/4.22.59](apk/dev/4.22.59/README.md).
+
 ## MUVIXA Test 4.22.58 – 2026-12-27 (separate app)
 
 - Memory: a version whose player memory runs away (very high definition decoded without the device's help) is no longer restarted in a loop; another quality is tried if there is one, otherwise a clear message. Threshold adapted to the device's free memory, database memory released when Android asks for memory, costly measurements spaced out under pressure. Automated tests: stopped at 535 MB instead of 1,480 MB and more. Not yet tried on a device. Files: [apk/dev/4.22.58](apk/dev/4.22.58/README.md).
