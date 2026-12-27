@@ -1,13 +1,13 @@
 {
-  "versionCode": 4606,
-  "versionName": "Test 4.22.60",
-  "notes": "- La surveillance de la mémoire ne dérange plus une lecture stable ; ce qui était retenu comme trop lourd est réévalué après une mise à jour de VLC ou du système\n- Petites box : les émojis des noms (drapeaux) ne figent plus l'écran des chaînes\n- Contient la 4.22.59 : image trop lourde pour l'appareil reconnue avant d'être tentée",
+  "versionCode": 4607,
+  "versionName": "Test 4.22.61",
+  "notes": "- Petits appareils : protection d'urgence quand la mémoire du lecteur s'emballe (arrêt en quelques secondes, sans toucher aux lectures stables)\n- Émojis des noms préparés par petites touches, jamais pendant une lecture\n- Contient la 4.22.60 : surveillance mémoire sans faux positifs, écran des chaînes qui ne se fige plus",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.60/test/MUVIXA-Test-4.22.60-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.60/test/MUVIXA-Test-4.22.60-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.61/test/MUVIXA-Test-4.22.61-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.61/test/MUVIXA-Test-4.22.61-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "24bfa354e003ea9e8ab63df5c01c7eac7364827a9a64d950f12015fb01d993a1",
-    "armeabi-v7a": "4393aa85bcd225b046ecd966ef103854b04532b87a54477d4b47b3ef00ca2bc8"
+    "arm64-v8a": "3b58bf435c1d464ec1eebeff52a38aaabc1dadcbdba3e05d8e3c94911ca76b94",
+    "armeabi-v7a": "ebfd725e19a0fa2afdb92253384874220f8fb9c64e07c15dcbc7a4b99de9511a"
   }
 }

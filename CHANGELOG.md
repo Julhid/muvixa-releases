@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.61 – 2026-12-27 (appli à part)
+
+- Mémoire du lecteur : protection d'urgence indépendante des trois relevés de 5 s. Pendant les 30 premières secondes d'une lecture, un relevé par seconde ; arrêt immédiat si la mémoire monte vite depuis trois secondes et que la mémoire libre de l'appareil va manquer (essais automatiques, appareil à 1 Go : arrêt à 248 Mo après 4 s au lieu de 15 s). Jamais sur une lecture stable. Émojis des noms vérifiés par petits lots, hors démarrage et hors lecture. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.61](apk/dev/4.22.61/README.md).
+
 ## MUVIXA Test 4.22.60 – 2026-12-27 (appli à part)
 
 - Relecture des 4.22.58 et 4.22.59 : la surveillance de la mémoire du lecteur n'intervient plus que si la mémoire monte encore (une lecture stable, même haute, est laissée tranquille) ; la mémoire libre n'écarte un essai que sur les appareils de 2 Go et moins ; ce qui était retenu comme trop lourd est réévalué quand le lecteur VLC ou le système change. Petites box : les émojis des noms de chaînes sont vérifiés hors de l'affichage (écran des chaînes figé plusieurs secondes). Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.60](apk/dev/4.22.60/README.md).
