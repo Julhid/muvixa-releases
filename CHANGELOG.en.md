@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.57 – 2026-12-27 (separate app)
+
+- Movies and series: the screen no longer freezes when the catalogue changes. The old and new lists were compared title by title, reading the whole database again; they are now compared without reading a single title (automated tests, 20,000 movies: 351 ms, then 0.03 ms). A slow connection when changing channel now logs its steps, with no server name. Not yet tried on a device. Files: [apk/dev/4.22.57](apk/dev/4.22.57/README.md).
+
 ## MUVIXA Test 4.22.56 – 2026-12-27 (separate app)
 
 - A refusal from the provider is no longer requested twice when the channel is played with VLC: one request instead of two. A silent local connection is closed after 10 seconds. Not yet tried on a device. Files: [apk/dev/4.22.56](apk/dev/4.22.56/README.md).

@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.57 – 2026-12-27 (appli à part)
+
+- Films et séries : l'écran ne se fige plus quand le catalogue change. L'ancienne et la nouvelle liste étaient comparées titre par titre, en relisant toute la base ; elles le sont maintenant sans lire un seul titre (essais automatiques, 20 000 films : 351 ms puis 0,03 ms). Une connexion lente au zapping note ses étapes dans le journal, sans nom de serveur. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.57](apk/dev/4.22.57/README.md).
+
 ## MUVIXA Test 4.22.56 – 2026-12-27 (appli à part)
 
 - Un refus du fournisseur n'est plus demandé deux fois quand la chaîne est lue avec VLC : une demande au lieu de deux. Une connexion locale muette est fermée au bout de 10 secondes. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.56](apk/dev/4.22.56/README.md).

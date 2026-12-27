@@ -1,13 +1,13 @@
 {
-  "versionCode": 4602,
-  "versionName": "Test 4.22.56",
-  "notes": "- Un refus du fournisseur n'est plus demandé deux fois avec VLC : une demande au lieu de deux\n- Contient les 4.22.54 et 4.22.55 : fichiers ouverts plafonnés, son envoyé tel quel réessayé",
+  "versionCode": 4603,
+  "versionName": "Test 4.22.57",
+  "notes": "- Films et séries : l'écran ne se fige plus quand le catalogue change (la liste n'est plus relue titre par titre)\n- Une connexion lente au zapping note ses étapes dans le journal\n- Contient la 4.22.56 : un refus du fournisseur n'est plus demandé deux fois avec VLC",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.56/test/MUVIXA-Test-4.22.56-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.56/test/MUVIXA-Test-4.22.56-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.57/test/MUVIXA-Test-4.22.57-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.57/test/MUVIXA-Test-4.22.57-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "8e8cda037053b5e2042ab84ed65f6ea6deeb29ee0e26191c961a1b8f5af0d0a4",
-    "armeabi-v7a": "17c4e69db1b82b1bebee15d58dc0a750fb64c70a67b722862b25d8e532370614"
+    "arm64-v8a": "b22dde8eaedc9d9f89bd9c7f725d4e0d1b70ed76d8275dba5f1d2ff2ae70d6b7",
+    "armeabi-v7a": "489501e2b6a9293281daf182fe79a731ea178410cbc650e37160f82abb0b41f7"
   }
 }
