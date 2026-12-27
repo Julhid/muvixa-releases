@@ -2,6 +2,12 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.54 – 2026-12-27 (appli à part)
+
+- Fichiers ouverts : la cause est trouvée et plafonnée. Chaque logo ou affiche gardé en mémoire ouvrait un fichier, sans limite en nombre ; au-delà de 600 fichiers ouverts, les nouvelles images n'en ouvrent plus.
+- Rapports : nouvelle section « Ressources » (fichiers ouverts, connexions, fils, mémoire, évolution, dernières opérations avant une hausse), sans aucun nom de fichier ni de fournisseur.
+- Son sans image : le journal note ce que le décodeur a fait. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.54](apk/dev/4.22.54/README.md).
+
 ## MUVIXA Test 4.22.53 – 2026-12-26 (appli à part)
 
 - L'appli ne se ferme plus au premier lancement de VLC quand elle a trop de fichiers ouverts : VLC est chargé en avance, sinon la lecture passe par ExoPlayer ou un message s'affiche.

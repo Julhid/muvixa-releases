@@ -2,6 +2,12 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.54 – 2026-12-27 (separate app)
+
+- Open files: the cause is found and capped. Every logo or poster kept in memory opened a file, with no limit on their number; above 600 open files, new images no longer open one.
+- Reports: new "Resources" section (open files, connections, threads, memory, their evolution, the last operations before a rise), with no file or provider name.
+- Sound without picture: the log records what the decoder did. Not yet tried on a device. Files: [apk/dev/4.22.54](apk/dev/4.22.54/README.md).
+
 ## MUVIXA Test 4.22.53 – 2026-12-26 (separate app)
 
 - The app no longer closes the first time VLC starts while it has too many open files: VLC is loaded ahead of time, otherwise playback goes through ExoPlayer or a message is shown.

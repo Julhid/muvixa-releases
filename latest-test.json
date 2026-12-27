@@ -1,13 +1,13 @@
 {
-  "versionCode": 4599,
-  "versionName": "Test 4.22.53",
-  "notes": "- L'appli ne se ferme plus au premier lancement de VLC quand elle a trop de fichiers ouverts\n- Rapports : nombre et sorte des fichiers ouverts, noms des bibliothèques gardés après un plantage",
+  "versionCode": 4600,
+  "versionName": "Test 4.22.54",
+  "notes": "- Fichiers ouverts : la cause est trouvée (une image gardée en mémoire ouvrait un fichier) et plafonnée\n- Rapports : nouvelle section Ressources (fichiers ouverts, connexions, fils, mémoire)\n- Son sans image : journal plus précis",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.53/test/MUVIXA-Test-4.22.53-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.53/test/MUVIXA-Test-4.22.53-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.54/test/MUVIXA-Test-4.22.54-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.54/test/MUVIXA-Test-4.22.54-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "c5b3e4349aa849632263111a33c51777420fb3ef6d4583d9f0b2f157e9796882",
-    "armeabi-v7a": "d5b3abbe30cb4d496a880295c1dafd500a4995e533eaf7c04a1814bd6074f74f"
+    "arm64-v8a": "281a4ee956dbecb7362ea98f052bfc2c64651233eead186e4cc8fcd95a3bf91a",
+    "armeabi-v7a": "68c4117b4dcf34b726e22c2ba324bb6b582743d47b15e7f7cc718df3ae5f05aa"
   }
 }
