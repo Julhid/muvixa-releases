@@ -1,4 +1,4 @@
-# MUVIXA pour Windows — préversion 1.10.10
+# MUVIXA pour Windows — préversion 1.10.11
 
 La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les fonctions de l'appli Android, avec une ergonomie pensée pour la souris et le clavier. Elle peut encore avoir des défauts : tes retours sur le forum sont les bienvenus.
 
@@ -9,14 +9,14 @@ La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les
 
 | Fichier | Taille | SHA-256 |
 |---|---|---|
-| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 114 Mo | `6083f623d83dd4e244711fdbbb04909d03ec91d8223b887c22526228ffe36f16` |
-| [MUVIXA-PC-1.10.10-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.10-installation.exe) (l'installeur seul) | 115 Mo | `9b130d844c6996a391827d40f692f53b89da6a4dd7037f37f2f000a4ae2c9dfc` |
+| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 115 Mo | `15a1ff5242bbd7c5202423781b4774b07bffd51ed5f310467e8c4a3849be0953` |
+| [MUVIXA-PC-1.10.11-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.11-installation.exe) (l'installeur seul) | 115 Mo | `7b9f4393dfddd477a925e15e43b0358982be06f02ab4468770e010a3b6d175cb` |
 
 Windows 10 ou 11, 64 bits. Le lecteur vidéo (moteur VLC) est inclus : rien d'autre à installer.
 
 ## Installer
 
-1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.10-installation.exe`.
+1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.11-installation.exe`.
 2. Windows peut afficher « Windows a protégé votre ordinateur » (l'installeur n'est pas encore signé) : clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 3. Suis l'assistant. Pas besoin de droits d'administrateur si tu choisis l'installation pour toi seul.
 
@@ -32,7 +32,7 @@ Déjà installée ? Installe simplement par-dessus : tes sources, favoris, enreg
 - Mosaïque, Hub Sport et pronostics, vidéos du PC et du NAS, profils, synchronisation avec tes autres écrans.
 - Raccourcis clavier : Espace (pause), F (plein écran), ← → (±10 s), ↑ ↓ (chaînes), chiffres (numéro de chaîne).
 
-## Nouveautés de la 1.10.10
+## Nouveautés de la 1.10.11
 
 - Tu as Premium sur ton téléphone ou ta box mais le PC te dit le contraire ? Le message explique maintenant quoi faire : entrer ta clé (MUVX-…) dans Compte › Forfait, ou relier le PC avec ton code de synchronisation.
 
