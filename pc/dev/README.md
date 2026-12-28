@@ -1,4 +1,4 @@
-# MUVIXA pour Windows — préversion 1.10.29
+# MUVIXA pour Windows — préversion 1.10.30
 
 La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les fonctions de l'appli Android, avec une ergonomie pensée pour la souris et le clavier. Elle peut encore avoir des défauts : tes retours sur le forum sont les bienvenus.
 
@@ -9,14 +9,14 @@ La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les
 
 | Fichier | Taille | SHA-256 |
 |---|---|---|
-| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 115 Mo | `8af00da4f34877bb0547fa30c956e8cf5027e877ad8c3208a61b177f40851f88` |
-| [MUVIXA-PC-1.10.29-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.29-installation.exe) (l'installeur seul) | 115 Mo | `0de79b5da3c8cb7c29f1e40291d73f2a297e6bee18b1384c5def47405f6534f7` |
+| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 115 Mo | `2dc0524bd3fd4e2a0991d3ff089b3bf5ba27f900533c68a16fe7d5b2bb6646d5` |
+| [MUVIXA-PC-1.10.30-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.30-installation.exe) (l'installeur seul) | 115 Mo | `4dd8e434f368599362532f709156245bdcbb022e8d4024b38a274a9d597d568d` |
 
 Windows 10 ou 11, 64 bits. Le lecteur vidéo (moteur VLC) est inclus : rien d'autre à installer.
 
 ## Installer
 
-1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.29-installation.exe`.
+1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.30-installation.exe`.
 2. Windows peut afficher « Windows a protégé votre ordinateur » (l'installeur n'est pas encore signé) : clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 3. Suis l'assistant. Pas besoin de droits d'administrateur si tu choisis l'installation pour toi seul.
 
@@ -31,6 +31,11 @@ Déjà installée ? Installe simplement par-dessus : tes sources, favoris, enreg
 - Enregistrements programmés (« Toutes les diffusions » d'une émission), sur le PC, un disque externe ou un NAS.
 - Mosaïque, Hub Sport et pronostics, vidéos du PC et du NAS, profils, synchronisation avec tes autres écrans.
 - Raccourcis clavier : Espace (pause), F (plein écran), ← → (±10 s), ↑ ↓ (chaînes), chiffres (numéro de chaîne).
+
+## Nouveautés de la 1.10.30
+
+- **Mes vidéos** : plus de plantage en ouvrant un dossier juste après une vidéo.
+- **Envoyer un rapport** : le numéro est copié tout seul, il n'y a plus qu'à le coller (bouton Copier en plus).
 
 ## Nouveautés de la 1.10.29
 
@@ -148,4 +153,4 @@ Déjà installée ? Installe simplement par-dessus : tes sources, favoris, enreg
 - Direct : format choisi d'après la qualité réelle de ta source, secours automatique sur une autre version de la chaîne en cas de panne ou d'image figée, avertissement avant de dépasser les connexions de ton abonnement.
 - Les mises à jour n'interrompent plus jamais une lecture ou un enregistrement.
 
-Construite depuis le commit `927cd02` de la branche PC, vérifiée automatiquement sur Windows (installation, mise à jour, démarrage, 147 tests réussis).
+Construite depuis le commit `4991a0a` de la branche PC, vérifiée automatiquement sur Windows (installation, mise à jour, démarrage, 147 tests réussis).
