@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.63 – 2026-12-28 (appli à part)
+
+- Sport Center : les matchs et les courses du guide, par jour, sport et compétition, avec les chaînes de tes sources qui les annoncent et le degré de certitude. Équipes suivies reconnues sous plusieurs noms, option sans spoiler, rappels 2, 5, 15 minutes ou 1 heure avant (un seul par match, temps restant exact). Ancien écran Sport disponible dans les réglages. Contient la 4.22.62. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.63](apk/dev/4.22.63/README.md).
+
 ## MUVIXA Test 4.22.62 – 2026-12-27 (appli à part)
 
 - Version ciblée sur le message d'erreur du lecteur. Le message « Lecture impossible » est dessiné dans l'écran de lecture et la télécommande est lue directement : le choix ne revient plus sur « Réessayer » à chaque seconde du compte à rebours, Retour ferme toujours le message, P+ et P− changent de chaîne. Une chaîne refusée n'est plus renvoyée d'office vers un portail qui ne répond pas (écarté deux minutes), et c'est le motif de la chaîne regardée qui s'affiche. La demande d'un lien de lecture à un portail est attendue 20 secondes au plus et n'est jamais doublée. Journal des blocages plus complet. Pas encore confirmé sur un appareil. Fichiers : [apk/dev/4.22.62](apk/dev/4.22.62/README.md).

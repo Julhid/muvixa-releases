@@ -1,13 +1,13 @@
 {
-  "versionCode": 4608,
-  "versionName": "Test 4.22.62",
-  "notes": "- Message « Lecture impossible » : le choix reste où tu l'as mis, Retour le ferme, P+ et P− changent de chaîne\n- Source qui refuse et autre source muette : retour à la chaîne regardée avec son vrai motif, plus de tour en rond\n- Portail qui ne répond pas : 20 secondes d'attente au plus, la télécommande répond pendant ce temps\n- Contient la 4.22.61 : protection d'urgence de la mémoire sur les petits appareils",
+  "versionCode": 4609,
+  "versionName": "Test 4.22.63",
+  "notes": "- Nouveau : Sport Center, les matchs de ton guide par jour, sport et compétition, avec les chaînes de tes sources qui les annoncent\n- Tes équipes reconnues sous plusieurs noms, scores masqués si tu veux\n- Rappels 2, 5, 15 minutes ou 1 heure avant, un seul par match\n- L'ancien écran Sport reste disponible dans les réglages\n- Contient la 4.22.62 : message « Lecture impossible »",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.62/test/MUVIXA-Test-4.22.62-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.62/test/MUVIXA-Test-4.22.62-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.63/test/MUVIXA-Test-4.22.63-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.63/test/MUVIXA-Test-4.22.63-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "3c6e9284e51cff2aa58a6d69620f73c860f5d120247287ed7629066f2ae4b75b",
-    "armeabi-v7a": "82905d6aeaadd14fbb2b39faa235cb84e17e4f310941e66896a8b3bbb51afb33"
+    "arm64-v8a": "2e350eb505a8b434fa353c54f4e20cab7ef85d4e3d204634628671841eea5247",
+    "armeabi-v7a": "97af1184a0b9eb719aa73674e36a03e513d65705347cf0d2dfaaa3338deaa94a"
   }
 }

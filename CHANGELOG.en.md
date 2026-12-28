@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.63 – 2026-12-28 (separate app)
+
+- Sport Center: matches and races from your TV guide, by day, sport and competition, with the channels of your own sources that announce them and how certain the match is. Followed teams recognised under several names, no-spoiler option, reminders 2, 5, 15 minutes or 1 hour ahead (one per match, exact time left). The previous Sport screen is still available in the settings. Includes 4.22.62. Not yet tried on a device. Files: [apk/dev/4.22.63](apk/dev/4.22.63/README.md).
+
 ## MUVIXA Test 4.22.62 – 2026-12-27 (separate app)
 
 - Release focused on the player's error message. The "Can't play" message is now drawn inside the player screen and the remote is read directly: the selection no longer jumps back to "Try again" on every second of the countdown, Back always closes the message, CH+ and CH− change channel. A refused channel is no longer sent automatically to a portal that does not answer (set aside for two minutes), and the reason shown is the one of the channel you were watching. A playback-link request to a portal waits 20 seconds at most and is never duplicated. More complete freeze log. Not yet confirmed on a device. Files: [apk/dev/4.22.62](apk/dev/4.22.62/README.md).
