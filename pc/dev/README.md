@@ -1,4 +1,4 @@
-# MUVIXA pour Windows — préversion 1.10.23
+# MUVIXA pour Windows — préversion 1.10.24
 
 La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les fonctions de l'appli Android, avec une ergonomie pensée pour la souris et le clavier. Elle peut encore avoir des défauts : tes retours sur le forum sont les bienvenus.
 
@@ -9,14 +9,14 @@ La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les
 
 | Fichier | Taille | SHA-256 |
 |---|---|---|
-| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 115 Mo | `af76298cba0bdade42305c38d600d0c7b27597c1bfd57849f0746f956468867b` |
-| [MUVIXA-PC-1.10.23-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.23-installation.exe) (l'installeur seul) | 115 Mo | `bdf06559d85ab5bd33decd15f7142725ee80995c74aec0ae254d2fb0e925f2a7` |
+| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 115 Mo | `e2720a779849ed12b6df788d57649cff505e5c2a968a99d662728cb26d6916cd` |
+| [MUVIXA-PC-1.10.24-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.24-installation.exe) (l'installeur seul) | 115 Mo | `ba87e3e10980fea0a1e472849a2ac8a96ed1e88ae9a0e21e1743d465ef8a3119` |
 
 Windows 10 ou 11, 64 bits. Le lecteur vidéo (moteur VLC) est inclus : rien d'autre à installer.
 
 ## Installer
 
-1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.23-installation.exe`.
+1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.24-installation.exe`.
 2. Windows peut afficher « Windows a protégé votre ordinateur » (l'installeur n'est pas encore signé) : clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 3. Suis l'assistant. Pas besoin de droits d'administrateur si tu choisis l'installation pour toi seul.
 
@@ -31,6 +31,13 @@ Déjà installée ? Installe simplement par-dessus : tes sources, favoris, enreg
 - Enregistrements programmés (« Toutes les diffusions » d'une émission), sur le PC, un disque externe ou un NAS.
 - Mosaïque, Hub Sport et pronostics, vidéos du PC et du NAS, profils, synchronisation avec tes autres écrans.
 - Raccourcis clavier : Espace (pause), F (plein écran), ← → (±10 s), ↑ ↓ (chaînes), chiffres (numéro de chaîne).
+
+## Nouveautés de la 1.10.24
+
+- **Revoir** à l'accueil : les émissions récentes de tes chaînes favorites (ou de la TNT) en replay, comme sur Android. Masquable dans les Réglages.
+- **Guide décalé chaîne par chaîne** : clic droit sur une émission du guide, +30 / −30 min, ou remise à l'heure. Réglable aussi depuis ton espace client.
+- **Films du réseau** (NAS, dossier partagé) : ceux qui ont des accents dans le nom s'ouvrent maintenant.
+- La mise à jour est aussi proposée quand tu reviens sur la fenêtre, plus besoin de relancer MUVIXA.
 
 ## Nouveautés de la 1.10.23
 
@@ -115,4 +122,4 @@ Déjà installée ? Installe simplement par-dessus : tes sources, favoris, enreg
 - Direct : format choisi d'après la qualité réelle de ta source, secours automatique sur une autre version de la chaîne en cas de panne ou d'image figée, avertissement avant de dépasser les connexions de ton abonnement.
 - Les mises à jour n'interrompent plus jamais une lecture ou un enregistrement.
 
-Construite depuis le commit `ac44755` de la branche PC, vérifiée automatiquement sur Windows (installation, mise à jour, démarrage, 140 tests réussis).
+Construite depuis le commit `30b8671` de la branche PC, vérifiée automatiquement sur Windows (installation, mise à jour, démarrage, 143 tests réussis).
