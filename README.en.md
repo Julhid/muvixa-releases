@@ -33,7 +33,7 @@
 | 🔥 **Fire TV** | APK `armeabi-v7a` | [**Step-by-step guide**](https://muvixa.app/go/github-fire-tv-en) |
 | 💻 **Windows 10 and 11** | Preview, in testing | [**See the PC version**](https://muvixa.app/go/github-pc-en) |
 
-These links always give the latest stable version. **Google Play**: Google's review is in progress; the APK stays here in the meantime.
+These links always give the latest stable version. **Google Play**: MUVIXA is available to everyone, [**open the Google Play listing**](https://muvixa.app/go/github-play-en). The APK stays here for devices without the Play Store.
 
 ## In pictures
 
