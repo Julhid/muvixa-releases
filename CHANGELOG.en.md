@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.66 – 2026-12-28 (separate app)
+
+- Sport Center: competition pages (standings, scorers, results), team and match pages, Formula 1, pick-your-own multiview, Sport panel during playback, followed teams synced across devices. Sync: when a device and the account share no common state yet, favourites are united instead of replaced. Large libraries: a refresh that changes nothing no longer restarts the sorting of movies. Includes 4.22.65. Not yet tried on a device. Files: [apk/dev/4.22.66](apk/dev/4.22.66/README.md).
+
 ## MUVIXA Test 4.22.65 – 2026-12-28 (separate app)
 
 - Startup: the home screen no longer waits 0.8 seconds for the other sources when they were late at the previous start (boxes with several large subscriptions); the gain shows from the second start. Upgrade tests from 4.20 added on our side. Includes 4.22.64. Not yet tried on a device. Files: [apk/dev/4.22.65](apk/dev/4.22.65/README.md).

@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.66 – 2026-12-28 (appli à part)
+
+- Sport Center : fiches de compétition (classement, buteurs, résultats), d'équipe et de match, Formule 1, mosaïque au choix, panneau Sport pendant la lecture, équipes suivies synchronisées entre appareils. Synchronisation : sans état commun entre l'appareil et le compte, les favoris sont réunis au lieu d'être remplacés. Grandes médiathèques : une actualisation qui ne change rien ne relance plus le tri des films. Contient la 4.22.65. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.66](apk/dev/4.22.66/README.md).
+
 ## MUVIXA Test 4.22.65 – 2026-12-28 (appli à part)
 
 - Démarrage : l'accueil n'attend plus 0,8 seconde les autres sources quand elles étaient en retard au démarrage précédent (box à plusieurs gros abonnements) ; gain à partir du deuxième démarrage. Tests de mise à jour depuis la 4.20 ajoutés de notre côté. Contient la 4.22.64. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.65](apk/dev/4.22.65/README.md).
