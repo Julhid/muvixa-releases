@@ -1,13 +1,13 @@
 {
-  "versionCode": 4610,
-  "versionName": "Test 4.22.64",
-  "notes": "- Sport Center : résumé de tes matchs chaque matin ou pour le week-end (à activer dans Sport › Mes équipes), rappels qui suivent un match décalé\n- Ouverture du lecteur : l'écran n'attend plus un fichier de réglages quand le disque est occupé\n- Premier lancement de VLC préparé en avance, hors de l'affichage (appareils d'au moins 1,5 Go)\n- Contient la 4.22.63 : Sport Center",
+  "versionCode": 4611,
+  "versionName": "Test 4.22.65",
+  "notes": "- L'accueil n'attend plus 0,8 seconde les autres sources quand elles arrivent trop tard (gain à partir du deuxième démarrage)\n- Contient la 4.22.64 : résumé de tes matchs, ouverture du lecteur et VLC préparés hors de l'affichage",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.64/test/MUVIXA-Test-4.22.64-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.64/test/MUVIXA-Test-4.22.64-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.65/test/MUVIXA-Test-4.22.65-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.65/test/MUVIXA-Test-4.22.65-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "0f5ee2201e3b4b446c8534e505d79cbdc52e5fd051714dfff601ed8198af4fe2",
-    "armeabi-v7a": "0a5a1ea75eb1b86db347bd82570584aff42bee576f92707ced705abfccfd0183"
+    "arm64-v8a": "572a2ccd268adfb0a3ab79d28717cb020b551e99154f86a722a9636e6f2db1cc",
+    "armeabi-v7a": "30449013b01467b32ccbb9242f3b83c1effc4bab2480e94499aff0c68df137e0"
   }
 }

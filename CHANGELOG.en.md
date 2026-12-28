@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.65 – 2026-12-28 (separate app)
+
+- Startup: the home screen no longer waits 0.8 seconds for the other sources when they were late at the previous start (boxes with several large subscriptions); the gain shows from the second start. Upgrade tests from 4.20 added on our side. Includes 4.22.64. Not yet tried on a device. Files: [apk/dev/4.22.65](apk/dev/4.22.65/README.md).
+
 ## MUVIXA Test 4.22.64 – 2026-12-28 (separate app)
 
 - Sport Center: a digest of the matches of the teams you follow, every morning or for the weekend, without scores (off by default, set it in Sport › My teams); a reminder now follows a match moved by less than 2 hours. Two display stalls found on a TV box: when the player opens, the screen no longer waits for a settings file while the disk is busy (3.1 s); VLC, which was prepared on the display thread the first time a channel used it (2.1 s), is now prepared ahead of time on devices with at least 1.5 GB. Not yet confirmed on a device. Files: [apk/dev/4.22.64](apk/dev/4.22.64/README.md).

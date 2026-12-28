@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.65 – 2026-12-28 (appli à part)
+
+- Démarrage : l'accueil n'attend plus 0,8 seconde les autres sources quand elles étaient en retard au démarrage précédent (box à plusieurs gros abonnements) ; gain à partir du deuxième démarrage. Tests de mise à jour depuis la 4.20 ajoutés de notre côté. Contient la 4.22.64. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.65](apk/dev/4.22.65/README.md).
+
 ## MUVIXA Test 4.22.64 – 2026-12-28 (appli à part)
 
 - Sport Center : résumé des matchs des équipes suivies, chaque matin ou pour le week-end, sans score (coupé au départ, réglage dans Sport › Mes équipes) ; un rappel suit maintenant un match avancé ou reculé de moins de 2 heures. Deux blocages de l'affichage relevés sur une box : à l'ouverture du lecteur, l'écran n'attend plus un fichier de réglages quand le disque est occupé (3,1 s) ; la préparation de VLC, qui se faisait sur le fil de l'affichage au premier passage sur une chaîne lue par VLC (2,1 s), est faite en avance sur les appareils d'au moins 1,5 Go. Pas encore confirmé sur un appareil. Fichiers : [apk/dev/4.22.64](apk/dev/4.22.64/README.md).
