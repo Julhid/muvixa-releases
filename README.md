@@ -468,5 +468,6 @@ Ce dépôt sert à **publier** MUVIXA. Le code source n'y figure pas.
 ---
 
 <div align="center">
+<sub>MUVIXA est une application <a href="https://julhid.dev/">Julhid Software</a>.</sub><br>
 <sub>© 2025-2026 Julien Hidalgo. Tous droits réservés. MUVIXA n'est affilié à aucun fournisseur de contenus, chaîne ou plateforme cités.</sub>
 </div>

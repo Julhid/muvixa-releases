@@ -469,5 +469,6 @@ This repository is used to **publish** MUVIXA. The source code is not included.
 ---
 
 <div align="center">
+<sub>MUVIXA is an app by <a href="https://julhid.dev/">Julhid Software</a>.</sub><br>
 <sub>© 2025-2026 Julien Hidalgo. All rights reserved. MUVIXA is not affiliated with any content provider, channel or platform.</sub>
 </div>
