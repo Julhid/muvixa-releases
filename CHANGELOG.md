@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.64 – 2026-12-28 (appli à part)
+
+- Sport Center : résumé des matchs des équipes suivies, chaque matin ou pour le week-end, sans score (coupé au départ, réglage dans Sport › Mes équipes) ; un rappel suit maintenant un match avancé ou reculé de moins de 2 heures. Deux blocages de l'affichage relevés sur une box : à l'ouverture du lecteur, l'écran n'attend plus un fichier de réglages quand le disque est occupé (3,1 s) ; la préparation de VLC, qui se faisait sur le fil de l'affichage au premier passage sur une chaîne lue par VLC (2,1 s), est faite en avance sur les appareils d'au moins 1,5 Go. Pas encore confirmé sur un appareil. Fichiers : [apk/dev/4.22.64](apk/dev/4.22.64/README.md).
+
 ## MUVIXA Test 4.22.63 – 2026-12-28 (appli à part)
 
 - Sport Center : les matchs et les courses du guide, par jour, sport et compétition, avec les chaînes de tes sources qui les annoncent et le degré de certitude. Équipes suivies reconnues sous plusieurs noms, option sans spoiler, rappels 2, 5, 15 minutes ou 1 heure avant (un seul par match, temps restant exact). Ancien écran Sport disponible dans les réglages. Contient la 4.22.62. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.63](apk/dev/4.22.63/README.md).

@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.64 – 2026-12-28 (separate app)
+
+- Sport Center: a digest of the matches of the teams you follow, every morning or for the weekend, without scores (off by default, set it in Sport › My teams); a reminder now follows a match moved by less than 2 hours. Two display stalls found on a TV box: when the player opens, the screen no longer waits for a settings file while the disk is busy (3.1 s); VLC, which was prepared on the display thread the first time a channel used it (2.1 s), is now prepared ahead of time on devices with at least 1.5 GB. Not yet confirmed on a device. Files: [apk/dev/4.22.64](apk/dev/4.22.64/README.md).
+
 ## MUVIXA Test 4.22.63 – 2026-12-28 (separate app)
 
 - Sport Center: matches and races from your TV guide, by day, sport and competition, with the channels of your own sources that announce them and how certain the match is. Followed teams recognised under several names, no-spoiler option, reminders 2, 5, 15 minutes or 1 hour ahead (one per match, exact time left). The previous Sport screen is still available in the settings. Includes 4.22.62. Not yet tried on a device. Files: [apk/dev/4.22.63](apk/dev/4.22.63/README.md).
