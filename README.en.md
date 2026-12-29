@@ -31,6 +31,7 @@
 | 📱 **Phone, tablet** | APK `arm64-v8a` | [**Download**](https://muvixa.app/go/github-apk-tel-en) |
 | 📺 **Android TV, Google TV, box, TV stick** | APK `armeabi-v7a` | [**Download**](https://muvixa.app/go/github-apk-tv-en) |
 | 🔥 **Fire TV** | APK `armeabi-v7a` | [**Step-by-step guide**](https://muvixa.app/go/github-fire-tv-en) |
+| 🔢 **With the Downloader app** | Official code **`9207795`** | [**See the steps**](https://muvixa.app/downloader?lang=en) |
 | 💻 **Windows 10 and 11** | Preview, in testing | [**See the PC version**](https://muvixa.app/go/github-pc-en) |
 
 These links always give the latest stable version. **Google Play**: MUVIXA is available to everyone, [**open the Google Play listing**](https://muvixa.app/go/github-play-en). The APK stays here for devices without the Play Store.
@@ -329,8 +330,10 @@ Members of the msieurlolo forum get lifetime Premium with the code posted on the
 
 **On an Android TV, a box or a Fire TV**
 1. Install the **Downloader** app from the TV's store.
-2. Type `muvixa.app/maj` and open the `armeabi-v7a` file.
-3. Allow Downloader to install unknown apps when the TV asks.
+2. Allow Downloader to install unknown apps in the TV settings.
+3. Type the official code **`9207795`**: the latest stable version downloads. Choose Install (or Update), then Open.
+
+The code never changes, and anyone can check where it leads at `aftv.news/9207795+`. It does not work on Fire TV devices running Vega OS. If your TV has Google Play, install MUVIXA from there instead: updates are automatic. [Detailed steps](https://muvixa.app/downloader?lang=en)
 
 **Updates**: MUVIXA tells you when a new version is out. It installs over the old one, without losing your settings.
 

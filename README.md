@@ -31,6 +31,7 @@
 | 📱 **Téléphone, tablette** | APK `arm64-v8a` | [**Télécharger**](https://muvixa.app/go/github-apk-tel) |
 | 📺 **Android TV, Google TV, box, clé TV** | APK `armeabi-v7a` | [**Télécharger**](https://muvixa.app/go/github-apk-tv) |
 | 🔥 **Fire TV** | APK `armeabi-v7a` | [**Guide pas à pas**](https://muvixa.app/go/github-fire-tv) |
+| 🔢 **Avec l'appli Downloader** | Code officiel **`9207795`** | [**Voir les étapes**](https://muvixa.app/downloader) |
 | 💻 **Windows 10 et 11** | Préversion, en test | [**Voir la version PC**](https://muvixa.app/go/github-pc) |
 
 Ces liens donnent toujours la dernière version stable. **Google Play** : MUVIXA est disponible pour tous, [**ouvrir la fiche Google Play**](https://muvixa.app/go/github-play). L'APK reste ici pour les appareils sans Play Store.
@@ -327,8 +328,10 @@ Les membres du forum msieurlolo ont Premium à vie avec le code publié sur le f
 
 **Sur une TV Android, une box ou une Fire TV**
 1. Installe l'appli **Downloader** depuis le magasin de la TV.
-2. Tape `muvixa.app/maj` et ouvre le fichier `armeabi-v7a`.
-3. Autorise l'installation d'applis inconnues pour Downloader quand la TV le demande.
+2. Autorise Downloader à installer des applis inconnues dans les réglages de la TV.
+3. Tape le code officiel **`9207795`** : la dernière version stable se télécharge. Choisis Installer (ou Mettre à jour), puis Ouvrir.
+
+Le code ne change jamais, et chacun peut vérifier où il mène sur `aftv.news/9207795+`. Il ne marche pas sur les Fire TV sous Vega OS. Si ta TV a Google Play, installe plutôt MUVIXA par là : les mises à jour sont automatiques. [Les étapes en détail](https://muvixa.app/downloader)
 
 **Mises à jour** : MUVIXA te prévient quand une nouvelle version sort. Elle s'installe par-dessus l'ancienne, sans perdre tes réglages.
 
