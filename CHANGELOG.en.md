@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.68 – 2026-12-29 (separate app)
+
+- Sport Center controlled from the phone remote and My space (app side; the tab and the block come with the website). Import of favourites from another app (M3U, XSPF, Enigma2, Kodi, JSON, text). Free plan: “Use here instead”, reinstall recognised, help code. Premium licence: key kept after a refusal, “Reactivate my licence”. Trakt: resumes without loss after an interruption. Channels: a refresh that changes nothing no longer restarts the sorting. Includes 4.22.66; there was no 4.22.67.
+
 ## MUVIXA Test 4.22.66 – 2026-12-28 (separate app)
 
 - Sport Center: competition pages (standings, scorers, results), team and match pages, Formula 1, pick-your-own multiview, Sport panel during playback, followed teams synced across devices. Sync: when a device and the account share no common state yet, favourites are united instead of replaced. Large libraries: a refresh that changes nothing no longer restarts the sorting of movies. Includes 4.22.65. Not yet tried on a device. Files: [apk/dev/4.22.66](apk/dev/4.22.66/README.md).

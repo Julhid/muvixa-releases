@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.68 – 2026-12-29 (appli à part)
+
+- Sport Center piloté depuis la télécommande du téléphone et Mon espace (côté appli ; l'onglet et le bloc arrivent avec le site). Import des favoris d'une autre appli (M3U, XSPF, Enigma2, Kodi, JSON, texte). Forfait gratuit : « Utiliser ici à la place », réinstallation reconnue, code d'aide. Licence Premium : clé gardée après un refus, « Réactiver ma licence ». Trakt : reprise sans perte après une coupure. Chaînes : une actualisation qui ne change rien ne relance plus le rangement. Contient la 4.22.66 ; pas de 4.22.67.
+
 ## MUVIXA Test 4.22.66 – 2026-12-28 (appli à part)
 
 - Sport Center : fiches de compétition (classement, buteurs, résultats), d'équipe et de match, Formule 1, mosaïque au choix, panneau Sport pendant la lecture, équipes suivies synchronisées entre appareils. Synchronisation : sans état commun entre l'appareil et le compte, les favoris sont réunis au lieu d'être remplacés. Grandes médiathèques : une actualisation qui ne change rien ne relance plus le tri des films. Contient la 4.22.65. Pas encore essayé sur un appareil. Fichiers : [apk/dev/4.22.66](apk/dev/4.22.66/README.md).

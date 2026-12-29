@@ -1,13 +1,13 @@
 {
-  "versionCode": 4612,
-  "versionName": "Test 4.22.66",
-  "notes": "- Sport Center : fiches de compétition, d'équipe et de match, Formule 1, mosaïque au choix, panneau Sport pendant la lecture, équipes synchronisées\n- Synchronisation : sur un appareil neuf, tes favoris sont réunis avec ceux du compte au lieu de les remplacer\n- Grandes médiathèques : une actualisation qui ne change rien ne relance plus le tri des films",
+  "versionCode": 4614,
+  "versionName": "Test 4.22.68",
+  "notes": "- Sport Center piloté depuis la télécommande du téléphone (côté appli ; le site suit)\n- Favoris d'une autre appli : import M3U, XSPF, Enigma2, Kodi, JSON, texte\n- Forfait gratuit : « Utiliser ici à la place », réinstallation reconnue, code d'aide\n- Licence Premium : clé gardée après un refus, bouton « Réactiver ma licence »\n- Trakt : reprise sans perte après une coupure\n- Chaînes : une actualisation qui ne change rien ne relance plus le rangement",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.66/test/MUVIXA-Test-4.22.66-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.66/test/MUVIXA-Test-4.22.66-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.68/test/MUVIXA-Test-4.22.68-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.68/test/MUVIXA-Test-4.22.68-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "0b54f42c7f62c04aa7e64154ca69a629c20ea5d5a6c2e9010a66fa259b4f415a",
-    "armeabi-v7a": "2a0b0b7e2b29d2453adbd41dc90f4e033746e26dcfd3aab5695efb101871359d"
+    "arm64-v8a": "2b695ad4165857f1d1d8dc42e810d8236a5d567ad8fc608d5aadcd068ae1b7a5",
+    "armeabi-v7a": "1bd898e82725a18776ecae0797fd71300cf4304ce02d75335e74eba633a35f21"
   }
 }
