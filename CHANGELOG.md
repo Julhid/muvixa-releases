@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.70 – 2026-12-29 (appli à part)
+
+- Premier lancement : choix des pays trouvés dans la liste (installations neuves). Catégories : Belgique, Suisse, Québec et les autres pays un par un. Import de favoris : CSV et PLS. Masquer une catégorie ou une source ne relance plus le tri de toute la médiathèque. Journal plus précis pour les rapports. Contient la 4.22.69.
+
 ## MUVIXA Test 4.22.69 – 2026-12-29 (appli à part)
 
 - Mes chaînes : jusqu'à six chaînes à thème par profil, avec programme, « Rejoindre en cours » ou « Depuis le début ». Match du soir : quatre films, deux demi-finales, une finale. Fiche d'un film : avis quand l'appareil risque de ne pas le lire, avec la version adaptée d'une autre source. Positions de lecture mieux protégées (envoi sur la TV, portails, changement de source). Contient la 4.22.68.
