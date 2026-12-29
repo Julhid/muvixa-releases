@@ -19,7 +19,7 @@ Construite depuis le commit [`8311b674`](https://github.com/Julhid/muvixa-app/co
 
 | Changement | Ce qui change |
 |---|---|
-| **Le Sport Center depuis ton téléphone** | La télécommande du téléphone (le QR code de « Utiliser mon téléphone ») sait piloter le Sport Center de la TV : les matchs du moment avec la chaîne qui les diffuse chez toi, un match touché et la TV ouvre la chaîne, plus trois boutons (écran Sport, mosaïque des matchs en direct, panneau Sport). La même chose depuis Mon espace, sur le site. **La partie de l'appli est dans cette version ; l'onglet du téléphone et le bloc de Mon espace arrivent avec une mise à jour du site, pas encore en ligne.** |
+| **Le Sport Center depuis ton téléphone** | La télécommande du téléphone (le QR code de « Utiliser mon téléphone ») sait piloter le Sport Center de la TV : les matchs du moment avec la chaîne qui les diffuse chez toi, un match touché et la TV ouvre la chaîne, plus trois boutons (écran Sport, mosaïque des matchs en direct, panneau Sport). La même chose depuis Mon espace, sur le site. L'onglet du téléphone et le bloc de Mon espace (sous le Guide TV) sont en ligne depuis le 29/12 ; ils n'apparaissent que si la TV tourne en 4.22.68 ou plus. |
 | **Tes favoris d'une autre appli** | Ma liste › Importer une liste › Favoris d'une autre appli : fichiers M3U, XSPF, Enigma2, Kodi, JSON ou texte. Tu vois un aperçu, tu choisis, les doublons sont repérés, un rapport dit ce qui a été retrouvé, et tu peux annuler. |
 | **Forfait gratuit plus souple** | « Utiliser ici à la place » pour changer d'appareil, une réinstallation sur le même appareil est reconnue, et un code d'aide à donner si tu as besoin d'un coup de main. |
 | **Licence Premium** | Ta clé reste en place après un refus, elle revient seule après un renouvellement, et un bouton « Réactiver ma licence » est là au besoin. |
@@ -30,7 +30,7 @@ Construite depuis le commit [`8311b674`](https://github.com/Julhid/muvixa-app/co
 ## Ce qui reste à confirmer ou à faire
 
 - **Rien de cette version n'a encore tourné sur un appareil.**
-- **Sport depuis le téléphone** : utilisable seulement quand le site sera à jour. À essayer alors : l'onglet Sport du téléphone relié à une box, un match touché, la mosaïque, le panneau ; et « Regarder » depuis Mon espace.
+- **Sport depuis le téléphone** : à essayer, l'onglet Sport du téléphone relié à une box, un match touché, la mosaïque, le panneau ; et « Regarder » depuis Mon espace.
 - **Mon forfait** : le bouton, le code d'aide, « Réactiver ma licence », à la télécommande et au doigt.
 - **Favoris d'une autre appli** : l'import d'un vrai fichier venu d'une autre appli, à la télécommande et au doigt.
 - **Rangement** : mesuré sur notre machine de construction seulement (60 000 chaînes, 20 000 films : 0,35 à 0,8 s de rangement évitées par actualisation). Les listes M3U lues par adresse ne sont pas encore concernées.
