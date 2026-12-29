@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.71 – 2026-12-29 (appli à part)
+
+- Écran Sport sur TV : « Utiliser mon téléphone » ouvre le QR code directement. Accueil : la bande-annonce en fond attend que la télécommande soit posée. Zapping rapide : une source refusée par le serveur est évitée 10 min au lieu de 24 h. Une source actualisée garde son rang, sans retri de toute la base des films. Journal plus précis pour les rapports. Contient la 4.22.70.
+
 ## MUVIXA Test 4.22.70 – 2026-12-29 (appli à part)
 
 - Premier lancement : choix des pays trouvés dans la liste (installations neuves). Catégories : Belgique, Suisse, Québec et les autres pays un par un. Import de favoris : CSV et PLS. Masquer une catégorie ou une source ne relance plus le tri de toute la médiathèque. Journal plus précis pour les rapports. Contient la 4.22.69.

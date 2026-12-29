@@ -1,13 +1,13 @@
 {
-  "versionCode": 4616,
-  "versionName": "Test 4.22.70",
-  "notes": "- Premier lancement : MUVIXA montre les pays trouvés dans ta liste et te laisse choisir lesquels garder\n- Catégories : Belgique, Suisse, Québec et les autres pays s'ajoutent un par un\n- Import de favoris : fichiers CSV et PLS acceptés\n- Masquer une catégorie ou une source est bien plus léger sur les petites box\n- Journal plus précis pour les rapports",
+  "versionCode": 4617,
+  "versionName": "Test 4.22.71",
+  "notes": "- Écran Sport sur TV : « Utiliser mon téléphone » ouvre le QR code directement\n- Accueil : la bande-annonce en fond attend que tu poses la télécommande\n- Zapping rapide : une source refusée est évitée 10 min au lieu de 24 h\n- Une source actualisée garde son rang, sans retri de tous les films\n- Journal plus précis pour les rapports",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.70/test/MUVIXA-Test-4.22.70-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.70/test/MUVIXA-Test-4.22.70-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.71/test/MUVIXA-Test-4.22.71-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.71/test/MUVIXA-Test-4.22.71-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "be45337de5583d50306cf4696ebd2d7a2cf67d498ab11646d7999322f0573c04",
-    "armeabi-v7a": "9fdf1c47a39801e9234c08951881bd975f51b31f279a610e8082a1790820c733"
+    "arm64-v8a": "b41a231f0553dfd194df0bdd6dfc490b3fd5d56450cb7c4b746757117b993419",
+    "armeabi-v7a": "e58559b7316409d0ee57d3fdba21f430b09c7361a5093e5c7f2625eb4cc1fab7"
   }
 }
