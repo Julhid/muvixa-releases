@@ -16,7 +16,7 @@
 [![Télécharger Téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-T%C3%A9l%C3%A9phone%20et%20tablette-8B5CF6?logo=android&logoColor=white&style=for-the-badge)](https://muvixa.app/go/github-apk-tel)
 [![Télécharger TV et box](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-TV%20et%20box-0891B2?logo=androidtv&logoColor=white&style=for-the-badge)](https://muvixa.app/go/github-apk-tv)
 
-[🌐 Site officiel](https://muvixa.app/go/github-site) · [✨ Nouveautés](#nouveautés) · [🎬 MUVIXA TV](#muvixa-tv) · [💎 Tarifs](https://muvixa.app/go/github-tarifs) · [❓ Aide](https://muvixa.app/go/github-aide)
+[🌐 Site officiel](https://muvixa.app/) · [✨ Nouveautés](#nouveautés) · [🎬 MUVIXA TV](#muvixa-tv) · [💎 Tarifs](https://muvixa.app/go/github-tarifs) · [❓ Aide](https://muvixa.app/go/github-aide)
 
 </div>
 
