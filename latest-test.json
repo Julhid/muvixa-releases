@@ -1,13 +1,13 @@
 {
-  "versionCode": 4614,
-  "versionName": "Test 4.22.68",
-  "notes": "- Sport Center piloté depuis la télécommande du téléphone (côté appli ; le site suit)\n- Favoris d'une autre appli : import M3U, XSPF, Enigma2, Kodi, JSON, texte\n- Forfait gratuit : « Utiliser ici à la place », réinstallation reconnue, code d'aide\n- Licence Premium : clé gardée après un refus, bouton « Réactiver ma licence »\n- Trakt : reprise sans perte après une coupure\n- Chaînes : une actualisation qui ne change rien ne relance plus le rangement",
+  "versionCode": 4615,
+  "versionName": "Test 4.22.69",
+  "notes": "- Mes chaînes : crée des chaînes par thème avec tes films, programme compris (Ma liste)\n- Match du soir : quatre films s'affrontent, tu choisis celui de ce soir\n- Fiche d'un film : prévient si ton appareil risque de ne pas le lire, et propose une version adaptée\n- Positions de lecture mieux protégées : envoi sur la TV, portails, changement de source",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.68/test/MUVIXA-Test-4.22.68-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.68/test/MUVIXA-Test-4.22.68-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.69/test/MUVIXA-Test-4.22.69-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.69/test/MUVIXA-Test-4.22.69-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "2b695ad4165857f1d1d8dc42e810d8236a5d567ad8fc608d5aadcd068ae1b7a5",
-    "armeabi-v7a": "1bd898e82725a18776ecae0797fd71300cf4304ce02d75335e74eba633a35f21"
+    "arm64-v8a": "8d2f62eaf8005aa1259f20a8fd451646f013e4c7ee9d9ee237c0192e86e494f8",
+    "armeabi-v7a": "b17b674bde7ea3535afe7f09fb8d73f18cb5d81136816ba8d55890b1db11b886"
   }
 }

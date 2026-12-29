@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.69 – 2026-12-29 (appli à part)
+
+- Mes chaînes : jusqu'à six chaînes à thème par profil, avec programme, « Rejoindre en cours » ou « Depuis le début ». Match du soir : quatre films, deux demi-finales, une finale. Fiche d'un film : avis quand l'appareil risque de ne pas le lire, avec la version adaptée d'une autre source. Positions de lecture mieux protégées (envoi sur la TV, portails, changement de source). Contient la 4.22.68.
+
 ## MUVIXA Test 4.22.68 – 2026-12-29 (appli à part)
 
 - Sport Center piloté depuis la télécommande du téléphone et Mon espace (côté appli ; l'onglet et le bloc arrivent avec le site). Import des favoris d'une autre appli (M3U, XSPF, Enigma2, Kodi, JSON, texte). Forfait gratuit : « Utiliser ici à la place », réinstallation reconnue, code d'aide. Licence Premium : clé gardée après un refus, « Réactiver ma licence ». Trakt : reprise sans perte après une coupure. Chaînes : une actualisation qui ne change rien ne relance plus le rangement. Contient la 4.22.66 ; pas de 4.22.67.

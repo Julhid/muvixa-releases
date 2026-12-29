@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.69 – 2026-12-29 (separate app)
+
+- My channels: up to six themed channels per profile, with a schedule, “Join in progress” or “From the start”. Tonight's match: four films, two semi-finals, one final. Film page: a notice when the device may not play it, with the suitable version from another source. Playback positions better protected (send to TV, portals, source change). Includes 4.22.68.
+
 ## MUVIXA Test 4.22.68 – 2026-12-29 (separate app)
 
 - Sport Center controlled from the phone remote and My space (app side; the tab and the block come with the website). Import of favourites from another app (M3U, XSPF, Enigma2, Kodi, JSON, text). Free plan: “Use here instead”, reinstall recognised, help code. Premium licence: key kept after a refusal, “Reactivate my licence”. Trakt: resumes without loss after an interruption. Channels: a refresh that changes nothing no longer restarts the sorting. Includes 4.22.66; there was no 4.22.67.
