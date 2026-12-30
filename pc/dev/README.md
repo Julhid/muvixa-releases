@@ -1,4 +1,4 @@
-# MUVIXA pour Windows — préversion 1.10.33
+# MUVIXA pour Windows — préversion 1.10.34
 
 La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les fonctions de l'appli Android, avec une ergonomie pensée pour la souris et le clavier. Elle peut encore avoir des défauts : tes retours sur le forum sont les bienvenus.
 
@@ -9,14 +9,14 @@ La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les
 
 | Fichier | Taille | SHA-256 |
 |---|---|---|
-| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 115 Mo | `3dd4164baf75daee45d90589d017fae8d9a9a21659b612efefe1b31e04c38026` |
-| [MUVIXA-PC-1.10.33-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.33-installation.exe) (l'installeur seul) | 115 Mo | `f61adc6afaa8d90e9080c40b285043f843cfeae8c365085620b229213a22ca92` |
+| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 116 Mo | `6ef3473f4a6927c7b1c1b0742b44336a7d6ffe42c2f7ca352c0c7a1e85f9a4d3` |
+| [MUVIXA-PC-1.10.34-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.34-installation.exe) (l'installeur seul) | 116 Mo | `98246ae63b732639f78ace8d0060016ff067986485c01a2f2d8c0e23fa6a6ca5` |
 
 Windows 10 ou 11, 64 bits. Le lecteur vidéo (moteur VLC) est inclus : rien d'autre à installer.
 
 ## Installer
 
-1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.33-installation.exe`.
+1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.34-installation.exe`.
 2. Windows peut afficher « Windows a protégé votre ordinateur » (l'installeur n'est pas encore signé) : clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 3. Suis l'assistant. Pas besoin de droits d'administrateur si tu choisis l'installation pour toi seul.
 
@@ -29,8 +29,16 @@ Déjà installée ? Installe simplement par-dessus : tes sources, favoris, enreg
 - Direct avec guide TV complet (7 jours, replay quand ta source le permet), pause du direct, versions d'une chaîne (HD, Full HD, 4K) au choix.
 - Films et séries, reprise là où tu t'es arrêté, Trakt.
 - Enregistrements programmés (« Toutes les diffusions » d'une émission), sur le PC, un disque externe ou un NAS.
-- Mosaïque, Hub Sport et pronostics, vidéos du PC et du NAS, profils, synchronisation avec tes autres écrans.
+- Sport Center (chaque match avec sa meilleure chaîne, scores, fiches de compétition, multi-matchs), « Mes chaînes » à thème, mosaïque, pronostics, vidéos du PC et du NAS, profils, synchronisation avec tes autres écrans.
 - Raccourcis clavier : Espace (pause), F (plein écran), ← → (±10 s), ↑ ↓ (chaînes), chiffres (numéro de chaîne).
+
+## Nouveautés de la 1.10.34
+
+- Sport Center comme sur Android : chaque match une seule fois avec la meilleure chaîne et les autres, scores et reports, recherche (« Quand joue Marseille ? »), fiches de compétition, multi-matchs en mosaïque, résumé de tes matchs en notification.
+- « Mes chaînes » : jusqu'à six chaînes à thème faites avec tes films, avec un vrai programme.
+- Favoris d'une autre appli (import), favoris « en attente » retrouvés dès qu'une source les propose.
+- Choix des pays au premier chargement d'une liste, heure à l'écran pendant la lecture.
+- Boutons ◀ ▶ pour faire défiler la rangée des sources (Maj + molette marche toujours).
 
 ## Corrections de la 1.10.33
 
