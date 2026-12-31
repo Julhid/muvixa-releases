@@ -2,6 +2,10 @@
 
 Notable changes to MUVIXA, in English. The French version is [CHANGELOG.md](CHANGELOG.md).
 
+## MUVIXA Test 4.22.72 – 2026-12-31 (separate app)
+
+- Live with no picture: the same channel is looked up on another source after about 8 seconds instead of 16 to 41, with a "Slow source" banner. Fix for holding ▲ or ▼, which froze the app in long lists. A source received through sync follows the hidden countries and categories. Includes 4.22.71.
+
 ## MUVIXA Test 4.22.71 – 2026-12-29 (separate app)
 
 - Sport screen on TV: "Use my phone" opens the QR code directly. Home: the background trailer waits until the remote is put down. Fast zapping: a source refused by the server is avoided for 10 minutes instead of 24 hours. A refreshed source keeps its rank, with no re-sort of the whole film library. More precise log for reports. Includes 4.22.70.

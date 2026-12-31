@@ -1,13 +1,13 @@
 {
-  "versionCode": 4617,
-  "versionName": "Test 4.22.71",
-  "notes": "- Écran Sport sur TV : « Utiliser mon téléphone » ouvre le QR code directement\n- Accueil : la bande-annonce en fond attend que tu poses la télécommande\n- Zapping rapide : une source refusée est évitée 10 min au lieu de 24 h\n- Une source actualisée garde son rang, sans retri de tous les films\n- Journal plus précis pour les rapports",
+  "versionCode": 4618,
+  "versionName": "Test 4.22.72",
+  "notes": "- Direct sans image : la même chaîne chez une autre source après 8 s environ, au lieu de 16 à 41 s\n- Bandeau « Source lente, passage à … » : OK change tout de suite\n- Correction pour ▲ ou ▼ gardée appuyée, qui figeait l'appli dans les longues listes\n- Une source reçue par synchronisation respecte tes pays et catégories masqués",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.71/test/MUVIXA-Test-4.22.71-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.71/test/MUVIXA-Test-4.22.71-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.72/test/MUVIXA-Test-4.22.72-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.72/test/MUVIXA-Test-4.22.72-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "b41a231f0553dfd194df0bdd6dfc490b3fd5d56450cb7c4b746757117b993419",
-    "armeabi-v7a": "e58559b7316409d0ee57d3fdba21f430b09c7361a5093e5c7f2625eb4cc1fab7"
+    "arm64-v8a": "2acedc4d851bce7c79f2654e80c6721b393d35e62ce76709fc014522fceb4c75",
+    "armeabi-v7a": "f1cc88d3afe531df2c94ca1b11555f4b05e25988e237ec8b8300c4e22bb65fb5"
   }
 }

@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.72 – 2026-12-31 (appli à part)
+
+- Direct sans image : la même chaîne est cherchée chez une autre source après 8 s environ, au lieu de 16 à 41 s, avec un bandeau « Source lente ». Correction pour ▲ ou ▼ gardée appuyée, qui figeait l'appli dans les longues listes. Une source reçue par synchronisation respecte les pays et catégories masqués. Contient la 4.22.71.
+
 ## MUVIXA Test 4.22.71 – 2026-12-29 (appli à part)
 
 - Écran Sport sur TV : « Utiliser mon téléphone » ouvre le QR code directement. Accueil : la bande-annonce en fond attend que la télécommande soit posée. Zapping rapide : une source refusée par le serveur est évitée 10 min au lieu de 24 h. Une source actualisée garde son rang, sans retri de toute la base des films. Journal plus précis pour les rapports. Contient la 4.22.70.
