@@ -1,13 +1,13 @@
 {
-  "versionCode": 4618,
-  "versionName": "Test 4.22.72",
-  "notes": "- Direct sans image : la même chaîne chez une autre source après 8 s environ, au lieu de 16 à 41 s\n- Bandeau « Source lente, passage à … » : OK change tout de suite\n- Correction pour ▲ ou ▼ gardée appuyée, qui figeait l'appli dans les longues listes\n- Une source reçue par synchronisation respecte tes pays et catégories masqués",
+  "versionCode": 4619,
+  "versionName": "Test 4.22.73",
+  "notes": "- Direct : quand une source tarde ou se fige, la chaîne passe toute seule chez un autre fournisseur\n- Plus de bandeau « Source lente »\n- Refus du serveur : autre source tout de suite\n- Correction du carré autour des boutons du lecteur",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.72/test/MUVIXA-Test-4.22.72-arm64-v8a.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.72/test/MUVIXA-Test-4.22.72-armeabi-v7a.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.73/test/MUVIXA-Test-4.22.73-arm64-v8a.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/Julhid/muvixa-releases/main/apk/dev/4.22.73/test/MUVIXA-Test-4.22.73-armeabi-v7a.apk"
   },
   "sha256": {
-    "arm64-v8a": "2acedc4d851bce7c79f2654e80c6721b393d35e62ce76709fc014522fceb4c75",
-    "armeabi-v7a": "f1cc88d3afe531df2c94ca1b11555f4b05e25988e237ec8b8300c4e22bb65fb5"
+    "arm64-v8a": "cb94c77a1f09f71bc8aba20fe0dc9f2ff3ffc8faaf2a7f8ca7f400bfda2158f4",
+    "armeabi-v7a": "5f7e5ba3f1dbb705ba98b69af902aae888121523811dd82a24de354e54192317"
   }
 }

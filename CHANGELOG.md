@@ -2,6 +2,10 @@
 
 Toutes les évolutions notables de MUVIXA. Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## MUVIXA Test 4.22.73 – 2026-12-31 (appli à part)
+
+- Direct : quand une source tarde ou se fige, la même chaîne est préparée chez un autre fournisseur et prend l'écran toute seule ; le bandeau « Source lente » est retiré. Un refus du serveur fait changer de source tout de suite. Une adresse injoignable depuis 6 h passe après les autres. Correction du carré autour des boutons du lecteur. Contient la 4.22.72.
+
 ## MUVIXA Test 4.22.72 – 2026-12-31 (appli à part)
 
 - Direct sans image : la même chaîne est cherchée chez une autre source après 8 s environ, au lieu de 16 à 41 s, avec un bandeau « Source lente ». Correction pour ▲ ou ▼ gardée appuyée, qui figeait l'appli dans les longues listes. Une source reçue par synchronisation respecte les pays et catégories masqués. Contient la 4.22.71.
