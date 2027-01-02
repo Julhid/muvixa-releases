@@ -13,8 +13,10 @@
 [![langues 8](https://img.shields.io/badge/langues-8-6366F1?logo=googletranslate&logoColor=white)](https://muvixa.app/go/github-fonctions)
 [![publicité aucune](https://img.shields.io/badge/publicit%C3%A9-aucune-22C55E?logo=adguard&logoColor=white)](https://muvixa.app/go/github-fonctions)
 
-[![Télécharger Téléphone et tablette](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-T%C3%A9l%C3%A9phone%20et%20tablette-8B5CF6?logo=android&logoColor=white&style=for-the-badge)](https://muvixa.app/go/github-apk-tel)
-[![Télécharger TV et box](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-TV%20et%20box-0891B2?logo=androidtv&logoColor=white&style=for-the-badge)](https://muvixa.app/go/github-apk-tv)
+<a href="https://muvixa.app/go/github-play"><img src="docs/accueil/google-play-fr.svg" height="64" alt="Disponible sur Google Play"></a>
+
+[![APK téléphone](https://img.shields.io/badge/APK-t%C3%A9l%C3%A9phone-8B5CF6?logo=android&logoColor=white)](https://muvixa.app/go/github-apk-tel)
+[![APK TV et box](https://img.shields.io/badge/APK-TV%20et%20box-0891B2?logo=androidtv&logoColor=white)](https://muvixa.app/go/github-apk-tv)
 
 [🌐 Site officiel](https://muvixa.app/) · [✨ Nouveautés](#nouveautés) · [🎬 MUVIXA TV](#muvixa-tv) · [💎 Tarifs](https://muvixa.app/go/github-tarifs) · [❓ Aide](https://muvixa.app/go/github-aide)
 
