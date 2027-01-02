@@ -26,15 +26,15 @@
 
 ## Téléchargement
 
-| Ton appareil | Fichier | |
+| Ton appareil | Comment | |
 | --- | --- | --- |
-| 📱 **Téléphone, tablette** | APK `arm64-v8a` | [**Télécharger**](https://muvixa.app/go/github-apk-tel) |
-| 📺 **Android TV, Google TV, box, clé TV** | APK `armeabi-v7a` | [**Télécharger**](https://muvixa.app/go/github-apk-tv) |
-| 🔥 **Fire TV** | APK `armeabi-v7a` | [**Guide pas à pas**](https://muvixa.app/go/github-fire-tv) |
-| 🔢 **Avec l'appli Downloader** | Code officiel **`9207795`** | [**Voir les étapes**](https://muvixa.app/downloader) |
+| ▶️ **Téléphone, tablette, Android TV, Google TV, box avec le Play Store** | Google Play | [**Ouvrir la fiche**](https://muvixa.app/go/github-play) |
+| 🔥 **Fire TV** | Appli Downloader, code officiel **`9207795`** | [**Guide pas à pas**](https://muvixa.app/go/github-fire-tv) |
+| 📱 **Téléphone ou tablette sans Play Store** | APK `arm64-v8a` | [**Télécharger**](https://muvixa.app/go/github-apk-tel) |
+| 📺 **TV ou box sans Play Store** | APK `armeabi-v7a` | [**Télécharger**](https://muvixa.app/go/github-apk-tv) |
 | 💻 **Windows 10 et 11** | Préversion, en test | [**Voir la version PC**](https://muvixa.app/go/github-pc) |
 
-Ces liens donnent toujours la dernière version stable. **Google Play** : MUVIXA est disponible pour tous, [**ouvrir la fiche Google Play**](https://muvixa.app/go/github-play). L'APK reste ici pour les appareils sans Play Store.
+Les APK sont toujours ceux de la dernière version stable. Déjà installé depuis ce dépôt ou le site ? Rien à changer : tes mises à jour continuent.
 
 ## En images
 
