@@ -1,4 +1,4 @@
-# MUVIXA pour Windows — préversion 1.10.39
+# MUVIXA pour Windows — préversion 1.10.42
 
 La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les fonctions de l'appli Android, avec une ergonomie pensée pour la souris et le clavier. Elle peut encore avoir des défauts : tes retours sur le forum sont les bienvenus.
 
@@ -9,14 +9,14 @@ La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les
 
 | Fichier | Taille | SHA-256 |
 |---|---|---|
-| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 116 Mo | `e0f8b08e80bd24c16d0ce7cd47cf4879fb0e67cada3d41a439bfacf602a08a0c` |
-| [MUVIXA-PC-1.10.39-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.39-installation.exe) (l'installeur seul) | 116 Mo | `8d8e5c291b1b91a47cc951b4f27c2234d4eced2e817b0f503d06dce05df88864` |
+| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 116 Mo | `72da9bd63b49b7bc3e50148c6f7c0b55b9418ebc2efef8ddf292b438a9fc0247` |
+| [MUVIXA-PC-1.10.42-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.42-installation.exe) (l'installeur seul) | 116 Mo | `eb555e6f0ea0662e77300d5442ecb76d7c6f9052e1e811a977c8b0d23fe499cb` |
 
 Windows 10 ou 11, 64 bits. Le lecteur vidéo (moteur VLC) est inclus : rien d'autre à installer.
 
 ## Installer
 
-1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.39-installation.exe`.
+1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.42-installation.exe`.
 2. Windows peut afficher « Windows a protégé votre ordinateur » (l'installeur n'est pas encore signé) : clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 3. Suis l'assistant. Pas besoin de droits d'administrateur si tu choisis l'installation pour toi seul.
 
@@ -31,6 +31,15 @@ Déjà installée ? Installe simplement par-dessus : tes sources, favoris, enreg
 - Enregistrements programmés (« Toutes les diffusions » d'une émission), sur le PC, un disque externe ou un NAS.
 - Sport Center (chaque match avec sa meilleure chaîne, scores, fiches de compétition, multi-matchs), « Mes chaînes » à thème, mosaïque, pronostics, vidéos du PC et du NAS, profils, synchronisation avec tes autres écrans.
 - Raccourcis clavier : Espace (pause), F (plein écran), ← → (±10 s), ↑ ↓ (chaînes), chiffres (numéro de chaîne).
+
+## Nouveautés de la 1.10.42
+
+- **Correction** : plus de message « Erreur inattendue » en affichant « Mes chaînes ».
+- **Premier lancement guidé**, comme sur Android : choix de l'accueil, ajout de ton abonnement (ou essai avec la démo), puis les pays.
+- **Ma langue** : choisis la langue des chaînes, films et séries gardés par « Seulement ma langue ».
+- **Films et séries sans ta langue audio** masqués si tu le demandes, une fois leur langue vérifiée (fiche ouverte ou lecture).
+- **Aperçu en direct** de la chaîne survolée dans la liste (réglage, demande 2 connexions sur ton abonnement).
+- **Vérifier toutes les chaînes** chaque semaine ou tout de suite, une par une, jamais pendant que tu regardes.
 
 ## Nouveautés de la 1.10.39
 
