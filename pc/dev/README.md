@@ -1,4 +1,4 @@
-# MUVIXA pour Windows — préversion 1.10.35
+# MUVIXA pour Windows — préversion 1.10.39
 
 La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les fonctions de l'appli Android, avec une ergonomie pensée pour la souris et le clavier. Elle peut encore avoir des défauts : tes retours sur le forum sont les bienvenus.
 
@@ -9,14 +9,14 @@ La version PC de MUVIXA, **en préversion** : elle reprend peu à peu toutes les
 
 | Fichier | Taille | SHA-256 |
 |---|---|---|
-| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 116 Mo | `1af7cbc6bb3471806d3f13f7a70e1d22e4d6e5039159076b308465dd4231db9a` |
-| [MUVIXA-PC-1.10.35-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.35-installation.exe) (l'installeur seul) | 116 Mo | `ee7bfa2c312a455a4fe2456b819b22d5c6a55073aa043305ff10b9a57a163bc1` |
+| **[MUVIXA-PC-dev-installation.zip](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-dev-installation.zip)** (conseillé : passe partout) | 116 Mo | `e0f8b08e80bd24c16d0ce7cd47cf4879fb0e67cada3d41a439bfacf602a08a0c` |
+| [MUVIXA-PC-1.10.39-installation.exe](https://github.com/Julhid/muvixa-releases/releases/download/pc-dev/MUVIXA-PC-1.10.39-installation.exe) (l'installeur seul) | 116 Mo | `8d8e5c291b1b91a47cc951b4f27c2234d4eced2e817b0f503d06dce05df88864` |
 
 Windows 10 ou 11, 64 bits. Le lecteur vidéo (moteur VLC) est inclus : rien d'autre à installer.
 
 ## Installer
 
-1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.35-installation.exe`.
+1. Ouvre le `.zip` et lance `MUVIXA-PC-1.10.39-installation.exe`.
 2. Windows peut afficher « Windows a protégé votre ordinateur » (l'installeur n'est pas encore signé) : clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 3. Suis l'assistant. Pas besoin de droits d'administrateur si tu choisis l'installation pour toi seul.
 
@@ -31,6 +31,17 @@ Déjà installée ? Installe simplement par-dessus : tes sources, favoris, enreg
 - Enregistrements programmés (« Toutes les diffusions » d'une émission), sur le PC, un disque externe ou un NAS.
 - Sport Center (chaque match avec sa meilleure chaîne, scores, fiches de compétition, multi-matchs), « Mes chaînes » à thème, mosaïque, pronostics, vidéos du PC et du NAS, profils, synchronisation avec tes autres écrans.
 - Raccourcis clavier : Espace (pause), F (plein écran), ← → (±10 s), ↑ ↓ (chaînes), chiffres (numéro de chaîne).
+
+## Nouveautés de la 1.10.39
+
+- **Accueil comme sur Android** : « Votre espace » avec l'heure, l'affiche qui défile, les tuiles Direct / Films / Séries, « Reprendre là où tu t'es arrêté » et les rangées dans le même ordre (réglable, avec « Remettre l'accueil dans l'ordre d'origine »).
+- **Mêmes couleurs et mêmes noms** que l'appli Android (Guide, Ma liste, Enregistrements), réglages repris avec les mêmes textes.
+- **Une seule entrée par chaîne** : les versions d'une même chaîne sont regroupées dans le Direct et le Guide (désactivable).
+- **Mode d'utilisation** : Sport, TNT, Info, Jeunesse, Musique, Cinéma ou Séries uniquement, proposé une fois sur l'accueil et modifiable dans Réglages › Contenu.
+- **Pays masqués** d'un coup dans « Catégories masquées », **profils masqués** sur ce PC ou sur tous tes appareils.
+- **Lecteur externe** : ouvre tes vidéos dans VLC, MPC-HC, MPC-BE, PotPlayer ou mpv si tu préfères (le lecteur de MUVIXA reste conseillé : reprise, pause du direct et enregistrements n'existent qu'avec lui).
+- **Son Dolby et DTS** : envoyé tel quel à ton ampli ou décodé par l'appli.
+- Rappels des matchs réglables (2, 5, 15 ou 60 minutes avant), confirmation avant de quitter, synchronisation automatique des sources (désactivable), ta propre clé TMDB pour les fiches.
 
 ## Corrections de la 1.10.35
 
